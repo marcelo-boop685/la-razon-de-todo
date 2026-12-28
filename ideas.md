@@ -19,7 +19,7 @@ Si un dato no se puede confirmar, no lo digas o dilo como "se cree que".
 - [ ] Por qué el semáforo es rojo, amarillo y verde (el primero explotó, Londres, 1868)
 
 ## 5 pm — Curiosidad o ciencia (mismo estilo de monitos)
-- [ ] Por qué los gatos siempre caen de pie
+- [x] Por qué los gatos siempre caen de pie (2026-12-28, 6 pm). Estilo nuevo "Sabías que" con Don Chuy, Lalo y el Michi (videos/sabias-gatos-chuy).
 - [ ] Por qué la cebolla te hace llorar
 - [ ] Por qué no puedes hacerte cosquillas a ti mismo
 - [ ] Por qué el hielo flota (y por qué eso salva a los peces)
