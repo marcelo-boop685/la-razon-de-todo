@@ -9,3 +9,4 @@ renders/
 assets/musica.mp3
 *.log
 .DS_Store
+videos/*/assets/sfx/*.wav

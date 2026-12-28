@@ -1,0 +1,319 @@
+<template>
+  <style>#root{position:absolute;inset:0;background:#000}#cv{position:absolute;left:0;top:0;width:1080px;height:1920px}</style>
+  <div id="root" data-composition-id="s1" data-width="1080" data-height="1920" data-duration="61.08">
+    <canvas id="cv" width="1080" height="1920"></canvas>
+    <div style="position:absolute;left:0;top:0;opacity:0.01;font-size:20px"><span style="font-family:Poppins;font-weight:500">Poppins áé</span><span style="font-family:Poppins;font-weight:700">Poppins áé ✓✕</span><span style="font-family:'JetBrains Mono';font-weight:700">0123</span></div>
+  </div>
+  <script>
+(function () {
+  // ===== Semmelweis v2 — estilo "objeto bajo foco": fondo oscuro, cuadrícula, partículas, sin contornos =====
+  const WD = 1080, HT = 1920;
+  const cv = document.getElementById("cv"); const c = cv.getContext("2d");
+  const PI = Math.PI, TAU = PI * 2;
+  const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
+  const lin = (a, b, x) => clamp((x - a) / (b - a), 0, 1);
+  const sm = (a, b, x) => { const u = lin(a, b, x); return u * u * (3 - 2 * u); };
+  const eo = (a, b, x) => 1 - Math.pow(1 - lin(a, b, x), 3);
+  const eio = (a, b, x) => { const u = lin(a, b, x); return u < 0.5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2; };
+  const mix = (a, b, u) => a + (b - a) * u;
+  const hash = (n) => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+  const nz = (t, f, s) => Math.sin(t * f * 6.283 + (s || 0)) * 0.5 + Math.sin(t * f * 2.71 * 6.283 + 1.3 + (s || 0)) * 0.3 + Math.sin(t * f * 5.13 * 6.283 + 2.1 + (s || 0)) * 0.2;
+  const spring = (t0, t, f, d) => { if (t < t0) return 0; const x = t - t0; return 1 - Math.exp(-x / (d || 0.18)) * Math.cos(x * (f || 18)); };
+  const pop = (t0, t) => clamp(spring(t0, t, 15, 0.11), 0, 1.25);
+  const T = {"w": [["en", 0.15], ["1846", 0.24], ["este", 2.0], ["era", 2.32], ["el", 2.44], ["hospital", 2.56], ["donde", 3.08], ["nadie", 3.52], ["queria", 4.0], ["tener", 4.32], ["a", 4.6], ["su", 4.68], ["bebe", 4.8], ["en", 5.75], ["viena", 5.88], ["habia", 6.24], ["dos", 6.64], ["salas", 6.8], ["de", 7.12], ["partos", 7.32], ["en", 8.133], ["la", 8.2], ["de", 8.28], ["las", 8.4], ["parteras", 8.56], ["casi", 9.28], ["todas", 9.68], ["las", 9.92], ["mamas", 10.04], ["salian", 10.32], ["bien", 10.88], ["pero", 11.44], ["en", 11.56], ["la", 11.64], ["de", 11.76], ["los", 11.88], ["doctores", 12.0], ["moria", 12.827], ["una", 13.28], ["de", 13.52], ["cada", 13.64], ["diez", 13.92], ["las", 14.907], ["mamas", 15.013], ["suplicaban", 15.36], ["que", 15.96], ["no", 16.04], ["las", 16.16], ["llevaran", 16.28], ["ahi", 16.64], ["un", 17.36], ["doctor", 17.72], ["ignaz", 18.08], ["semmelweis", 18.4], ["no", 19.173], ["entiende", 19.28], ["por", 19.68], ["que", 20.12], ["hasta", 20.56], ["que", 20.72], ["su", 20.8], ["amigo", 20.96], ["se", 21.28], ["corta", 21.44], ["con", 21.76], ["un", 21.88], ["bisturi", 21.96], ["mientras", 22.4], ["revisa", 22.72], ["un", 23.0], ["cadaver", 23.16], ["y", 23.92], ["muere", 24.08], ["con", 24.4], ["la", 24.56], ["misma", 24.72], ["fiebre", 25.12], ["que", 25.4], ["las", 25.52], ["mamas", 25.64], ["y", 26.613], ["entonces", 26.72], ["lo", 27.08], ["ve", 27.2], ["los", 27.84], ["doctores", 28.0], ["van", 28.4], ["de", 28.52], ["los", 28.64], ["cadaveres", 28.8], ["directo", 29.48], ["a", 29.733], ["los", 29.84], ["partos", 30.0], ["sin", 30.667], ["lavarse", 30.8], ["las", 31.2], ["manos", 31.4], ["les", 32.16], ["pide", 32.32], ["algo", 32.48], ["muy", 32.8], ["simple", 33.04], ["lavense", 33.84], ["las", 34.24], ["manos", 34.48], ["con", 34.72], ["cloro", 34.88], ["las", 35.6], ["muertes", 35.76], ["bajan", 36.16], ["a", 36.44], ["casi", 36.52], ["una", 36.96], ["de", 37.2], ["cada", 37.36], ["cien", 37.64], ["pero", 38.32], ["los", 38.48], ["doctores", 38.64], ["se", 38.96], ["ofenden", 39.04], ["insinuas", 39.893], ["que", 40.56], ["nosotros", 40.8], ["las", 41.28], ["matamos", 41.44], ["se", 42.48], ["burlan", 42.6], ["de", 42.92], ["el", 43.04], ["lo", 43.52], ["sacan", 43.64], ["del", 43.88], ["hospital", 44.0], ["y", 44.8], ["anos", 44.96], ["despues", 45.2], ["termina", 45.6], ["encerrado", 46.0], ["en", 46.36], ["un", 46.48], ["manicomio", 46.56], ["donde", 47.52], ["muere", 47.76], ["de", 48.04], ["una", 48.16], ["herida", 48.32], ["infectada", 48.56], ["lo", 49.52], ["que", 49.68], ["el", 49.84], ["no", 50.0], ["podia", 50.24], ["ver", 50.64], ["eran", 50.88], ["los", 51.04], ["germenes", 51.24], ["bichos", 52.08], ["tan", 52.68], ["chiquitos", 52.84], ["que", 53.36], ["viajan", 53.52], ["en", 53.76], ["tus", 53.893], ["manos", 54.08], ["sin", 54.32], ["que", 54.44], ["lo", 54.52], ["notes", 54.64], ["por", 55.413], ["eso", 55.52], ["hoy", 55.76], ["antes", 56.32], ["de", 56.44], ["tocarte", 56.56], ["todos", 57.36], ["los", 57.68], ["doctores", 57.84], ["se", 58.613], ["lavan", 58.72], ["las", 59.04], ["manos", 59.24]], "raw": [["En", 0.15, 0.16], ["1846,", 0.24, 1.84], ["este", 2.0, 2.24], ["era", 2.32, 2.4], ["el", 2.44, 2.48], ["hospital", 2.56, 2.96], ["donde", 3.08, 3.28], ["nadie", 3.52, 3.92], ["quería", 4.0, 4.24], ["tener", 4.32, 4.56], ["a", 4.6, 4.64], ["su", 4.68, 4.72], ["bebé.", 4.8, 5.32], ["En", 5.75, 5.76], ["Viena", 5.88, 6.16], ["había", 6.24, 6.56], ["dos", 6.64, 6.72], ["salas", 6.8, 7.04], ["de", 7.12, 7.2], ["partos.", 7.32, 8.107], ["En", 8.133, 8.16], ["la", 8.2, 8.24], ["de", 8.28, 8.32], ["las", 8.4, 8.48], ["parteras,", 8.56, 9.16], ["casi", 9.28, 9.6], ["todas", 9.68, 9.84], ["las", 9.92, 10.0], ["mamás", 10.04, 10.24], ["salían", 10.32, 10.64], ["bien.", 10.88, 11.4], ["Pero", 11.44, 11.52], ["en", 11.56, 11.6], ["la", 11.64, 11.68], ["de", 11.76, 11.84], ["los", 11.88, 11.92], ["doctores,", 12.0, 12.773], ["moría", 12.827, 13.12], ["una", 13.28, 13.44], ["de", 13.52, 13.6], ["cada", 13.64, 13.84], ["diez.", 13.92, 14.853], ["Las", 14.907, 14.96], ["mamás", 15.013, 15.2], ["suplicaban", 15.36, 15.92], ["que", 15.96, 16.0], ["no", 16.04, 16.08], ["las", 16.16, 16.24], ["llevaran", 16.28, 16.56], ["ahí.", 16.64, 17.32], ["Un", 17.36, 17.44], ["doctor,", 17.72, 18.04], ["Ignaz", 18.08, 18.32], ["Semmelweis,", 18.4, 19.147], ["no", 19.173, 19.2], ["entiende", 19.28, 19.6], ["por", 19.68, 19.76], ["qué.", 20.12, 20.52], ["Hasta", 20.56, 20.64], ["que", 20.72, 20.76], ["su", 20.8, 20.88], ["amigo", 20.96, 21.2], ["se", 21.28, 21.36], ["corta", 21.44, 21.68], ["con", 21.76, 21.84], ["un", 21.88, 21.92], ["bisturí", 21.96, 22.36], ["mientras", 22.4, 22.64], ["revisa", 22.72, 22.96], ["un", 23.0, 23.04], ["cadáver...", 23.16, 23.88], ["y", 23.92, 24.0], ["muere", 24.08, 24.32], ["con", 24.4, 24.48], ["la", 24.56, 24.64], ["misma", 24.72, 25.04], ["fiebre", 25.12, 25.36], ["que", 25.4, 25.44], ["las", 25.52, 25.6], ["mamás.", 25.64, 26.587], ["Y", 26.613, 26.64], ["entonces", 26.72, 27.04], ["lo", 27.08, 27.12], ["ve:", 27.2, 27.76], ["los", 27.84, 27.92], ["doctores", 28.0, 28.32], ["van", 28.4, 28.48], ["de", 28.52, 28.56], ["los", 28.64, 28.72], ["cadáveres", 28.8, 29.28], ["directo", 29.48, 29.707], ["a", 29.733, 29.76], ["los", 29.84, 29.92], ["partos,", 30.0, 30.613], ["sin", 30.667, 30.72], ["lavarse", 30.8, 31.12], ["las", 31.2, 31.28], ["manos.", 31.4, 32.12], ["Les", 32.16, 32.24], ["pide", 32.32, 32.4], ["algo", 32.48, 32.72], ["muy", 32.8, 32.96], ["simple:", 33.04, 33.76], ["lávense", 33.84, 34.16], ["las", 34.24, 34.4], ["manos", 34.48, 34.64], ["con", 34.72, 34.8], ["cloro.", 34.88, 35.56], ["Las", 35.6, 35.68], ["muertes", 35.76, 36.08], ["bajan", 36.16, 36.4], ["a", 36.44, 36.48], ["casi", 36.52, 36.88], ["una", 36.96, 37.12], ["de", 37.2, 37.28], ["cada", 37.36, 37.6], ["cien.", 37.64, 38.253], ["Pero", 38.32, 38.4], ["los", 38.48, 38.56], ["doctores", 38.64, 38.88], ["se", 38.96, 39.0], ["ofenden.", 39.04, 39.867], ["Insinúas", 39.893, 40.48], ["que", 40.56, 40.64], ["nosotros", 40.8, 41.2], ["las", 41.28, 41.36], ["matamos?", 41.44, 42.44], ["Se", 42.48, 42.56], ["burlan", 42.6, 42.88], ["de", 42.92, 42.96], ["él,", 43.04, 43.48], ["lo", 43.52, 43.6], ["sacan", 43.64, 43.84], ["del", 43.88, 43.92], ["hospital,", 44.0, 44.76], ["y", 44.8, 44.88], ["años", 44.96, 45.12], ["después", 45.2, 45.52], ["termina", 45.6, 45.92], ["encerrado", 46.0, 46.32], ["en", 46.36, 46.4], ["un", 46.48, 46.52], ["manicomio...", 46.56, 47.48], ["donde", 47.52, 47.68], ["muere", 47.76, 48.0], ["de", 48.04, 48.08], ["una", 48.16, 48.24], ["herida", 48.32, 48.48], ["infectada.", 48.56, 49.449], ["Lo", 49.52, 49.6], ["que", 49.68, 49.76], ["él", 49.84, 49.92], ["no", 50.0, 50.16], ["podía", 50.24, 50.48], ["ver", 50.64, 50.8], ["eran", 50.88, 51.0], ["los", 51.04, 51.2], ["gérmenes:", 51.24, 52.04], ["bichos", 52.08, 52.56], ["tan", 52.68, 52.8], ["chiquitos", 52.84, 53.28], ["que", 53.36, 53.44], ["viajan", 53.52, 53.68], ["en", 53.76, 53.84], ["tus", 53.893, 54.0], ["manos", 54.08, 54.24], ["sin", 54.32, 54.4], ["que", 54.44, 54.48], ["lo", 54.52, 54.56], ["notes.", 54.64, 55.387], ["Por", 55.413, 55.44], ["eso", 55.52, 55.68], ["hoy,", 55.76, 56.24], ["antes", 56.32, 56.4], ["de", 56.44, 56.48], ["tocarte,", 56.56, 57.32], ["todos", 57.36, 57.6], ["los", 57.68, 57.76], ["doctores...", 57.84, 58.587], ["se", 58.613, 58.64], ["lavan", 58.72, 58.96], ["las", 59.04, 59.12], ["manos.", 59.24, 59.68]], "total": 61.08}; const END = T.total; const WS = T.w; const RAW = T.raw;
+  const at = (p, after) => { after = after || 0; for (const [k, s] of WS) if (s >= after - 0.01 && k.startsWith(p)) return s; throw new Error("sin palabra " + p); };
+  const SANS = '"Poppins", "Inter", sans-serif', MONO = '"JetBrains Mono", "Space Mono", monospace';
+  let TT = 0;
+  // ---------- básicos ----------
+  function P(pts) { c.beginPath(); c.moveTo(pts[0], pts[1]); for (let i = 2; i < pts.length; i += 2) c.lineTo(pts[i], pts[i + 1]); c.closePath(); }
+  function F(fill) { c.fillStyle = fill; c.fill(); }
+  function RR(x, y, w, h, r, fill) { c.beginPath(); c.roundRect(x, y, w, h, r); if (fill) F(fill); }
+  function EL(x, y, rx, ry, fill, rot) { c.beginPath(); c.ellipse(x, y, Math.abs(rx) + 0.01, Math.abs(ry) + 0.01, rot || 0, 0, TAU); if (fill) F(fill); }
+  function LN(x1, y1, x2, y2, lw, col) { c.beginPath(); c.moveTo(x1, y1); c.lineTo(x2, y2); c.lineWidth = lw; c.strokeStyle = col; c.lineCap = "round"; c.stroke(); }
+  function ST(lw, col) { c.lineWidth = lw; c.strokeStyle = col; c.lineCap = "round"; c.lineJoin = "round"; c.stroke(); }
+  function LG(x0, y0, x1, y1, cols) { const g = c.createLinearGradient(x0, y0, x1, y1); cols.forEach((k, i) => g.addColorStop(i / (cols.length - 1), k)); return g; }
+  function RG(x, y, r0, r1, cols) { const g = c.createRadialGradient(x, y, r0, x, y, r1); cols.forEach((k, i) => g.addColorStop(i / (cols.length - 1), k)); return g; }
+  function TX(s, x, y, size, col, o) { o = o || {}; c.font = (o.w || 600) + " " + size + "px " + (o.f || SANS); c.textAlign = o.al || "center"; c.textBaseline = "middle"; if (o.ls) c.letterSpacing = o.ls + "px"; c.fillStyle = col; c.fillText(s, x, y); c.letterSpacing = "0px"; }
+  function shadow(x, y, rx, ry, a) { EL(x, y, rx, ry, RG(x, y, 0, rx, ["rgba(0,0,0," + (a || 0.55) + ")", "rgba(0,0,0,0)"])); }
+  function withShadow(blur, oy, a, fn) { c.save(); c.shadowColor = "rgba(0,0,0," + (a || 0.6) + ")"; c.shadowBlur = blur; c.shadowOffsetY = oy; fn(); c.restore(); }
+  // brillo pre-dibujado (rápido)
+  const GL = {}; function glowSprite(col) { if (GL[col]) return GL[col]; const s = document.createElement("canvas"); s.width = s.height = 128; const g = s.getContext("2d"); const r = g.createRadialGradient(64, 64, 0, 64, 64, 64); r.addColorStop(0, "rgba(" + col + ",1)"); r.addColorStop(0.25, "rgba(" + col + ",0.45)"); r.addColorStop(1, "rgba(" + col + ",0)"); g.fillStyle = r; g.fillRect(0, 0, 128, 128); GL[col] = s; return s; }
+  function glow(x, y, r, a, col) { if (a <= 0) return; c.save(); c.globalAlpha = clamp(a, 0, 1); c.globalCompositeOperation = "lighter"; c.drawImage(glowSprite(col || "255,170,90"), x - r, y - r, r * 2, r * 2); c.restore(); }
+  // ---------- cámara ----------
+  let CAM = { x: 540, y: 960, z: 1 };
+  function cam(x, y, z, sh, rot) { z = z || 1; let sx = 0, sy = 0; if (sh) { sx = nz(TT, 9, 1) * sh; sy = nz(TT, 8, 2) * sh; }
+    const dx = nz(TT, 0.12, 5) * 6, dy = nz(TT, 0.1, 9) * 6; CAM = { x: x, y: y, z: z };
+    c.setTransform(1, 0, 0, 1, 0, 0); c.translate(WD / 2 + sx, HT / 2 + sy); if (rot) c.rotate(rot); c.scale(z, z); c.translate(-x - dx / z, -y - dy / z); }
+  function screen() { c.setTransform(1, 0, 0, 1, 0, 0); }
+  // ---------- fondo: negro cálido, cuadrícula, foco y partículas ----------
+  const DOTS = []; for (let i = 0; i < 60; i++) DOTS.push([hash(i * 3.1), hash(i * 7.7), 2 + hash(i * 1.3) * 7, hash(i * 9.1), hash(i * 4.4)]);
+  function bg(t, o) { o = o || {}; const tint = o.tint || "255,170,90";
+    screen(); c.fillStyle = o.base || "#0b0a0a"; c.fillRect(0, 0, WD, HT);
+    // cuadrícula en el mundo (se mueve con la cámara)
+    c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.translate(WD / 2, HT / 2); c.scale(CAM.z, CAM.z); c.translate(-CAM.x, -CAM.y);
+    const g = o.grid || 135, x0 = Math.floor((CAM.x - 700 / CAM.z) / g) * g, y0 = Math.floor((CAM.y - 1100 / CAM.z) / g) * g;
+    c.strokeStyle = "rgba(" + tint + "," + (o.ga == null ? 0.075 : o.ga) + ")"; c.lineWidth = 2 / CAM.z; c.beginPath();
+    for (let x = x0; x < CAM.x + 700 / CAM.z; x += g) { c.moveTo(x, y0); c.lineTo(x, CAM.y + 1100 / CAM.z); }
+    for (let y = y0; y < CAM.y + 1100 / CAM.z; y += g) { c.moveTo(x0, y); c.lineTo(CAM.x + 700 / CAM.z, y); } c.stroke(); c.restore();
+    // foco
+    screen(); const sp = o.spot || [540, 1000, 900]; c.fillStyle = RG(sp[0], sp[1], 0, sp[2], ["rgba(" + tint + "," + (o.sa || 0.32) + ")", "rgba(" + tint + "," + ((o.sa || 0.32) * 0.35) + ")", "rgba(" + tint + ",0)"]); c.fillRect(0, 0, WD, HT);
+  }
+  function dust(t, o) { o = o || {}; screen(); const tint = o.tint || "255,175,100";
+    for (const d of DOTS) { const x = ((d[0] * 1.2 + Math.sin(t * 0.2 + d[3] * 9) * 0.03) % 1.2) * WD - 60, y = (((d[1] - t * 0.012 * (0.5 + d[4])) % 1 + 1) % 1) * HT; const tw = 0.35 + 0.35 * Math.sin(t * (0.8 + d[4]) + d[3] * 20);
+      glow(x, y, d[2] * 4, tw * (o.a || 0.8), tint); } }
+  function finish(t) { screen(); c.fillStyle = RG(540, 960, 520, 1250, ["rgba(0,0,0,0)", "rgba(0,0,0,0.72)"]); c.fillRect(0, 0, WD, HT); }
+  // ---------- etiqueta tipo "contador" ----------
+  function uiTag(x, y, small, big, k, o) { if (k <= 0) return; o = o || {}; c.save(); c.translate(x, y); const s = clamp(k, 0, 1.2); c.scale(s, s);
+    c.font = "700 " + (o.bs || 64) + "px " + MONO; const w = Math.max(c.measureText(big).width + 56, 190), h = (o.bs || 64) * 1.55 + (small ? 30 : 0);
+    withShadow(30, 10, 0.6, () => RR(-w / 2, -h / 2, w, h, 16, "rgba(18,16,16,0.92)")); RR(-w / 2, -h / 2, w, h, 16); ST(2.5, "rgba(255,255,255,0.32)");
+    if (small) TX(small, 0, -h / 2 + 26, 24, "rgba(255,255,255,0.6)", { w: 500 }); TX(big, 0, small ? 14 : 4, o.bs || 64, o.col || "#fff", { f: MONO, w: 700 }); c.restore(); }
+  // ---------- subtítulos estilo "editor de texto" ----------
+  const KEY = [1, 5, 12, 14, 24, 36, 41, 44, 53, 66, 70, 76, 85, 89, 107, 116, 119, 121, 126, 134, 142, 148, 157, 178, 180, 97]; // índices de palabras clave (recuadro azul)
+  const CH = []; { let cur = []; RAW.forEach((w, i) => { cur.push(i); const brk = /[.,;:?!…]$/.test(w[0]); if (brk || cur.length >= 4) { CH.push(cur); cur = []; } }); if (cur.length) CH.push(cur); }
+  function captions(t) { screen(); let ch = null; for (const g of CH) { if (RAW[g[0]][1] - 0.05 <= t) ch = g; }
+    if (!ch) return; const last = ch[ch.length - 1]; if (t > RAW[last][2] + 0.6) { const nx = CH[CH.indexOf(ch) + 1]; if (!nx || RAW[nx[0]][1] - 0.05 > t) return; }
+    const y = 372, size = 52; const parts = ch.map((i) => { const spoken = RAW[i][1] - 0.04 <= t; c.font = (spoken ? 700 : 500) + " " + size + "px " + SANS; return { i: i, s: RAW[i][0], spoken: spoken, w: c.measureText(RAW[i][0]).width }; });
+    const gap = 15, tw = parts.reduce((a, p) => a + p.w, 0) + gap * (parts.length - 1); let x = 540 - tw / 2;
+    for (const p of parts) { const key = KEY.includes(p.i) && p.spoken;
+      if (key) { const k = eo(RAW[p.i][1] - 0.04, RAW[p.i][1] + 0.12, t); c.save(); c.globalAlpha = k; RR(x - 10, y - 36, p.w + 20, 74, 6, "rgba(40,82,220,0.55)"); RR(x - 10, y - 36, p.w + 20, 74, 6); ST(3, "#4f7dff");
+        for (const [hx, hy] of [[x - 10, y - 36], [x + p.w + 10, y + 38]]) { c.beginPath(); c.arc(hx, hy, 7, 0, TAU); F("#4f7dff"); } c.restore(); }
+      c.save(); c.shadowColor = "rgba(0,0,0,0.8)"; c.shadowBlur = 12; TX(p.s, x + p.w / 2, y + 2, size, p.spoken ? "#fff" : "rgba(255,255,255,0.42)", { w: p.spoken ? 700 : 500 }); c.restore(); x += p.w + gap; }
+  }
+  // ================= OBJETOS (sin contornos: degradados, sombras y brillos) =================
+  const WARM = "255,170,90", COLD = "140,190,255", GERM = "120,255,150", REDC = "255,70,60";
+  // --- hospital neoclásico de noche ---
+  function hospital(t, o) { o = o || {}; const X = 140, Y = 700, W = 800, H = 640;
+    shadow(540, Y + H + 20, 560, 60, 0.7);
+    RR(X, Y, W, H, 4, LG(0, Y, 0, Y + H, ["#5e4f42", "#3a3029", "#241d19"])); // fachada
+    c.fillStyle = LG(X, 0, X + W, 0, ["rgba(0,0,0,0.35)", "rgba(255,200,150,0.06)", "rgba(0,0,0,0.4)"]); c.fillRect(X, Y, W, H);
+    P([X - 40, Y + 6, 540, Y - 230, X + W + 40, Y + 6]); F(LG(0, Y - 230, 0, Y, ["#6e5c4c", "#44372e"])); P([X + 60, Y - 14, 540, Y - 180, X + W - 60, Y - 14]); F("#2c241f");
+    RR(X - 50, Y - 4, W + 100, 34, 3, LG(0, Y, 0, Y + 34, ["#7a6656", "#4a3c33"])); RR(X - 30, Y + H - 30, W + 60, 34, 3, "#3e332b");
+    TX("HOSPITAL GENERAL", 540, Y - 62, 30, "rgba(255,225,190,0.75)", { w: 700, ls: 4 });
+    for (let r = 0; r < 3; r++) for (let i = 0; i < 6; i++) { const x = X + 52 + i * 128, y = Y + 70 + r * 170, lit = ((i * 5 + r * 3) % 4) !== 0 && !(o.dark && i % 2);
+      const fl = lit ? 0.85 + 0.15 * nz(t, 0.7, i + r * 9) : 0; RR(x, y, 72, 112, [36, 36, 3, 3], lit ? LG(0, y, 0, y + 112, ["#ffd98a", "#e8913c"]) : "#15110f");
+      c.fillStyle = "rgba(40,25,15,0.6)"; c.fillRect(x + 34, y, 4, 112); c.fillRect(x, y + 56, 72, 4); if (lit) glow(x + 36, y + 56, 120, 0.35 * fl, WARM); }
+    for (const cx of [X + 22, X + 278, X + W - 278, X + W - 22]) { RR(cx - 16, Y + 30, 32, H - 60, 3, LG(cx - 16, 0, cx + 16, 0, ["#3d322a", "#857060", "#3d322a"])); }
+    const dk = o.door == null ? 0.25 : o.door; RR(480, Y + H - 260, 120, 230, [60, 60, 0, 0], "#120d0b"); RR(480, Y + H - 260, 120 * dk, 230, [60, 0, 0, 0], LG(0, Y + H - 260, 0, Y + H, ["#ffe2a8", "#f0a050"]));
+    glow(540, Y + H - 120, 260, 0.5 * dk + 0.15, WARM); for (let s = 0; s < 3; s++) RR(440 - s * 30, Y + H + s * 18 - 2, 200 + s * 60, 18, 2, s % 2 ? "#4b3e35" : "#3a3029");
+  }
+  // --- cuna de madera vacía ---
+  function cradle(t, x, y, s) { c.save(); c.translate(x, y); c.scale(s, s); shadow(0, 230, 330, 40, 0.7); c.rotate(Math.sin(t * 1.6) * 0.05);
+    c.beginPath(); c.ellipse(0, 210, 330, 60, 0, 0, PI); c.lineWidth = 22; c.strokeStyle = LG(-330, 0, 330, 0, ["#3a2414", "#8a5a34", "#3a2414"]); c.stroke();
+    for (const sx of [-1, 1]) { LN(sx * 200, 160, sx * 230, 240, 18, "#5a3a22"); }
+    c.beginPath(); c.moveTo(-300, -40); c.quadraticCurveTo(-310, 170, 0, 180); c.quadraticCurveTo(310, 170, 300, -40); c.closePath(); F(LG(0, -40, 0, 180, ["#a06c40", "#6a4426", "#3e2715"]));
+    c.save(); c.clip(); for (let i = -6; i <= 6; i++) { c.fillStyle = "rgba(0,0,0,0.18)"; c.fillRect(i * 46 - 4, -60, 8, 260); } c.restore();
+    EL(0, -40, 300, 60, LG(0, -100, 0, 20, ["#d9c6a8", "#a58c6c"])); EL(0, -36, 270, 46, "#2a1d14");
+    EL(-120, -50, 90, 34, LG(0, -80, 0, -20, ["#f6efe4", "#cfc3b2"])); P([-40, -60, 250, -50, 260, -20, -30, -18]); F(LG(0, -60, 0, -18, ["#a9c0dc", "#6d86a8"]));
+    c.beginPath(); c.moveTo(-300, -40); c.quadraticCurveTo(-330, -300, 0, -320); c.quadraticCurveTo(160, -320, 230, -230); c.lineTo(160, -200); c.quadraticCurveTo(80, -270, 0, -268); c.quadraticCurveTo(-250, -250, -240, -40); c.closePath(); F(LG(0, -320, 0, -40, ["#e9e1d2", "#b5a993"]));
+    c.restore(); }
+  // --- vela (lit: encendida; outAt: momento en que se apaga) ---
+  function candle(x, y, s, t, o) { o = o || {}; const out = o.outAt != null && t >= o.outAt; const ka = o.outAt != null ? clamp((t - o.outAt) / 1.6, 0, 1) : 0;
+    c.save(); c.translate(x, y); c.scale(s, s); shadow(0, 6, 60, 12, 0.6);
+    RR(-34, -150, 68, 150, [10, 10, 4, 4], LG(-34, 0, 34, 0, ["#b9a98e", "#f3ead6", "#cbbb9e", "#8a7a62"])); EL(0, -150, 34, 9, "#fff6e2"); EL(0, -150, 26, 6, "#e9dcc0");
+    LN(0, -150, 0, -170, 4, "#2a1d12");
+    if (!out) { const f = 1 + 0.08 * nz(t, 2.2, x * 0.01 + y * 0.003), sw = nz(t, 1.3, x) * 4; glow(0, -200, 130 * f, 0.55, WARM); glow(0, -195, 45, 0.6, "255,220,150");
+      c.beginPath(); c.moveTo(-14, -178); c.quadraticCurveTo(-18 + sw, -215 * f, sw, -248 * f); c.quadraticCurveTo(18 + sw, -215 * f, 14, -178); c.quadraticCurveTo(0, -165, -14, -178); F(LG(0, -248, 0, -168, ["rgba(255,190,90,0.2)", "#ffb347", "#fff4c8"]));
+      EL(0, -182, 6, 10, "rgba(120,160,255,0.7)"); }
+    else { glow(0, -172, 14, (1 - ka) * 0.9, "255,90,30"); for (let i = 0; i < 3; i++) { const k = clamp(ka * 1.4 - i * 0.15, 0, 1); if (k <= 0 || k >= 1) continue; c.save(); c.globalAlpha = (1 - k) * 0.55; c.beginPath(); c.moveTo(0, -172);
+      for (let j = 1; j < 12; j++) c.lineTo(Math.sin(j * 0.8 + t * 3 + i) * 14 * j / 4, -172 - j * 22 * (0.4 + k)); ST(5 - i, "rgba(200,200,200,1)"); c.restore(); } }
+    c.restore(); }
+  // --- cuarto visto desde arriba (plano) ---
+  function roomTop(x, y, w, h, t, o) { o = o || {}; shadow(x + w / 2, y + h / 2 + 30, w * 0.65, h * 0.6, 0.6);
+    RR(x - 22, y - 22, w + 44, h + 44, 8, "#1b1716"); RR(x, y, w, h, 4, LG(x, y, x + w, y + h, o.floor || ["#6b4e36", "#4b3626"]));
+    c.save(); RR(x, y, w, h, 4); c.clip(); for (let i = 0; i < w / 40; i++) { c.fillStyle = i % 2 ? "rgba(0,0,0,0.12)" : "rgba(255,255,255,0.03)"; c.fillRect(x + i * 40, y, 40, h); }
+    const n = o.beds || 6; for (let i = 0; i < n; i++) { const bx = x + 40 + (i % 2) * (w - 200), by = y + 50 + Math.floor(i / 2) * ((h - 100) / Math.ceil(n / 2)); RR(bx, by, 120, 190, 8, "#3a2a20"); RR(bx + 8, by + 8, 104, 174, 6, "#e9e2d4"); RR(bx + 16, by + 14, 88, 40, 10, "#fffaf0"); RR(bx + 8, by + 80, 104, 102, 6, o.sheet || "#9fb4cf"); }
+    c.fillStyle = RG(x + w / 2, y + h / 2, 0, Math.max(w, h) * 0.7, ["rgba(" + (o.light || WARM) + ",0.22)", "rgba(0,0,0,0.25)"]); c.fillRect(x, y, w, h); c.restore();
+    RR(x + w / 2 - 50, y + h + 4, 100, 18, 3, "#0b0909"); }
+  // --- silueta de espaldas (mujer: falda; hombre: saco). rim = color del contraluz ---
+  function silhouette(x, y, s, o) { o = o || {}; c.save(); c.translate(x, y); c.scale(s, s);
+    const path = () => { c.beginPath(); if (o.kind === "woman") { c.moveTo(-170, 420); c.quadraticCurveTo(-150, 80, -120, -20); c.quadraticCurveTo(-110, -90, -60, -110); c.lineTo(60, -110); c.quadraticCurveTo(110, -90, 120, -20); c.quadraticCurveTo(150, 80, 170, 420); c.closePath(); }
+      else { c.moveTo(-200, 420); c.lineTo(-200, 40); c.quadraticCurveTo(-190, -80, -70, -110); c.lineTo(70, -110); c.quadraticCurveTo(190, -80, 200, 40); c.lineTo(200, 420); c.closePath(); }
+      c.moveTo(60, -180); c.arc(0, -180, 70, 0, TAU); if (o.kind === "woman") { c.moveTo(48, -250); c.arc(0, -250, 48, 0, TAU); } if (o.hat) { c.rect(-70, -300, 140, 90); c.rect(-105, -222, 210, 18); } };
+    c.save(); path(); c.lineWidth = 9 / s; c.strokeStyle = "rgba(" + (o.rim || "255,170,90") + ",0.42)"; c.stroke(); c.restore(); path(); F(o.fill || "#0c0a0a"); c.save(); path(); c.clip(); const r = o.rim || "255,170,90"; c.fillStyle = RG(o.lx || 0, o.ly || -600, 50, 700, ["rgba(" + r + ",0.55)", "rgba(" + r + ",0.06)", "rgba(" + r + ",0)"]); c.fillRect(-300, -400, 600, 900); c.restore();
+    c.restore(); }
+  // --- puerta alta con luz ---
+  function door(x, y, w, h, k, t, o) { o = o || {}; RR(x - 30, y - 30, w + 60, h + 30, [w, w, 0, 0], "#1c1513"); RR(x, y, w, h, [w / 2, w / 2, 0, 0], "#0e0a09");
+    const gw = w * clamp(k, 0, 1); c.save(); RR(x, y, w, h, [w / 2, w / 2, 0, 0]); c.clip(); c.fillStyle = LG(0, y, 0, y + h, ["#fff0c8", "#ffb35a"]); c.fillRect(x + w / 2 - gw / 2, y, gw, h); c.restore();
+    glow(x + w / 2, y + h * 0.55, 380 * (0.3 + k), 0.55 * (0.2 + k), o.tint || WARM); c.fillStyle = LG(0, y + h, 0, y + h + 500, ["rgba(255,190,110," + 0.3 * k + ")", "rgba(255,190,110,0)"]); P([x + w / 2 - gw / 2, y + h, x + w / 2 + gw / 2, y + h, x + w / 2 + gw * 1.6, y + h + 500, x + w / 2 - gw * 1.6, y + h + 500]); c.fill();
+    if (o.sign) { RR(x + w / 2 - 110, y - 110, 220, 64, 6, "#2a201b"); TX(o.sign, x + w / 2, y - 76, 34, "rgba(255,220,180,0.9)", { w: 700, ls: 3 }); } }
+  // --- lámpara de aceite ---
+  function lamp(x, y, s, t) { c.save(); c.translate(x, y); c.scale(s, s); glow(0, -110, 420, 0.5 + 0.05 * nz(t, 1.5, 3), WARM); shadow(0, 8, 90, 16);
+    EL(0, -20, 80, 30, LG(-80, 0, 80, 0, ["#6b4a1c", "#d9a44a", "#6b4a1c"])); RR(-24, -70, 48, 40, 6, "#8a6428");
+    c.beginPath(); c.moveTo(-34, -70); c.quadraticCurveTo(-70, -130, -26, -200); c.lineTo(26, -200); c.quadraticCurveTo(70, -130, 34, -70); c.closePath(); F("rgba(255,240,210,0.16)"); c.save(); c.clip(); glow(0, -120, 70, 0.9, "255,210,140"); c.restore();
+    const f = 1 + 0.07 * nz(t, 2, 1); c.beginPath(); c.moveTo(-10, -90); c.quadraticCurveTo(0, -150 * f, 10, -90); F("#ffd27a"); c.restore(); }
+  // --- libro de registros con cuentas ---
+  function ledger(x, y, s, t, k) { c.save(); c.translate(x, y); c.scale(s, s); withShadow(40, 20, 0.7, () => RR(-330, -200, 660, 400, 10, "#3a2418"));
+    RR(-315, -190, 310, 380, 4, LG(0, -190, 0, 190, ["#efe3c8", "#d8c7a4"])); RR(5, -190, 310, 380, 4, LG(0, -190, 0, 190, ["#efe3c8", "#d2c09c"])); LN(0, -190, 0, 190, 6, "rgba(0,0,0,0.25)");
+    TX("SALA 1", -160, -150, 30, "#5a2a1a", { w: 700, f: MONO }); TX("SALA 2", 160, -150, 30, "#2a4a2a", { w: 700, f: MONO });
+    for (let r = 0; r < 6; r++) { const kk = clamp(k * 7 - r, 0, 1); if (kk <= 0) continue; c.save(); c.globalAlpha = kk;
+      TX(["1841", "1842", "1843", "1844", "1845", "1846"][r], -260, -90 + r * 50, 22, "#6a5a45", { f: MONO, w: 400 }); TX(["7.8%", "15.8%", "9.0%", "8.2%", "6.8%", "11.4%"][r], -110, -90 + r * 50, 28, "#a2301f", { f: MONO, w: 700 });
+      TX(["3.5%", "7.6%", "6.0%", "2.3%", "2.0%", "2.8%"][r], 160, -90 + r * 50, 28, "#2e6a32", { f: MONO, w: 700 }); c.restore(); }
+    c.restore(); }
+  // --- bisturí grande metálico ---
+  function scalpel(x, y, s, rot) { c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s); glow(0, 0, 500, 0.2, WARM);
+    RR(-520, -26, 420, 52, 12, LG(0, -26, 0, 26, ["#9aa2ac", "#eef2f6", "#6d747c", "#3c4146"])); for (let i = 0; i < 9; i++) LN(-480 + i * 40, -18, -470 + i * 40, 18, 3, "rgba(0,0,0,0.25)");
+    c.beginPath(); c.moveTo(-100, -18); c.lineTo(250, -18); c.quadraticCurveTo(380, -10, 420, 30); c.quadraticCurveTo(250, 40, -100, 18); c.closePath(); F(LG(0, -18, 0, 36, ["#ffffff", "#c9d0d8", "#7b838c"]));
+    LN(-90, -12, 300, -14, 3, "rgba(255,255,255,0.9)"); c.restore(); }
+  function drop(x, y, r) { c.beginPath(); c.moveTo(x, y - r * 1.6); c.quadraticCurveTo(x + r, y - r * 0.2, x + r, y + r * 0.3); c.arc(x, y + r * 0.3, r, 0, PI); c.quadraticCurveTo(x - r, y - r * 0.2, x, y - r * 1.6); F(LG(x - r, 0, x + r, 0, ["#7a0c0c", "#e2342a", "#7a0c0c"])); EL(x - r * 0.35, y, r * 0.18, r * 0.3, "rgba(255,255,255,0.6)"); }
+  // --- mesa de autopsia vista desde arriba con sábana ---
+  function slab(x, y, s, t) { c.save(); c.translate(x, y); c.scale(s, s); shadow(0, 30, 300, 520, 0.7); RR(-230, -470, 460, 940, 20, LG(-230, 0, 230, 0, ["#5f666d", "#a5adb5", "#5f666d"]));
+    c.beginPath(); c.moveTo(-150, 420); c.quadraticCurveTo(-190, 0, -140, -300); c.quadraticCurveTo(-100, -420, 0, -420); c.quadraticCurveTo(100, -420, 140, -300); c.quadraticCurveTo(190, 0, 150, 420); c.closePath(); F(LG(-180, 0, 180, 0, ["#9ea6ae", "#f1f3f5", "#b8bfc6"]));
+    for (let i = 0; i < 5; i++) { c.beginPath(); c.moveTo(-120 + i * 60, -200); c.quadraticCurveTo(-110 + i * 55, 100, -130 + i * 65, 400); ST(4, "rgba(0,0,0,0.08)"); } c.restore(); }
+  // --- termómetro antiguo ---
+  function thermometer(x, y, s, k) { c.save(); c.translate(x, y); c.scale(s, s); glow(0, 0, 500, 0.18, WARM);
+    RR(-46, -560, 92, 1040, 46, "rgba(220,235,245,0.18)"); RR(-46, -560, 92, 1040, 46); ST(4, "rgba(255,255,255,0.35)"); EL(0, 540, 90, 90, "rgba(220,235,245,0.2)");
+    const top = mix(330, -380, k); RR(-16, top, 32, 540 - top, 16, LG(-16, 0, 16, 0, ["#8a0c0c", "#ff3b2f", "#8a0c0c"])); EL(0, 540, 70, 70, RG(-20, 520, 5, 80, ["#ff7a6a", "#d11a12", "#6a0606"]));
+    glow(0, top, 120, 0.4 * k, REDC); for (let i = 0; i <= 7; i++) { const yy = 330 - i * 101; LN(60, yy, i % 2 ? 90 : 110, yy, 4, "rgba(255,255,255,0.55)"); if (i % 2 === 0) TX((35 + i) + "°", 170, yy, 34, "rgba(255,255,255,0.6)", { f: MONO }); }
+    LN(-26, -520, -26, 460, 8, "rgba(255,255,255,0.25)"); c.restore(); }
+  // --- huella de zapato ---
+  function shoe(x, y, rot, a, col) { c.save(); c.translate(x, y); c.rotate(rot); c.globalAlpha = a; EL(0, -22, 22, 34, col || "rgba(20,14,10,0.85)"); EL(0, 34, 17, 20, col || "rgba(20,14,10,0.85)"); c.restore(); }
+  function germDot(x, y, r, t, ph, a) { const xx = x + Math.sin(t * 2 + ph) * 4, yy = y + Math.cos(t * 1.7 + ph) * 4; glow(xx, yy, r * 4, 0.7 * (a == null ? 1 : a), GERM); EL(xx, yy, r, r, "rgba(170,255,190," + (a == null ? 1 : a) + ")"); }
+  // --- palangana con agua (vista 3/4) ---
+  function basin(x, y, s, t, o) { o = o || {}; c.save(); c.translate(x, y); c.scale(s, s); shadow(0, 210, 380, 50, 0.7);
+    c.beginPath(); c.moveTo(-360, 0); c.quadraticCurveTo(-330, 200, 0, 210); c.quadraticCurveTo(330, 200, 360, 0); c.closePath(); F(LG(-360, 0, 360, 0, ["#9aa4ad", "#f4f6f8", "#c3cad1", "#7a848d"]));
+    EL(0, 0, 360, 90, LG(0, -90, 0, 90, ["#dfe5ea", "#ffffff"])); EL(0, 6, 330, 74, LG(0, -70, 0, 80, ["#2a6f8f", "#5fb6d6", "#9ad8ee"]));
+    c.save(); EL(0, 6, 330, 74); c.clip(); for (let i = 0; i < 4; i++) { const k = ((t * 0.6 + i / 4) % 1); c.save(); c.globalAlpha = (1 - k) * 0.6; EL(o.rx || 0, 6, 40 + k * 300, 10 + k * 66); ST(3, "#e6f8ff"); c.restore(); }
+    if (o.green) for (let i = 0; i < 18; i++) germDot(-260 + hash(i) * 520, -40 + hash(i + 5) * 90, 5, t, i, o.green); c.restore(); c.restore(); }
+  function bottle(x, y, s, rot, t, pour) { c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s); withShadow(30, 14, 0.5, () => RR(-70, -190, 140, 300, 30, LG(-70, 0, 70, 0, ["#1f5a3a", "#5fbf8a", "#1f5a3a"])));
+    RR(-26, -270, 52, 90, 8, "#2a6a46"); RR(-32, -300, 64, 36, 6, "#c9b27a"); RR(-56, -90, 112, 110, 6, "#efe6cf"); TX("CLORO", 0, -36, 32, "#1b3d2a", { w: 700, f: MONO }); LN(-60, -150, -60, 60, 8, "rgba(255,255,255,0.35)"); c.restore(); }
+  function stream(x1, y1, x2, y2, w, t) { c.save(); c.beginPath(); c.moveTo(x1 - w / 2, y1); c.quadraticCurveTo(x1, (y1 + y2) / 2, x2 - w / 3, y2); c.lineTo(x2 + w / 3, y2); c.quadraticCurveTo(x1 + w, (y1 + y2) / 2, x1 + w / 2, y1); c.closePath(); F(LG(x1 - w, 0, x1 + w, 0, ["rgba(150,220,255,0.35)", "rgba(230,250,255,0.85)", "rgba(150,220,255,0.35)"])); c.restore(); }
+  // --- mano de silueta (desde arriba) ---
+  function handTop(x, y, s, rot, o) { o = o || {}; c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s); const col = o.col || "#d9b99a";
+    const pth = () => { c.beginPath(); c.roundRect(-110, -60, 220, 230, 90); for (const [fx, fy, h, w, r] of [[-82, -60, 170, 44, -0.08], [-30, -80, 215, 46, -0.02], [24, -76, 205, 46, 0.03], [74, -50, 160, 42, 0.1]]) { c.save(); c.translate(fx, fy); c.rotate(r); c.roundRect(-w / 2, -h, w, h + 30, w / 2); c.restore(); }
+      c.save(); c.translate(-108, 60); c.rotate(-0.9); c.roundRect(-24, -150, 48, 170, 24); c.restore(); c.rect(-90, 150, 180, 400); };
+    pth(); F(LG(-120, 0, 120, 0, [o.dark || "#8a6a52", col, o.dark || "#8a6a52"])); if (o.sleeve) RR(-110, 260, 220, 400, 30, o.sleeve); c.restore(); }
+  // --- calendario que cambia de hoja ---
+  function calendar(x, y, s, a, b, k) { c.save(); c.translate(x, y); c.scale(s, s); withShadow(40, 18, 0.7, () => RR(-200, -230, 400, 460, 22, "#f5f2ec"));
+    RR(-200, -230, 400, 110, [22, 22, 0, 0], LG(0, -230, 0, -120, ["#e8473d", "#b5231c"])); TX("AÑO", 0, -158, 40, "#fff", { w: 700, ls: 6 }); for (const sx of [-110, 110]) RR(sx - 12, -260, 24, 70, 12, "#3a3a3a");
+    const showB = k > 0.5; TX(showB ? b : a, 0, 50, 150, "#141414", { f: MONO, w: 700 });
+    if (k > 0 && k < 1) { const f = Math.abs(Math.cos(k * PI)); c.save(); c.translate(0, -120); c.scale(1, k < 0.5 ? f : -f); RR(-200, 0, 400, 350, [0, 0, 22, 22], k < 0.5 ? "#fbf9f5" : "#e6e2da"); if (k < 0.5) TX(a, 0, 170, 150, "#141414", { f: MONO, w: 700 }); c.restore(); }
+    c.restore(); }
+  // --- ventana con barrotes y luz de luna ---
+  function cellWindow(x, y, s, t) { c.save(); c.translate(x, y); c.scale(s, s); RR(-200, -260, 400, 520, 6, "#14161d"); c.fillStyle = LG(0, -260, 0, 260, ["#33456e", "#1c2742"]); c.fillRect(-180, -240, 360, 480);
+    EL(70, -120, 60, 60, "#f2efe0"); glow(70, -120, 220, 0.5, COLD); for (let i = -2; i <= 2; i++) RR(i * 72 - 9, -250, 18, 500, 9, LG(i * 72 - 9, 0, i * 72 + 9, 0, ["#22252c", "#6a707c", "#22252c"])); RR(-190, -20, 380, 16, 8, "#4a505b"); c.restore(); }
+  // --- círculo de microscopio con gérmenes ---
+  function lens(cx, cy, r, t, k) { c.save(); EL(cx, cy, r + 26, r + 26, "#050505"); c.beginPath(); c.arc(cx, cy, r, 0, TAU); c.clip(); c.fillStyle = RG(cx, cy, 0, r, ["#1c3a34", "#0d1f1c", "#030807"]); c.fillRect(cx - r, cy - r, r * 2, r * 2);
+    for (let i = 0; i < 26; i++) { const a = hash(i) * TAU + t * 0.15 * (hash(i + 3) - 0.5), d = hash(i + 7) * r * 0.85, x = cx + Math.cos(a) * d, y = cy + Math.sin(a) * d, kk = clamp(k * 2 - hash(i + 2), 0, 1); if (kk <= 0) continue;
+      c.save(); c.globalAlpha = kk; c.translate(x, y); c.rotate(hash(i + 11) * PI + t * 0.3 * (hash(i) - 0.5)); glow(0, 0, 90, 0.35, GERM);
+      if (i % 3) { RR(-38, -13, 76, 26, 13, LG(0, -13, 0, 13, ["#b6ffc8", "#3fc86a", "#1e7a3c"])); } else { EL(0, 0, 18, 18, RG(-5, -5, 2, 20, ["#d8ffe0", "#4fd47a", "#1e7a3c"])); EL(30, 4, 15, 15, RG(25, 0, 2, 16, ["#d8ffe0", "#4fd47a", "#1e7a3c"])); } c.restore(); }
+    for (let i = 0; i < 3; i++) { const kk = ((t * 0.5 + i / 3) % 1); c.save(); c.globalAlpha = (1 - kk) * 0.5; EL(cx, cy, r * kk, r * kk); ST(3, "rgba(160,255,190,1)"); c.restore(); }
+    c.fillStyle = RG(cx - r * 0.3, cy - r * 0.3, 0, r * 1.2, ["rgba(255,255,255,0.08)", "rgba(0,0,0,0)", "rgba(0,0,0,0.55)"]); c.fillRect(cx - r, cy - r, r * 2, r * 2); c.restore(); }
+  function brackets(cx, cy, w, h, col, k) { c.save(); c.globalAlpha = k; const L = 50; for (const [sx, sy] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) { const x = cx + sx * w / 2, y = cy + sy * h / 2; c.beginPath(); c.moveTo(x, y - sy * L); c.lineTo(x, y); c.lineTo(x - sx * L, y); ST(5, col); } c.restore(); }
+  // --- lavabo moderno con grifo ---
+  function sink(x, y, s, t, run) { c.save(); c.translate(x, y); c.scale(s, s); shadow(0, 190, 420, 50, 0.6);
+    RR(-460, -60, 920, 60, 10, LG(0, -60, 0, 0, ["#eef3f6", "#b9c3ca"])); c.beginPath(); c.moveTo(-380, 0); c.quadraticCurveTo(-360, 200, 0, 210); c.quadraticCurveTo(360, 200, 380, 0); c.closePath(); F(LG(-380, 0, 380, 0, ["#aeb9c1", "#ffffff", "#c9d2d8"]));
+    RR(-40, -360, 80, 300, 20, LG(-40, 0, 40, 0, ["#7d8790", "#f4f7fa", "#8a949c"])); RR(-40, -380, 300, 70, 35, LG(0, -380, 0, -310, ["#f4f7fa", "#8a949c"])); RR(200, -330, 70, 40, 12, "#9aa4ad");
+    if (run) stream(235, -300, 235, 150, 34, t); c.restore(); }
+  // ================= ESCENAS =================
+  const A = (p, af) => at(p, af);
+  const ESTE = A("este"), NADIE = A("nadie"), BEBE = A("bebe"), VIENA = A("en", 5.6), DOS = A("dos"), ENLA = A("en", 8.1), PARTE = A("parteras"), CASI = A("casi"), BIEN = A("bien"),
+    PERO = A("pero"), DOCT = A("doctores"), MORIA = A("moria"), DIEZ = A("diez"), LAS = A("las", 14.8), SUPL = A("suplicaban"), AHI = A("ahi"), UN = A("un", 17), IGNAZ = A("ignaz"), NOENT = A("no", 19), HASTA = A("hasta"),
+    CORTA = A("corta"), BIST = A("bisturi"), MIENTRAS = A("mientras"), CADAVER = A("cadaver"), MUERE = A("muere"), FIEBRE = A("fiebre"), MAMAS2 = A("mamas", 25), YENT = A("y", 26.5), VE = A("ve"), LOSDOC = A("los", 27.8),
+    CADAVERES = A("cadaveres"), DIRECTO = A("directo"), PARTOS2 = A("partos", 29.9), SIN = A("sin", 30.5), MANOS1 = A("manos", 31), LES = A("les"), SIMPLE = A("simple"), LAVENSE = A("lavense"), CLORO = A("cloro"),
+    MUERTES = A("muertes"), BAJAN = A("bajan"), CIEN = A("cien"), PERO2 = A("pero", 38), OFENDEN = A("ofenden"), INSIN = A("insinuas"), MATAMOS = A("matamos"), SEBURLAN = A("se", 42.3), SACAN = A("sacan"), HOSP2 = A("hospital", 43.9),
+    ANOS = A("anos"), ENCERR = A("encerrado"), MANIC = A("manicomio"), DONDE2 = A("donde", 47.4), HERIDA = A("herida"), INFECT = A("infectada"), LOQUE = A("lo", 49.4), GERMW = A("germenes"), BICHOS = A("bichos"),
+    VIAJAN = A("viajan"), MANOS2 = A("manos", 54), PORESO = A("por", 55.3), TOCARTE = A("tocarte"), TODOS = A("todos", 57), SELAVAN = A("se", 58.5), LAVAN = A("lavan");
+  const bump = (t0, t, d) => 1 + 0.06 * Math.exp(-Math.max(0, t - t0) / (d || 0.25)) * (t >= t0 ? 1 : 0);
+  const SH = [
+    // 1846 — el hospital
+    [0, (t) => { const k = eio(0, ESTE + 1.4, t); cam(540, mix(860, 1000, k), mix(1.55, 1.0, k)); bg(t, { spot: [540, 1050, 950] }); cam(540, mix(860, 1000, k), mix(1.55, 1.0, k)); hospital(t, { door: 0.2 }); dust(t);
+      screen(); const yr = Math.round(mix(1700, 1846, eo(0.15, 1.5, t))); uiTag(540, 1600, "Viena, Austria", String(yr), pop(0.15, t), { bs: 84 }); }],
+    [ESTE, (t) => { const u = t - ESTE; cam(540, mix(1000, 1180, eo(ESTE, NADIE, t)), mix(1.0, 1.5, eio(ESTE, NADIE, t))); bg(t, { spot: [540, 1150, 900] }); cam(540, mix(1000, 1180, eo(ESTE, NADIE, t)), mix(1.0, 1.5, eio(ESTE, NADIE, t))); hospital(t, { door: mix(0.2, 0.7, eo(ESTE, NADIE, t)) }); dust(t); }],
+    // cuna vacía
+    [NADIE, (t) => { const k = eo(NADIE, VIENA, t); cam(540, 1040, mix(1.15, 1.0, k)); bg(t, { spot: [540, 900, 800], sa: 0.36 }); cam(540, 1040, mix(1.15, 1.0, k)); cradle(t, 540, 1150, 1.15); dust(t);
+      screen(); if (t > BEBE - 0.1) { c.save(); c.globalAlpha = eo(BEBE - 0.1, BEBE + 0.2, t) * 0.9; LN(380, 1550, 700, 1550, 0, "#0000"); c.restore(); uiTag(540, 1580, "nacimientos", "✕  0 quieren ir", pop(BEBE - 0.1, t), { bs: 46, col: "#ff8a7a" }); } }],
+    // dos salas (plano desde arriba)
+    [VIENA, (t) => { const k = eio(VIENA, ENLA, t); const z = mix(0.78, 0.9, k); cam(540, 1000, z); bg(t, { spot: [540, 1000, 1000], sa: 0.25 }); cam(540, 1000, z);
+      roomTop(80, 560, 420, 860, t, { beds: 6 }); roomTop(580, 560, 420, 860, t, { beds: 6, floor: ["#5e5546", "#3e382e"] }); dust(t, { a: 0.5 });
+      screen(); uiTag(306, 470, "", "Sala 1", pop(DOS, t), { bs: 50 }); uiTag(774, 470, "", "Sala 2", pop(DOS + 0.25, t), { bs: 50 }); }],
+    // parteras: velas encendidas
+    [ENLA, (t) => { const k = eo(ENLA, PERO, t); cam(540, 1080, mix(1.08, 1.0, k)); bg(t, { spot: [540, 1150, 950], sa: 0.38 }); cam(540, 1080, mix(1.08, 1.0, k));
+      for (let i = 0; i < 10; i++) { const x = 160 + (i % 5) * 190, y = 1060 + Math.floor(i / 5) * 360; const on = t > CASI + i * 0.06 - 0.6; if (on) candle(x, y, 0.95, t); } dust(t);
+      screen(); uiTag(540, 560, "sala 2", "Parteras", pop(PARTE - 0.1, t), { bs: 64 }); if (t > BIEN - 0.1) uiTag(540, 1790, "", "✓ casi todas bien", pop(BIEN - 0.1, t), { bs: 44, col: "#9dffb5" }); }],
+    // doctores: una de cada diez se apaga
+    [PERO, (t) => { const k = eo(PERO, LAS, t); cam(540, 1080, mix(1.0, 1.1, k), t > DIEZ && t < DIEZ + 0.4 ? 8 : 0); bg(t, { spot: [540, 1150, 950], sa: t > DIEZ ? 0.22 : 0.32, tint: t > DIEZ ? "255,110,80" : WARM }); cam(540, 1080, mix(1.0, 1.1, k), t > DIEZ && t < DIEZ + 0.4 ? 8 : 0);
+      for (let i = 0; i < 10; i++) { const x = 160 + (i % 5) * 190, y = 1060 + Math.floor(i / 5) * 360; candle(x, y, 0.95, t, i === 7 ? { outAt: DIEZ } : {}); } dust(t);
+      screen(); uiTag(540, 560, "sala 1", "Doctores", pop(DOCT - 0.1, t), { bs: 64 }); if (t > MORIA) uiTag(540, 1790, "mueren", "1 / 10", pop(DIEZ - 0.05, t), { bs: 64, col: "#ff8a7a" }); }],
+    // mamá suplicando frente a la puerta
+    [LAS, (t) => { const k = eo(LAS, UN, t); cam(540, mix(1050, 980, k), mix(1.0, 1.12, k)); bg(t, { spot: [540, 800, 900], sa: 0.18 }); cam(540, mix(1050, 980, k), mix(1.0, 1.12, k));
+      door(390, 660, 300, 560, mix(0.25, 0.5, k), t, { sign: "SALA 1" }); silhouette(540, 1380, 1.25, { kind: "woman", rim: "255,200,140", ly: -700, fill: "#171210" }); dust(t, { a: 0.6 }); }],
+    // Semmelweis en su escritorio (de espaldas)
+    [UN, (t) => { const k = eo(UN, HASTA, t); cam(540, mix(1050, 1000, k), mix(1.05, 1.15, k)); bg(t, { spot: [700, 800, 800], sa: 0.3 }); cam(540, mix(1050, 1000, k), mix(1.05, 1.15, k));
+      RR(-200, 980, 1480, 900, 0, LG(0, 980, 0, 1400, ["#3a2618", "#1c120c"])); lamp(860, 1030, 1.0, t); ledger(460, 1110, 1.0, t, eo(NOENT - 0.6, HASTA, t)); silhouette(470, 1640, 1.3, { kind: "man", rim: "255,180,110", lx: 300, ly: -700 }); dust(t);
+      screen(); uiTag(540, 560, "médico · 28 años", "Ignaz Semmelweis", pop(IGNAZ - 0.1, t), { bs: 52 }); }],
+    // el bisturí corta
+    [HASTA, (t) => { const k = eio(HASTA, MIENTRAS, t); cam(540, 960, mix(1.25, 1.0, k)); bg(t, { spot: [540, 960, 800], sa: 0.3 }); cam(540, 960, mix(1.25, 1.0, k));
+      handTop(560, 1300, 1.6, 0.0, { col: "#c9a688", sleeve: "#2a2522" }); const sk = eo(CORTA, CORTA + 0.35, t); scalpel(mix(1100, 640, sk), mix(620, 720, sk), 0.95, 2.6);
+      if (t > CORTA + 0.3) { const dk = clamp((t - CORTA - 0.3) / 1.0, 0, 1); drop(612, 760 + dk * 380, 20 * clamp(dk * 3, 0.3, 1)); glow(612, 770, 60, 0.5, REDC); LN(585, 760, 640, 752, 6, "#b51d16"); } dust(t, { a: 0.5 }); }],
+    // la mesa con el cadáver
+    [MIENTRAS, (t) => { const k = eo(MIENTRAS, MUERE, t); cam(540, 980, mix(0.9, 1.0, k)); bg(t, { spot: [540, 900, 900], sa: 0.3, tint: COLD }); cam(540, 980, mix(0.9, 1.0, k));
+      slab(540, 1030, 1.0, t); glow(540, 900, 500, 0.25, COLD); dust(t, { tint: COLD, a: 0.5 }); screen(); uiTag(540, 560, "1847", "autopsia", pop(CADAVER - 0.1, t), { bs: 54 }); }],
+    // fiebre: termómetro sube y una vela se apaga
+    [MUERE, (t) => { const k = eo(MUERE, YENT, t); cam(540, 960, mix(1.0, 1.06, k)); bg(t, { spot: [540, 900, 800], sa: 0.3, tint: "255,120,90" }); cam(540, 960, mix(1.0, 1.06, k));
+      thermometer(400, 1050, 1.0, eo(FIEBRE - 0.4, MAMAS2, t)); candle(800, 1500, 1.0, t, { outAt: MUERE + 0.15 }); dust(t); screen(); if (t > FIEBRE) uiTag(780, 820, "la misma", "fiebre", pop(FIEBRE, t), { bs: 56, col: "#ff8a7a" }); }],
+    // lo ve: el camino de los cadáveres a los partos
+    [YENT, (t) => { const k = eio(YENT, MANOS1 + 0.2, t); const cy = mix(700, 1300, eio(CADAVERES - 0.3, PARTOS2 + 0.3, t)); const z = mix(0.85, 0.95, k); cam(540, cy, z); bg(t, { spot: [540, 960, 1100], sa: 0.22 }); cam(540, cy, z);
+      roomTop(220, 260, 640, 520, t, { beds: 2, floor: ["#4b5560", "#2e353c"], sheet: "#dfe3e7", light: COLD }); roomTop(220, 1520, 640, 640, t, { beds: 4 });
+      RR(470, 800, 140, 700, 0, "#2a2320"); const n = 14, pk = eo(LOSDOC, PARTOS2 + 0.4, t);
+      for (let i = 0; i < n; i++) { const f = i / (n - 1); if (pk * 1.05 < f) break; const x = 540 + (i % 2 ? 28 : -28), y = 640 + f * 1000; shoe(x, y, 0, 0.9); if (t > SIN - 0.2) germDot(x + 10, y, 5, t, i, eo(SIN - 0.2, SIN + 0.3, t)); }
+      dust(t, { a: 0.4 }); screen(); uiTag(540, 560, "", "cadáveres", pop(CADAVERES - 0.1, t) * (1 - eo(DIRECTO + 0.2, DIRECTO + 0.4, t)), { bs: 50 }); if (t > PARTOS2 - 0.1) uiTag(540, 560, "", "partos", pop(PARTOS2 - 0.1, t), { bs: 50 });
+      if (t > SIN) uiTag(540, 1790, "", "sin lavarse las manos", pop(SIN, t), { bs: 44, col: "#9dffb5" }); }],
+    // las manos con gérmenes
+    [MANOS1 - 0.05, (t) => { cam(540, 960, mix(1.0, 1.15, eo(MANOS1, LES, t))); bg(t, { spot: [540, 960, 800], sa: 0.3 }); cam(540, 960, mix(1.0, 1.15, eo(MANOS1, LES, t)));
+      handTop(540, 1020, 1.9, 0, { col: "#c9a688", sleeve: "#1d1a19" }); for (let i = 0; i < 26; i++) germDot(400 + hash(i) * 280, 640 + hash(i + 3) * 520, 6, t, i, eo(MANOS1, MANOS1 + 0.3, t)); dust(t); }],
+    // lávense las manos con cloro
+    [LES, (t) => { const k = eo(LES, MUERTES, t); cam(540, 1050, mix(1.05, 1.0, k)); bg(t, { spot: [540, 1100, 900], sa: 0.3 }); cam(540, 1050, mix(1.05, 1.0, k));
+      basin(540, 1280, 1.15, t, { green: 1 - eo(CLORO, CLORO + 0.6, t) }); const bk = eo(LAVENSE - 0.2, LAVENSE + 0.3, t); bottle(mix(1100, 760, bk), 800, 1.0, mix(0, -1.9, eo(LAVENSE + 0.2, CLORO, t)), t);
+      if (t > CLORO - 0.2) stream(610, 820, 560, 1270, 18, t); dust(t); screen(); uiTag(540, 560, "", "algo muy simple", pop(SIMPLE - 0.1, t), { bs: 50 }); }],
+    // muertes bajan: 100 velas
+    [MUERTES, (t) => { const k = eio(MUERTES, CIEN, t); const z = mix(1.0, 0.62, k); cam(540, 1000, z); bg(t, { spot: [540, 1000, 1100], sa: 0.38 }); cam(540, 1000, z);
+      for (let i = 0; i < 100; i++) { const gx = i % 10, gy = Math.floor(i / 10); const x = 540 + (gx - 4.5) * 135, y = 520 + gy * 165; const show = gy === 4 || t > BAJAN + (Math.abs(gy - 4) * 0.08); if (!show) continue; candle(x, y + 90, 0.5, t, i === 47 ? { outAt: 0 } : {}); }
+      dust(t); screen(); uiTag(540, 1760, "mueren", t > CIEN - 0.1 ? "1 / 100" : "1 / 10", pop(MUERTES, t) * bump(CIEN - 0.1, t), { bs: 66, col: t > CIEN - 0.1 ? "#9dffb5" : "#ff8a7a" }); }],
+    // los doctores se ofenden
+    [PERO2, (t) => { const k = eo(PERO2, SEBURLAN, t); const sh = t > MATAMOS - 0.05 && t < MATAMOS + 0.5 ? 10 : 0; cam(540, 1080, mix(1.0, 1.16, k), sh); bg(t, { spot: [540, 800, 1000], sa: 0.3, tint: "255,90,60" }); cam(540, 1080, mix(1.0, 1.16, k), sh);
+      for (const [x, s, h] of [[230, 1.0, 1], [540, 1.12, 1], [850, 1.0, 1]]) silhouette(x, 1420, s, { kind: "man", hat: h, rim: "255,120,90", ly: -650, fill: "#160e0d" }); dust(t, { tint: "255,120,90" });
+      screen(); if (t > INSIN - 0.1) uiTag(540, 620, "", "¿nosotros?", pop(INSIN - 0.1, t), { bs: 62, col: "#ff8a7a" }); }],
+    // lo sacan del hospital: la puerta se cierra
+    [SEBURLAN, (t) => { const k = 1 - eo(SACAN, HOSP2 + 0.25, t); cam(540, 1000, mix(1.0, 1.08, eo(SEBURLAN, ANOS, t)), t > HOSP2 + 0.2 && t < HOSP2 + 0.5 ? 10 : 0); bg(t, { spot: [540, 900, 800], sa: 0.15 * (0.3 + k) }); cam(540, 1000, mix(1.0, 1.08, eo(SEBURLAN, ANOS, t)));
+      door(340, 480, 400, 820, k, t, {}); silhouette(540, 1560, 0.85, { kind: "man", rim: "255,180,110", ly: -900 }); dust(t, { a: 0.4 }); }],
+    // años después: calendario
+    [ANOS, (t) => { cam(540, 960, mix(1.0, 1.05, eo(ANOS, ENCERR, t))); bg(t, { spot: [540, 960, 800], sa: 0.25 }); cam(540, 960, mix(1.0, 1.05, eo(ANOS, ENCERR, t)));
+      const n = Math.floor(clamp((t - ANOS) / (ENCERR - ANOS + 0.2), 0, 1) * 16); const yrs = 1849 + n; c.save(); const bb = 1 + 0.04 * Math.exp(-(((t - ANOS) * 10) % 1) * 6); c.translate(540, 1000); c.scale(bb, bb); c.translate(-540, -1000); calendar(540, 1000, 1.3, String(Math.min(1865, yrs)), "", 0); c.restore(); dust(t); }],
+    // manicomio: ventana con barrotes y vela
+    [ENCERR, (t) => { const k = eo(ENCERR, LOQUE, t); cam(540, 1000, mix(1.12, 1.0, k)); bg(t, { spot: [700, 700, 900], sa: 0.22, tint: COLD, base: "#07080b" }); cam(540, 1000, mix(1.12, 1.0, k));
+      cellWindow(640, 720, 1.1, t); c.save(); c.globalAlpha = 0.12; P([480, 900, 800, 900, 1000, 1900, 200, 1900]); F("#c8d8ff"); c.restore(); candle(330, 1500, 1.1, t, { outAt: INFECT + 0.35 }); dust(t, { tint: COLD, a: 0.5 });
+      screen(); uiTag(540, 1720, "1865", "manicomio", pop(MANIC - 0.1, t), { bs: 56 }); }],
+    // gérmenes: microscopio
+    [LOQUE, (t) => { const k = eo(LOQUE, VIAJAN, t); cam(540, 980, mix(0.95, 1.08, k)); bg(t, { spot: [540, 980, 800], sa: 0.22, tint: GERM }); cam(540, 980, mix(0.95, 1.08, k));
+      lens(540, 1000, 420, t, eo(GERMW - 0.3, GERMW + 0.8, t)); brackets(540, 1000, 960, 960, "rgba(255,120,90,0.9)", eo(GERMW, GERMW + 0.3, t)); dust(t, { tint: GERM, a: 0.4 });
+      screen(); if (t > BICHOS - 0.1) uiTag(540, 1620, "tamaño", "0.001 mm", pop(BICHOS - 0.1, t), { bs: 54, col: "#9dffb5" }); }],
+    // viajan en tus manos
+    [VIAJAN - 0.05, (t) => { cam(540, 1000, mix(1.0, 1.12, eo(VIAJAN, PORESO, t))); bg(t, { spot: [540, 960, 800], sa: 0.28 }); cam(540, 1000, mix(1.0, 1.12, eo(VIAJAN, PORESO, t)));
+      handTop(540, 1060, 1.9, 0.05, { col: "#c9a688", sleeve: "#1d1a19" }); for (let i = 0; i < 18; i++) { const f = ((t - VIAJAN) * 0.35 + hash(i)) % 1; const x = 420 + hash(i + 4) * 240, y = mix(1500, 640, f); germDot(x, y, 6, t, i, Math.sin(f * PI)); } dust(t); }],
+    // hoy: doctor de espaldas en el lavabo
+    [PORESO, (t) => { const k = eo(PORESO, SELAVAN, t); cam(540, 1000, mix(1.0, 1.1, k)); bg(t, { spot: [540, 900, 1000], sa: 0.3, tint: COLD, base: "#0a0d10" }); cam(540, 1000, mix(1.0, 1.1, k));
+      sink(540, 1080, 1.0, t, t > TODOS); silhouette(540, 1700, 1.15, { kind: "man", rim: "170,210,255", ly: -900, fill: "#0d1114" }); dust(t, { tint: COLD, a: 0.5 }); screen(); uiTag(540, 560, "", "hoy", pop(A("hoy") - 0.1, t), { bs: 60 }); }],
+    // se lavan las manos
+    [SELAVAN - 0.05, (t) => { const k = eo(SELAVAN, END, t); cam(540, 1000, mix(1.12, 1.0, k)); bg(t, { spot: [540, 1000, 900], sa: 0.34, tint: COLD, base: "#0a0d10" }); cam(540, 1000, mix(1.12, 1.0, k));
+      sink(540, 1250, 1.05, t, true); const w = Math.sin(t * 9) * 30; handTop(430 + w, 1180, 1.1, 0.7, { col: "#d8b89a", sleeve: "#2f8a98" }); handTop(650 - w, 1180, 1.1, -0.7, { col: "#d8b89a", sleeve: "#2f8a98" });
+      for (let i = 0; i < 16; i++) { const f = ((t * 0.5 + hash(i)) % 1); c.save(); c.globalAlpha = 0.7 * (1 - f); EL(440 + hash(i + 2) * 200, 1150 - f * 300, 10 + hash(i) * 14, 10 + hash(i) * 14); ST(3, "#e9f6ff"); c.restore(); }
+      dust(t, { tint: COLD, a: 0.5 }); screen(); uiTag(540, 560, "", "✓", pop(LAVAN, t), { bs: 80, col: "#9dffb5" }); }],
+  ];
+  SH.sort((a, b) => a[0] - b[0]);
+  function renderAt(t) {
+    TT = t; window.__lastT = t; let k = 0; for (let i = 0; i < SH.length; i++) if (t >= SH[i][0]) k = i;
+    c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.globalCompositeOperation = "source-over"; c.filter = "none"; c.fillStyle = "#000"; c.fillRect(0, 0, WD, HT);
+    c.save(); SH[k][1](t, t - SH[k][0]); c.restore(); c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.globalCompositeOperation = "source-over";
+    finish(t); captions(t);
+    // corte: pequeño destello al cambiar de toma
+    const since = t - SH[k][0]; if (k > 0 && since < 0.12) { c.fillStyle = "rgba(255,235,210," + (0.12 * (1 - since / 0.12)) + ")"; c.fillRect(0, 0, WD, HT); }
+  }
+  window.addEventListener("hf-seek", (e) => renderAt(e.detail.time));
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => renderAt(window.__lastT || 0));
+  renderAt(0);
+})();
+
+    window.__timelines = window.__timelines || {};
+    const tl = gsap.timeline({ paused: true }); tl.set({}, {}, 61.08); window.__timelines["s1"] = tl;
+  </script>
+</template>
