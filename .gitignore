@@ -1,0 +1,11 @@
+*.mp4
+*.mov
+node_modules/
+__pycache__/
+build/snaps/
+build/covbg/
+snaps/
+renders/
+assets/musica.mp3
+*.log
+.DS_Store

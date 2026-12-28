@@ -1,0 +1,32 @@
+# Fila de ideas
+
+La tarea de madrugada toma la **primera idea sin marcar** de cada lista y la marca así:
+`- [x] ... (AAAA-MM-DD)`. Puedes reordenar, borrar o agregar ideas cuando quieras.
+
+Antes de escribir el guion, verifica los datos con una búsqueda (fechas, nombres, cifras).
+Si un dato no se puede confirmar, no lo digas o dilo como "se cree que".
+
+## 1 pm — Historia real (fórmula Rick's Clips)
+- [x] Por qué las ventanas de los aviones son redondas (Comet, 1954) (2026-12-27)
+- [ ] El doctor al que corrieron por pedir que se lavaran las manos (Semmelweis, Viena, 1847)
+- [ ] El doctor que se tomó un vaso de bacterias para demostrar que tenía razón (Barry Marshall, 1984; Nobel 2005)
+- [ ] El hombre que detuvo una epidemia quitando una manija (John Snow, Londres, 1854)
+- [ ] La ola de melaza que inundó una ciudad (Boston, 1919)
+- [ ] El puente que bailaba con el viento hasta que se cayó (Tacoma Narrows, 1940)
+- [ ] El barco más poderoso del mundo que se hundió en su primer viaje (Vasa, Estocolmo, 1628)
+- [ ] Por qué los mineros bajaban un pajarito a la mina (canarios y monóxido de carbono)
+- [ ] Por qué el semáforo es rojo, amarillo y verde (el primero explotó, Londres, 1868)
+
+## 5 pm — Curiosidad o ciencia (mismo estilo de monitos)
+- [ ] Por qué los gatos siempre caen de pie
+- [ ] Por qué la cebolla te hace llorar
+- [ ] Por qué no puedes hacerte cosquillas a ti mismo
+- [ ] Por qué el hielo flota (y por qué eso salva a los peces)
+- [ ] Por qué el mar es salado y los ríos no
+- [ ] Por qué los flamencos son rosas
+- [ ] Por qué el cielo es azul y el atardecer naranja
+- [ ] Por qué en las fotos con flash salen los ojos rojos
+
+## Ya hechos antes (no repetir)
+mano, puntos, bostezo, ciego, giro, chicle, bandera, dedos, brazo, panza, Santa, color, papel,
+sismo (4 partes), dedo, sueño, La Torre (2 partes), ventanas del avión.

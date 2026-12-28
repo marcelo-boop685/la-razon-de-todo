@@ -1,0 +1,48 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 2160px; display: flex; gap: 0; background: #000; }
+  .tile { width: 1080px; height: 1080px; position: relative; overflow: hidden;
+    background: radial-gradient(circle at 50% 45%, #2a3274 0%, #181d47 55%, #11142f 100%); }
+  .tile svg { position: absolute; inset: 0; width: 1080px; height: 1080px; }
+</style>
+</head>
+<body>
+  <!-- Opción A: cerebro con signo de pregunta -->
+  <div class="tile" id="a">
+    <svg viewBox="0 0 1080 1080">
+      <g transform="translate(540 560) scale(3.25) translate(-120 -100)">
+        <path d="M120 20c-22-14-56-10-66 12-26 0-44 22-38 46-16 14-14 42 6 52 0 26 26 44 52 36 14 18 44 18 46 0z" fill="#ff9ab3" />
+        <path d="M120 20c22-14 56-10 66 12 26 0 44 22 38 46 16 14 14 42-6 52 0 26-26 44-52 36-14 18-44 18-46 0z" fill="#ff8aa8" />
+        <path d="M120 22v144M60 70c16 0 22 12 22 24M178 70c-16 0-22 12-22 24M48 120c16-6 30 2 34 14M192 120c-16-6-30 2-34 14" stroke="#d9607f" stroke-width="7" fill="none" stroke-linecap="round" />
+      </g>
+      <g transform="translate(540 540) scale(1.22)">
+        <circle r="150" cx="0" cy="20" fill="#ffc93c" stroke="#14183a" stroke-width="16" />
+        <path d="M-52 -18 C-52 -72 52 -78 52 -22 C52 18 4 22 4 62" stroke="#14183a" stroke-width="34" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+        <circle cx="4" cy="118" r="20" fill="#14183a" />
+      </g>
+      <g fill="#ffc93c">
+        <path d="M200 220 l10 26 26 10 -26 10 -10 26 -10 -26 -26 -10 26 -10z" />
+        <path d="M880 860 l8 20 20 8 -20 8 -8 20 -8 -20 -20 -8 20 -8z" />
+      </g>
+    </svg>
+  </div>
+  <!-- Opción B: signo de pregunta grande con chispas -->
+  <div class="tile" id="b">
+    <svg viewBox="0 0 1080 1080">
+      <circle cx="540" cy="540" r="330" fill="#ffc93c" />
+      <path d="M430 450 C430 330 650 320 650 445 C650 530 548 540 548 630" stroke="#14183a" stroke-width="74" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="548" cy="750" r="44" fill="#14183a" />
+      <g fill="#6ec1e4">
+        <path d="M800 260 l12 32 32 12 -32 12 -12 32 -12 -32 -32 -12 32 -12z" />
+      </g>
+      <g fill="#ff9ab3">
+        <path d="M262 770 l9 24 24 9 -24 9 -9 24 -9 -24 -24 -9 24 -9z" />
+      </g>
+    </svg>
+  </div>
+</body>
+</html>
