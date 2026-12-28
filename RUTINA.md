@@ -22,6 +22,7 @@ La fecha de publicación es **el mismo día en CDMX** en que corre la tarea.
 5. Si a las 5 am solo hay 1 video listo, entrega ese y explica qué faltó.
 
 ## Paso 1. Elegir y verificar la idea
+0. **Si una idea ya está marcada con la fecha de hoy** (`ideas.md`) o hay un borrador para esa hora, ese horario ya está cubierto: haz solo el otro.
 1. Toma la primera idea sin marcar de cada lista en `ideas.md`.
 2. Verifica los datos con una búsqueda web (fechas, nombres, cifras). Simplifica sin mentir.
 3. Crea la carpeta copiando la plantilla:

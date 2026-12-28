@@ -1,0 +1,628 @@
+{
+  "version": 1,
+  "historyId": "4dbb1e17-6638-42d7-ae27-d106001efa6e",
+  "currentRevision": "77eb2c18-8e3b-4671-9149-db7a49613d02",
+  "pendingChanges": false,
+  "files": {
+    "assets/sfx/agua.wav": {
+      "hash": "28939d7b7e8da9d043df98af3c71a065cc80234b3e0c990f6a6c23f5771fddfa",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/28/28939d7b7e8da9d043df98af3c71a065cc80234b3e0c990f6a6c23f5771fddfa"
+    },
+    "assets/sfx/alarma.wav": {
+      "hash": "818ab5e2659a8a02e7338964bfb4b1424c8840e1c41a75637f2b5de450892676",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/81/818ab5e2659a8a02e7338964bfb4b1424c8840e1c41a75637f2b5de450892676"
+    },
+    "assets/sfx/aplauso.wav": {
+      "hash": "912cb5b6dba183f19cf4ed45cf15705d5e47e59d0b6c555aa9be1096b1fcc601",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/91/912cb5b6dba183f19cf4ed45cf15705d5e47e59d0b6c555aa9be1096b1fcc601"
+    },
+    "assets/sfx/boing.wav": {
+      "hash": "bcce468cac8a04395af8e0c653b35180a5aae4e0b705644f0b593f20a65e4f93",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/bc/bcce468cac8a04395af8e0c653b35180a5aae4e0b705644f0b593f20a65e4f93"
+    },
+    "assets/sfx/boom.wav": {
+      "hash": "3e16e1c4439c0faf88f8d59a49a2bfe291086eb4e4d95db954d3eee2840285f2",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/3e/3e16e1c4439c0faf88f8d59a49a2bfe291086eb4e4d95db954d3eee2840285f2"
+    },
+    "assets/sfx/burbujas.wav": {
+      "hash": "eda6902031d0600d12d4860a2b1c2f36d3ea6c4de2466c95c4c8797bb358073b",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/ed/eda6902031d0600d12d4860a2b1c2f36d3ea6c4de2466c95c4c8797bb358073b"
+    },
+    "assets/sfx/chillido.wav": {
+      "hash": "000aae292d9a5582d1337c74ed6fbb8cdf29ba7b005142b54ec28c4359c9c112",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/00/000aae292d9a5582d1337c74ed6fbb8cdf29ba7b005142b54ec28c4359c9c112"
+    },
+    "assets/sfx/click.wav": {
+      "hash": "6e6864dc138e9310d946bafcfa29f0889cbaac64a69b5715c51bdd69f0e97b13",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/6e/6e6864dc138e9310d946bafcfa29f0889cbaac64a69b5715c51bdd69f0e97b13"
+    },
+    "assets/sfx/crac.wav": {
+      "hash": "bfc0b369e92e30809ef694267559461d74195b489ed107d03957e02eb50a4131",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/bf/bfc0b369e92e30809ef694267559461d74195b489ed107d03957e02eb50a4131"
+    },
+    "assets/sfx/ding.wav": {
+      "hash": "f86f420c38ae00247f0fd8a66dbcca2b60a454f1c5004342749a6e1b44581b71",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/f8/f86f420c38ae00247f0fd8a66dbcca2b60a454f1c5004342749a6e1b44581b71"
+    },
+    "assets/sfx/drop1.wav": {
+      "hash": "098afb01a45be3e71a52283628121cbb4d33faa4c6b9cce44c4fd497a0b23837",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/09/098afb01a45be3e71a52283628121cbb4d33faa4c6b9cce44c4fd497a0b23837"
+    },
+    "assets/sfx/drop2.wav": {
+      "hash": "dccd4dfe392b272a3de9c3e2f722cdc819eef0446f55c2e7f8a0398645bc8919",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/dc/dccd4dfe392b272a3de9c3e2f722cdc819eef0446f55c2e7f8a0398645bc8919"
+    },
+    "assets/sfx/gemido.wav": {
+      "hash": "d927313588813249ec40a37766d2c97fc5c1a3a61722b5ba06de31c7aaa9acde",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/d9/d927313588813249ec40a37766d2c97fc5c1a3a61722b5ba06de31c7aaa9acde"
+    },
+    "assets/sfx/glitch.wav": {
+      "hash": "30afe36326c5d1fe7904a2cc3f7de517c4ae5e48e4ce0a0e548278a5ba6dea1d",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/30/30afe36326c5d1fe7904a2cc3f7de517c4ae5e48e4ce0a0e548278a5ba6dea1d"
+    },
+    "assets/sfx/glup.wav": {
+      "hash": "aa1b172cf216881b1e70263ef99f697a12b714940a5058fac5f99e37c7192b4c",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/aa/aa1b172cf216881b1e70263ef99f697a12b714940a5058fac5f99e37c7192b4c"
+    },
+    "assets/sfx/golpe.wav": {
+      "hash": "0e3d164665c0022aaf2c29666e61f7ee09495b1858dc7d9414a0b8df9fbc8743",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/0e/0e3d164665c0022aaf2c29666e61f7ee09495b1858dc7d9414a0b8df9fbc8743"
+    },
+    "assets/sfx/heartbeat.wav": {
+      "hash": "e2ceb78ff186e1b795da29f3769e0af1d3777bd75e2c2f198449801baf48e2ca",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/e2/e2ceb78ff186e1b795da29f3769e0af1d3777bd75e2c2f198449801baf48e2ca"
+    },
+    "assets/sfx/hielo.wav": {
+      "hash": "7751d1240504fbac243a13d5e24af93853b0a4b2ffe00a5bcab240790a3a8622",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/77/7751d1240504fbac243a13d5e24af93853b0a4b2ffe00a5bcab240790a3a8622"
+    },
+    "assets/sfx/inflar.wav": {
+      "hash": "380e911d72f1b455de4d949eef6b2d3979d2770148b77a225836dd5c2a8c7358",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/38/380e911d72f1b455de4d949eef6b2d3979d2770148b77a225836dd5c2a8c7358"
+    },
+    "assets/sfx/jet.wav": {
+      "hash": "129ae7cde060a3c904c3fe3b39eb34f9d0cbc8aa557ac94b20d1462e3a4da128",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/12/129ae7cde060a3c904c3fe3b39eb34f9d0cbc8aa557ac94b20d1462e3a4da128"
+    },
+    "assets/sfx/key.wav": {
+      "hash": "b93fd08fecc59fad92ad07f160aea160c5a70044181b522996300443f1ad4bb3",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/b9/b93fd08fecc59fad92ad07f160aea160c5a70044181b522996300443f1ad4bb3"
+    },
+    "assets/sfx/ladrido.wav": {
+      "hash": "b165492e5c45aba3a5ff4a8272a83a32ee266a5ef172806ee4e2586e70c45714",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/b1/b165492e5c45aba3a5ff4a8272a83a32ee266a5ef172806ee4e2586e70c45714"
+    },
+    "assets/sfx/miau1.wav": {
+      "hash": "ed2bc7df3e3e1f2abd113a86d8210708cea089ba9b1270e90615046234328312",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/ed/ed2bc7df3e3e1f2abd113a86d8210708cea089ba9b1270e90615046234328312"
+    },
+    "assets/sfx/miau2.wav": {
+      "hash": "c34594add2ea32065a610b6ca0eacf6123ecbd9091e3859d15f9b353bcf54822",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/c3/c34594add2ea32065a610b6ca0eacf6123ecbd9091e3859d15f9b353bcf54822"
+    },
+    "assets/sfx/miau3.wav": {
+      "hash": "fecc98440002d87e4012fc8c88af73003bd7d955952e4412e5e72414b7a86216",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/fe/fecc98440002d87e4012fc8c88af73003bd7d955952e4412e5e72414b7a86216"
+    },
+    "assets/sfx/pasos.wav": {
+      "hash": "706381a280b1380c7a173695c80504d5e34b1721407aeac4d791cd349574a89b",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/70/706381a280b1380c7a173695c80504d5e34b1721407aeac4d791cd349574a89b"
+    },
+    "assets/sfx/pop1.wav": {
+      "hash": "37068c8c0205d7544082a60b69822d0d677bad97dbc9beacfc9076aa940173db",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/37/37068c8c0205d7544082a60b69822d0d677bad97dbc9beacfc9076aa940173db"
+    },
+    "assets/sfx/pop2.wav": {
+      "hash": "18dc5c3f2ce45d6886576aa1f910a95af263dea324f605cf4a4cea67c3eef504",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/18/18dc5c3f2ce45d6886576aa1f910a95af263dea324f605cf4a4cea67c3eef504"
+    },
+    "assets/sfx/portazo.wav": {
+      "hash": "9abc4f80935a8f16f16068a30322ff0d017eda0eea98a45425dabd94b35b297e",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/9a/9abc4f80935a8f16f16068a30322ff0d017eda0eea98a45425dabd94b35b297e"
+    },
+    "assets/sfx/retumbo2.wav": {
+      "hash": "cad52f35102bf5663f464a6659c2ae047a0108b5165e76502c905eebe093cf92",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/ca/cad52f35102bf5663f464a6659c2ae047a0108b5165e76502c905eebe093cf92"
+    },
+    "assets/sfx/risa.wav": {
+      "hash": "dc513dba6bf1fa7d24b55d4ccad3419f5f7dde60c2a6aee6ef4584e7288f1fbe",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/dc/dc513dba6bf1fa7d24b55d4ccad3419f5f7dde60c2a6aee6ef4584e7288f1fbe"
+    },
+    "assets/sfx/ronquido.wav": {
+      "hash": "ddb4cec26d14a35201aef85a41fa3fcc3c98e55256cb9fcbccc8d38dd45a1305",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/dd/ddb4cec26d14a35201aef85a41fa3fcc3c98e55256cb9fcbccc8d38dd45a1305"
+    },
+    "assets/sfx/sirena.wav": {
+      "hash": "fe23ccedc13439bde2e6b17d25e2ff3e7d6cfc528a35a232d40428dc4944f94c",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/fe/fe23ccedc13439bde2e6b17d25e2ff3e7d6cfc528a35a232d40428dc4944f94c"
+    },
+    "assets/sfx/siseo.wav": {
+      "hash": "250742e58feb84d568bd81e51d607594e357c89ee45745a7b274a394e426230f",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/25/250742e58feb84d568bd81e51d607594e357c89ee45745a7b274a394e426230f"
+    },
+    "assets/sfx/thunder.wav": {
+      "hash": "ee46f413d5887325a14e555ae81e3fe96528d4c6125e29f9c48e0fbbe76595b1",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/ee/ee46f413d5887325a14e555ae81e3fe96528d4c6125e29f9c48e0fbbe76595b1"
+    },
+    "assets/sfx/tic.wav": {
+      "hash": "80be138d8c3740e37097d19be87501ea8284c2a4f9db27c31c4bb7f996adc8ba",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/80/80be138d8c3740e37097d19be87501ea8284c2a4f9db27c31c4bb7f996adc8ba"
+    },
+    "assets/sfx/tictac.wav": {
+      "hash": "8a8b864d232ecdf41ed630c2601a34463fc97d63e9a1dd406236acd97eeed862",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/8a/8a8b864d232ecdf41ed630c2601a34463fc97d63e9a1dd406236acd97eeed862"
+    },
+    "assets/sfx/vapor.wav": {
+      "hash": "62981fc267ef514c7133865598a155af3a3236efc61ef48b7ea260ff8e978d4e",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/62/62981fc267ef514c7133865598a155af3a3236efc61ef48b7ea260ff8e978d4e"
+    },
+    "assets/sfx/vibra.wav": {
+      "hash": "71d277f4e1c92917b10e3f1f09825c9570e5663854ad5c590ff079b5f824efc9",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/71/71d277f4e1c92917b10e3f1f09825c9570e5663854ad5c590ff079b5f824efc9"
+    },
+    "assets/sfx/vidrio.wav": {
+      "hash": "90332bf7701b11173ecd7028b5d8367453b213e27fb62885895f0ca170596464",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/90/90332bf7701b11173ecd7028b5d8367453b213e27fb62885895f0ca170596464"
+    },
+    "assets/sfx/viento.wav": {
+      "hash": "f9288005843a3349a4af88c94796a1160537a19c945441b61645108e4f9d39ae",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/f9/f9288005843a3349a4af88c94796a1160537a19c945441b61645108e4f9d39ae"
+    },
+    "assets/sfx/whoosh1.wav": {
+      "hash": "f9bfe38b6505165e5d9a4c617de832b483ea7c5689dcf06e95cb4b15928821a4",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/f9/f9bfe38b6505165e5d9a4c617de832b483ea7c5689dcf06e95cb4b15928821a4"
+    },
+    "assets/sfx/whoosh2.wav": {
+      "hash": "30d31db3c8d1464e07fb39a99abda43430cd72973b2d074c6e2b6e14dc15e9c6",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/30/30d31db3c8d1464e07fb39a99abda43430cd72973b2d074c6e2b6e14dc15e9c6"
+    },
+    "assets/sfx/zumbido.wav": {
+      "hash": "1d54478220ed970e0f932cc0c0013c6fa647e353aca565a98f85b3eca1de06c2",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/1d/1d54478220ed970e0f932cc0c0013c6fa647e353aca565a98f85b3eca1de06c2"
+    },
+    "assets/vendor/gsap.min.js": {
+      "hash": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/92/92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+    },
+    "assets/vendor/three.iife.js": {
+      "hash": "3df4664706f57d6afef577c5fc3b6378f2722b3dd3c9f934abf9dd799acc9d70",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/3d/3df4664706f57d6afef577c5fc3b6378f2722b3dd3c9f934abf9dd799acc9d70"
+    },
+    "assets/voz.mp3": {
+      "hash": "14eb6c7b79bbbc84528238f98658b5e8afac0ccdc17ff18e0d581d0393366cf4",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/14/14eb6c7b79bbbc84528238f98658b5e8afac0ccdc17ff18e0d581d0393366cf4"
+    },
+    "assets/words.json": {
+      "hash": "ae96df83b0577d728b5067ad0dbb682ca21768d90370033405d1138b2eca696d",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/ae/ae96df83b0577d728b5067ad0dbb682ca21768d90370033405d1138b2eca696d"
+    },
+    "compositions/s1.html": {
+      "hash": "1df90c9e7bb03e6ea3a038a76b978ecaabd5c240005972dea17cabc96d848f2f",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/1d/1df90c9e7bb03e6ea3a038a76b978ecaabd5c240005972dea17cabc96d848f2f"
+    },
+    "compositions/subs.html": {
+      "hash": "1d42b1836398a2537764c5ca0f89433ca78114b402bba3c334e4c7896808e88f",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/1d/1d42b1836398a2537764c5ca0f89433ca78114b402bba3c334e4c7896808e88f"
+    },
+    "index.html": {
+      "hash": "a3036677a9dec06cde5b20a83f84e42a107329bd6198487d44a8c12672d58173",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/a3/a3036677a9dec06cde5b20a83f84e42a107329bd6198487d44a8c12672d58173"
+    },
+    "meta.json": {
+      "hash": "0ccfc448b37cf8ca5112644b7d40cd2467e3608276b8d040cae4183d1a87d363",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/0c/0ccfc448b37cf8ca5112644b7d40cd2467e3608276b8d040cae4183d1a87d363"
+    },
+    "package.json": {
+      "hash": "2006e8ae4f6875516a7ceeb0c006c63a7365050550ffda0ec25792e9ab52f94e",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/20/2006e8ae4f6875516a7ceeb0c006c63a7365050550ffda0ec25792e9ab52f94e"
+    },
+    "assets/musica.mp3": {
+      "hash": "e993c010d3f59b19a5a59bbee0edd8297764bc4621d3d1334520915b1359c8a2",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/e9/e993c010d3f59b19a5a59bbee0edd8297764bc4621d3d1334520915b1359c8a2"
+    },
+    "assets/sfx/retumbo.wav": {
+      "hash": "92bd2dbf276b0ca59b091901bb399875738daf2ca7ed2dced608232a6ba84966",
+      "content": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/92/92bd2dbf276b0ca59b091901bb399875738daf2ca7ed2dced608232a6ba84966"
+    }
+  },
+  "revisions": {
+    "f5c53f90-e813-48cb-9b9c-92c652af7cfd": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798422508870,
+      "endedAt": 1798422508874,
+      "files": {
+        "compositions/s1.html": {
+          "before": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/f8/f86cd6a45193fde16c26bf7d74b4909bdaf38b51580b6aa11806be10d18ac0e9",
+          "after": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/cd/cdf1ae09fb1bb9d58fbd4134d9d06da934fd09cf35bdd27e4261bf9ffef47e09"
+        }
+      }
+    },
+    "77eb2c18-8e3b-4671-9149-db7a49613d02": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798422543423,
+      "endedAt": 1798422543426,
+      "files": {
+        "compositions/s1.html": {
+          "before": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/cd/cdf1ae09fb1bb9d58fbd4134d9d06da934fd09cf35bdd27e4261bf9ffef47e09",
+          "after": "/root/.cache/hyperframes/history/4dbb1e17-6638-42d7-ae27-d106001efa6e/blobs/1d/1df90c9e7bb03e6ea3a038a76b978ecaabd5c240005972dea17cabc96d848f2f"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "9a434010-4093-423c-9b39-6027a1ae4444"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "9a434010-4093-423c-9b39-6027a1ae4444",
+        "scope": "project",
+        "report": "/home/user/la-razon-de-todo/videos/2026-12-28-semmelweis/.hyperframes/artifacts/checks/9a434010-4093-423c-9b39-6027a1ae4444.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1798422421671,
+        "contentHash": "87f11537dee0e195802bf8d3de64937b8325df0d568fe2fa9de556d66d3360ba",
+        "revision": null,
+        "inputFingerprint": "3bb69e759194bd836e9de312309102b4a3a2b435e863385c996c968c414ccb3b",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "f5c53f90-e813-48cb-9b9c-92c652af7cfd",
+      "id": "0f1f6453-d16b-483f-91e3-6ba654bfb278-14"
+    },
+    "revisions": {
+      "f5c53f90-e813-48cb-9b9c-92c652af7cfd": [
+        {
+          "scope": "full",
+          "id": "0f1f6453-d16b-483f-91e3-6ba654bfb278-0",
+          "image": "/home/user/la-razon-de-todo/videos/2026-12-28-semmelweis/build/snaps/frame-00-at-4.6s.png",
+          "time": 4.6,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798422520701,
+          "contentHash": "18e14a0b3b4416fdda6464b73ad7e4a0fe6b5bee49f60ac2268b95f5c030c9d3",
+          "revision": "f5c53f90-e813-48cb-9b9c-92c652af7cfd",
+          "inputFingerprint": "de049ec75a41d6e2acf3179676fda651045b6a94636a099c13b3a5c648f3b384",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "0f1f6453-d16b-483f-91e3-6ba654bfb278-1",
+          "image": "/home/user/la-razon-de-todo/videos/2026-12-28-semmelweis/build/snaps/frame-01-at-12.3s.png",
+          "time": 12.3,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798422520702,
+          "contentHash": "f4d2a0bc17c9a56c00e6b6873eb095b1f0a236dbe66b02d80de0882544567225",
+          "revision": "f5c53f90-e813-48cb-9b9c-92c652af7cfd",
+          "inputFingerprint": "de049ec75a41d6e2acf3179676fda651045b6a94636a099c13b3a5c648f3b384",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "0f1f6453-d16b-483f-91e3-6ba654bfb278-2",
+          "image": "/home/user/la-razon-de-todo/videos/2026-12-28-semmelweis/build/snaps/frame-02-at-16s.png",
+          "time": 16,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798422520702,
+          "contentHash": "6c898c829f752546f492b790a0b6fe2b5610efbf8e80422a11a0a7792cbbe2bd",
+          "revision": "f5c53f90-e813-48cb-9b9c-92c652af7cfd",
+          "inputFingerprint": "de049ec75a41d6e2acf3179676fda651045b6a94636a099c13b3a5c648f3b384",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "0f1f6453-d16b-483f-91e3-6ba654bfb278-3",
+          "image": "/home/user/la-razon-de-todo/videos/2026-12-28-semmelweis/build/snaps/frame-03-at-18.6s.png",
+          "time": 18.6,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798422520702,
+          "contentHash": "517561de67419846a109537568d0a576bafb7c1bf1eebfad75092efbc5cca00d",
+          "revision": "f5c53f90-e813-48cb-9b9c-92c652af7cfd",
+          "inputFingerprint": "de049ec75a41d6e2acf3179676fda651045b6a94636a099c13b3a5c648f3b384",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "0f1f6453-d16b-483f-91e3-6ba654bfb278-4",
+          "image": "/home/user/la-razon-de-todo/videos/2026-12-28-semmelweis/build/snaps/frame-04-at-20s.png",
+          "time": 20,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798422520702,
+          "contentHash": "d9683690e9b99de325676472aa37df7e164fa17f223bc5774e2b65df838f151b",
+          "revision": "f5c53f90-e813-48cb-9b9c-92c652af7cfd",
+          "inputFingerprint": "de049ec75a41d6e2acf3179676fda651045b6a94636a099c13b3a5c648f3b384",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "0f1f6453-d16b-483f-91e3-6ba654bfb278-5",
+          "image": "/home/user/la-razon-de-todo/videos/2026-12-28-semmelweis/build/snaps/frame-05-at-21.4s.png",
+          "time": 21.4,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798422520702,
+          "contentHash": "2df2a4bc9fbb1d5048d40e950e0a04b3a824e43206b9840307371d391019a3f8",
+          "revision": "f5c53f90-e813-48cb-9b9c-92c652af7cfd",
+          "inputFingerprint": "de049ec75a41d6e2acf3179676fda651045b6a94636a099c13b3a5c648f3b384",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "0f1f6453-d16b-483f-91e3-6ba654bfb278-6",
+          "image": "/home/user/la-razon-de-todo/videos/2026-12-28-semmelweis/build/snaps/frame-06-at-27.6s.png",
+          "time": 27.6,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798422520702,
+          "contentHash": "46d3457ac7dee5d37eeecfb3bbd287ddfb026b51aa1dc78a04df47cc176492ab",
+          "revision": "f5c53f90-e813-48cb-9b9c-92c652af7cfd",
+          "inputFingerprint": "de049ec75a41d6e2acf3179676fda651045b6a94636a099c13b3a5c648f3b384",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "0f1f6453-d16b-483f-91e3-6ba654bfb278-7",
+          "image": "/home/user/la-razon-de-todo/videos/2026-12-28-semmelweis/build/snaps/frame-07-at-29.4s.png",
+          "time": 29.4,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798422520702,
+          "contentHash": "3d32d379b581c85fda5bffdfcf103cfd7fec112287b3babf08c1f7c9a4a8092b",
+          "revision": "f5c53f90-e813-48cb-9b9c-92c652af7cfd",
+          "inputFingerprint": "de049ec75a41d6e2acf3179676fda651045b6a94636a099c13b3a5c648f3b384",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "0f1f6453-d16b-483f-91e3-6ba654bfb278-8",
+          "image": "/home/user/la-razon-de-todo/videos/2026-12-28-semmelweis/build/snaps/frame-08-at-33s.png",
+          "time": 33,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798422520702,
+          "contentHash": "18bede25915d862fd928dcaa5cb0df7ce48a8c7a7ac26cb4a997647e514d6aaf",
+          "revision": "f5c53f90-e813-48cb-9b9c-92c652af7cfd",
+          "inputFingerprint": "de049ec75a41d6e2acf3179676fda651045b6a94636a099c13b3a5c648f3b384",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "0f1f6453-d16b-483f-91e3-6ba654bfb278-9",
+          "image": "/home/user/la-razon-de-todo/videos/2026-12-28-semmelweis/build/snaps/frame-09-at-39.2s.png",
+          "time": 39.2,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798422520702,
+          "contentHash": "6777d72d202ffd76e62f75526aaaf25421a7e088ee9d01d4e0963aed2f45328a",
+          "revision": "f5c53f90-e813-48cb-9b9c-92c652af7cfd",
+          "inputFingerprint": "de049ec75a41d6e2acf3179676fda651045b6a94636a099c13b3a5c648f3b384",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "0f1f6453-d16b-483f-91e3-6ba654bfb278-10",
+          "image": "/home/user/la-razon-de-todo/videos/2026-12-28-semmelweis/build/snaps/frame-10-at-41s.png",
+          "time": 41,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798422520702,
+          "contentHash": "ffa7f274b451cb1c1f0a04081bcf4d3995e4a4aff03e002ce327d48d6cae35d6",
+          "revision": "f5c53f90-e813-48cb-9b9c-92c652af7cfd",
+          "inputFingerprint": "de049ec75a41d6e2acf3179676fda651045b6a94636a099c13b3a5c648f3b384",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "0f1f6453-d16b-483f-91e3-6ba654bfb278-11",
+          "image": "/home/user/la-razon-de-todo/videos/2026-12-28-semmelweis/build/snaps/frame-11-at-43s.png",
+          "time": 43,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798422520702,
+          "contentHash": "42185ad6505f150885a4f0666a2579fe51dbbae33c79cf369dd801affb2f22bf",
+          "revision": "f5c53f90-e813-48cb-9b9c-92c652af7cfd",
+          "inputFingerprint": "de049ec75a41d6e2acf3179676fda651045b6a94636a099c13b3a5c648f3b384",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "0f1f6453-d16b-483f-91e3-6ba654bfb278-12",
+          "image": "/home/user/la-razon-de-todo/videos/2026-12-28-semmelweis/build/snaps/frame-12-at-46.4s.png",
+          "time": 46.4,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798422520702,
+          "contentHash": "9e4d44d4f626bb1be5ea6212515b574c0689fc7898996e1c83955fad98208e32",
+          "revision": "f5c53f90-e813-48cb-9b9c-92c652af7cfd",
+          "inputFingerprint": "de049ec75a41d6e2acf3179676fda651045b6a94636a099c13b3a5c648f3b384",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "0f1f6453-d16b-483f-91e3-6ba654bfb278-13",
+          "image": "/home/user/la-razon-de-todo/videos/2026-12-28-semmelweis/build/snaps/frame-13-at-50.2s.png",
+          "time": 50.2,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798422520702,
+          "contentHash": "f2596655273bd2c6d7b0680478f9f18e27dfce22999396394c66edbf171f360a",
+          "revision": "f5c53f90-e813-48cb-9b9c-92c652af7cfd",
+          "inputFingerprint": "de049ec75a41d6e2acf3179676fda651045b6a94636a099c13b3a5c648f3b384",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "0f1f6453-d16b-483f-91e3-6ba654bfb278-14",
+          "image": "/home/user/la-razon-de-todo/videos/2026-12-28-semmelweis/build/snaps/frame-14-at-60.85s.png",
+          "time": 60.85,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1798422520702,
+          "contentHash": "74aeff4cb9aab6340a25382b47105f5e744fbff391b5b64a3707a4e24f2cfd7f",
+          "revision": "f5c53f90-e813-48cb-9b9c-92c652af7cfd",
+          "inputFingerprint": "de049ec75a41d6e2acf3179676fda651045b6a94636a099c13b3a5c648f3b384",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "c4e6b130-b0a9-41a3-be4a-0cce79d62c0f",
+      "completedAt": 1798422758358,
+      "output": "/home/user/salida/semmelweis.mp4",
+      "status": "completed",
+      "revision": "77eb2c18-8e3b-4671-9149-db7a49613d02"
+    },
+    "retainedRevisions": [
+      "77eb2c18-8e3b-4671-9149-db7a49613d02"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

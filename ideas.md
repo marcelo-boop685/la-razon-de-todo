@@ -8,7 +8,7 @@ Si un dato no se puede confirmar, no lo digas o dilo como "se cree que".
 
 ## 1 pm — Historia real (fórmula Rick's Clips)
 - [x] Por qué las ventanas de los aviones son redondas (Comet, 1954) (2026-12-27)
-- [ ] El doctor al que corrieron por pedir que se lavaran las manos (Semmelweis, Viena, 1847)
+- [x] El doctor al que corrieron por pedir que se lavaran las manos (Semmelweis, Viena, 1847) (2026-12-28)
 - [ ] El doctor que se tomó un vaso de bacterias para demostrar que tenía razón (Barry Marshall, 1984; Nobel 2005)
 - [ ] El hombre que detuvo una epidemia quitando una manija (John Snow, Londres, 1854)
 - [ ] La ola de melaza que inundó una ciudad (Boston, 1919)
