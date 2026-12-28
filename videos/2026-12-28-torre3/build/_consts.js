@@ -1,0 +1,12 @@
+  const T = __TIMES__; const S = T.f.map((f) => f[0]); const W = T.w; const END = T.total;
+  const w = (k, d) => (W[k] != null ? W[k] : d);
+  const UNO0 = w("uno0", 2.2), HOY0 = w("hoy0", 2.53), NICO0 = w("nico0", 3.28);
+  const DEP1 = w("depende1", 4.75), PEOR1 = w("peor1", 7.45), AGUA1 = w("agua1", 8.47), RATA1 = w("rata1", 9.6), MAX1 = w("maximo1", 11.18);
+  const DIA2 = w("dia2", 14.93), UST2 = w("ustedes2", 15.16), NUEVE2 = w("nueve2", 17.82);
+  const DICE3 = w("dice3", 19.64), MANA3 = w("manager3", 20.46);
+  const CAL4 = w("caliente4", 22.13), FOCO4 = w("foco4", 22.84), VENT4 = w("ventana4", 24.46), NICO4 = w("nico4", 25.67), CIUD4 = w("ciudad4", 27.24);
+  const PUER5 = w("puerta5", 28.91), RARO5 = w("raro5", 30.8), NADIE5 = w("nadie5", 31.33), SOLO5 = w("solo5", 33.05), MAU5 = w("maullidos5", 34.24), MUCH5 = w("muchos5", 35.13), VEC5 = w("vecinos5", 36.79), CUAR5 = w("cuarenta5", 37.92);
+  const MENS6 = w("mensaje6", 39.88), FEL6 = w("felicidades6", 40.86), DESDE6 = w("desde6", 43.06);
+  const CONT7 = w("contesto7", 44.72), PORQ7 = w("porque7", 45.33), PLANO7 = w("plano7", 48.08), PUER7 = w("puerta7", 48.69), NEGRA7 = w("negra7", 49.06), PROH7 = w("prohibido7", 50.33), PISO7 = w("piso7", 51.55);
+  const REGLA8 = w("regla8", 52.2), CUENTA8 = w("cuenta8", 54.47), SUBE8 = w("sube8", 56.32);
+  const PROX9 = w("proximo9", 57.79), ABRE9 = w("abre9", 58.58);
