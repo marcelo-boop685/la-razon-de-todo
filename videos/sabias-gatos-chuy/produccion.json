@@ -1,0 +1,176 @@
+{
+ "titulo": "El Michi y los tacos · CDMX",
+ "duracion_estimada_s": 42.3,
+ "musica": false,
+ "escenas": [
+  {
+   "id_escena": "g1",
+   "inicio": 0,
+   "fin": 3.7,
+   "inicio_original": 0,
+   "fin_original": 4.5,
+   "dialogo_elevenlabs": [
+    {
+     "personaje": "LALO",
+     "linea": "¡Se cae, se cae!"
+    },
+    {
+     "personaje": "DON CHUY",
+     "linea": "Cae parado."
+    }
+   ],
+   "voz_estimada_s": 2.1,
+   "texto_letrero": "¿CAERÁ DE PIE?",
+   "letrero_excede_1_linea": false,
+   "zona_segura_subtitulo": "y 1180–1330 de 1920 (tercio inferior-alto), centrado, máx. 2 líneas de 3–4 palabras; nunca debajo de y 1450 (botones de TikTok/Reels) ni sobre las caras",
+   "animacion_2d": "El Michi resbala de la lámina; congelado en seco con el gato de cabeza + letrero; corte seco: aterriza parado.",
+   "sfx_principal": "Resbalón en lámina + thud de congelado + whoosh + golpe seco (sobre room tone de calle nocturna, sin música)"
+  },
+  {
+   "id_escena": "c2",
+   "inicio": 3.7,
+   "fin": 7.6,
+   "inicio_original": 4.5,
+   "fin_original": 11.5,
+   "dialogo_elevenlabs": [
+    {
+     "personaje": "LALO",
+     "linea": "Pura suerte."
+    },
+    {
+     "personaje": "DON CHUY",
+     "linea": "Suerte es creer que no se rompen."
+    }
+   ],
+   "voz_estimada_s": 3.3,
+   "texto_letrero": "CASI SIEMPRE (SUERTE ❌ tachado)",
+   "letrero_excede_1_linea": false,
+   "zona_segura_subtitulo": "y 1180–1330 de 1920 (tercio inferior-alto), centrado, máx. 2 líneas de 3–4 palabras; nunca debajo de y 1450 (botones de TikTok/Reels) ni sobre las caras",
+   "animacion_2d": "Lalo alza los hombros; Don Chuy pica carne sin voltear.",
+   "sfx_principal": "Cuchillo rítmico en tabla + tick de tachado (sobre room tone de calle nocturna, sin música)"
+  },
+  {
+   "id_escena": "s3",
+   "inicio": 7.6,
+   "fin": 13.2,
+   "inicio_original": 11.5,
+   "fin_original": 19,
+   "dialogo_elevenlabs": [
+    {
+     "personaje": "DON CHUY",
+     "linea": "Trae como un giroscopio en el oído. Aunque vaya de cabeza, sabe dónde está el piso."
+    }
+   ],
+   "voz_estimada_s": 5.0,
+   "texto_letrero": "OÍDO = SENSOR",
+   "letrero_excede_1_linea": false,
+   "zona_segura_subtitulo": "y 1180–1330 de 1920 (tercio inferior-alto), centrado, máx. 2 líneas de 3–4 palabras; nunca debajo de y 1450 (botones de TikTok/Reels) ni sobre las caras",
+   "animacion_2d": "Zoom a la oreja del Michi: nivel de burbuja animado + flecha PISO ↓.",
+   "sfx_principal": "Pop de zoom + burbuja deslizando (sobre room tone de calle nocturna, sin música)"
+  },
+  {
+   "id_escena": "m4",
+   "inicio": 13.2,
+   "fin": 18.1,
+   "inicio_original": 19,
+   "fin_original": 27.5,
+   "dialogo_elevenlabs": [
+    {
+     "personaje": "DON CHUY",
+     "linea": "Primero gira el torso, luego la cadera. Sin apoyarse en nada."
+    }
+   ],
+   "voz_estimada_s": 4.1,
+   "texto_letrero": "GIRO EN 2 TIEMPOS",
+   "letrero_excede_1_linea": true,
+   "zona_segura_subtitulo": "y 1180–1330 de 1920 (tercio inferior-alto), centrado, máx. 2 líneas de 3–4 palabras; nunca debajo de y 1450 (botones de TikTok/Reels) ni sobre las caras",
+   "animacion_2d": "3 cuadros rápidos (cabeza → torso → patas) con match-cut al aterrizaje.",
+   "sfx_principal": "3 whoosh cortos en escalera (sobre room tone de calle nocturna, sin música)"
+  },
+  {
+   "id_escena": "o5",
+   "inicio": 18.1,
+   "fin": 21.6,
+   "inicio_original": 27.5,
+   "fin_original": 33,
+   "dialogo_elevenlabs": [
+    {
+     "personaje": "LALO",
+     "linea": "¿Y sin cola?"
+    },
+    {
+     "personaje": "DON CHUY",
+     "linea": "Igual. La cola solo acomoda."
+    }
+   ],
+   "voz_estimada_s": 2.9,
+   "texto_letrero": "COLA = EXTRA",
+   "letrero_excede_1_linea": false,
+   "zona_segura_subtitulo": "y 1180–1330 de 1920 (tercio inferior-alto), centrado, máx. 2 líneas de 3–4 palabras; nunca debajo de y 1450 (botones de TikTok/Reels) ni sobre las caras",
+   "animacion_2d": "Pantalla dividida: gato con cola vs. gato manx sin cola, aterrizan igual.",
+   "sfx_principal": "Swipe lateral + ding seco (sobre room tone de calle nocturna, sin música)"
+  },
+  {
+   "id_escena": "n6",
+   "inicio": 21.6,
+   "fin": 33.0,
+   "inicio_original": 33,
+   "fin_original": 46.5,
+   "dialogo_elevenlabs": [
+    {
+     "personaje": "DON CHUY",
+     "linea": "Pero caer parado no es salir ileso. En Nueva York revisaron ciento treinta y dos gatos caídos de edificios: casi todos vivieron... pero la mayoría llegó golpeada."
+    }
+   ],
+   "voz_estimada_s": 10.6,
+   "texto_letrero": "PARADO ≠ SANO",
+   "letrero_excede_1_linea": false,
+   "zona_segura_subtitulo": "y 1180–1330 de 1920 (tercio inferior-alto), centrado, máx. 2 líneas de 3–4 palabras; nunca debajo de y 1450 (botones de TikTok/Reels) ni sobre las caras",
+   "animacion_2d": "Edificios de noche → contador sube a 132 → bloques de siluetas con curitas/vendas en rojo.",
+   "sfx_principal": "Boom grave al cortar a edificios + clack de contador (sobre room tone de calle nocturna, sin música)"
+  },
+  {
+   "id_escena": "p7",
+   "inicio": 33.0,
+   "fin": 38.3,
+   "inicio_original": 46.5,
+   "fin_original": 53.5,
+   "dialogo_elevenlabs": [
+    {
+     "personaje": "LALO",
+     "linea": "Chale... ¿y el puesto?"
+    },
+    {
+     "personaje": "DON CHUY",
+     "linea": "Ponle malla. Los tacos aguantan, el Michi no."
+    }
+   ],
+   "voz_estimada_s": 4.7,
+   "texto_letrero": "MALLA > SUERTE",
+   "letrero_excede_1_linea": false,
+   "zona_segura_subtitulo": "y 1180–1330 de 1920 (tercio inferior-alto), centrado, máx. 2 líneas de 3–4 palabras; nunca debajo de y 1450 (botones de TikTok/Reels) ni sobre las caras",
+   "animacion_2d": "Plano medio del puesto: malla metálica puesta y el Michi dormido detrás.",
+   "sfx_principal": "Malla cerrando + ronroneo breve (sobre room tone de calle nocturna, sin música)"
+  },
+  {
+   "id_escena": "f8",
+   "inicio": 38.3,
+   "fin": 42.3,
+   "inicio_original": 53.5,
+   "fin_original": 60,
+   "dialogo_elevenlabs": [
+    {
+     "personaje": "DON CHUY",
+     "linea": "¿Siguiente animal? Comenta A perro o B tiburón."
+    }
+   ],
+   "voz_estimada_s": 3.0,
+   "texto_letrero": "A: PERRO · B: TIBURÓN (2 tarjetas)",
+   "letrero_excede_1_linea": false,
+   "zona_segura_subtitulo": "y 1180–1330 de 1920 (tercio inferior-alto), centrado, máx. 2 líneas de 3–4 palabras; nunca debajo de y 1450 (botones de TikTok/Reels) ni sobre las caras",
+   "animacion_2d": "Corte seco a dos tarjetas limpias; el Michi asoma en la esquina.",
+   "sfx_principal": "Golpe de comal/espátula + pop doble (sobre room tone de calle nocturna, sin música)"
+  }
+ ],
+ "publicacion": "Caer parado no es salir sano 😿 Guarda este video y ponle malla a tu ventana. ¿El siguiente? Comenta A 🐶 o B 🦈 #gatos #sabiasque #datoscuriosos #mascotas #larazondetodo"
+}

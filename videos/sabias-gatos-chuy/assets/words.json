@@ -1,0 +1,681 @@
+[
+{
+"text": "¡Se",
+"start": 0.12,
+"end": 0.28,
+"who": "lalo",
+"brk": false
+},
+{
+"text": "cae,",
+"start": 0.36,
+"end": 0.84,
+"who": "lalo",
+"brk": true
+},
+{
+"text": "se",
+"start": 0.96,
+"end": 1.08,
+"who": "lalo",
+"brk": false
+},
+{
+"text": "cae!",
+"start": 1.32,
+"end": 1.64,
+"who": "lalo",
+"brk": true
+},
+{
+"text": "Cae",
+"start": 1.88,
+"end": 2.04,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "parado.",
+"start": 2.12,
+"end": 2.6,
+"who": "chuy",
+"brk": true
+},
+{
+"text": "Pura",
+"start": 3.48,
+"end": 3.72,
+"who": "lalo",
+"brk": false
+},
+{
+"text": "suerte.",
+"start": 3.8,
+"end": 4.36,
+"who": "lalo",
+"brk": true
+},
+{
+"text": "Suerte",
+"start": 4.68,
+"end": 5.4,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "es",
+"start": 5.48,
+"end": 5.64,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "creer",
+"start": 5.72,
+"end": 5.96,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "que",
+"start": 6.0,
+"end": 6.04,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "no",
+"start": 6.12,
+"end": 6.2,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "se",
+"start": 6.24,
+"end": 6.28,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "rompen.",
+"start": 6.36,
+"end": 7.0,
+"who": "chuy",
+"brk": true
+},
+{
+"text": "Trae",
+"start": 7.24,
+"end": 7.4,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "como",
+"start": 7.48,
+"end": 7.72,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "un",
+"start": 7.8,
+"end": 7.88,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "giroscopio",
+"start": 7.96,
+"end": 8.6,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "en",
+"start": 8.64,
+"end": 8.68,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "el",
+"start": 8.76,
+"end": 8.84,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "oído.",
+"start": 8.88,
+"end": 9.24,
+"who": "chuy",
+"brk": true
+},
+{
+"text": "Aunque",
+"start": 9.64,
+"end": 9.88,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "vaya",
+"start": 9.96,
+"end": 10.12,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "de",
+"start": 10.16,
+"end": 10.2,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "cabeza,",
+"start": 10.28,
+"end": 10.84,
+"who": "chuy",
+"brk": true
+},
+{
+"text": "sabe",
+"start": 10.88,
+"end": 11.16,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "dónde",
+"start": 11.2,
+"end": 11.4,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "está",
+"start": 11.48,
+"end": 11.587,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "el",
+"start": 11.613,
+"end": 11.64,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "piso.",
+"start": 11.72,
+"end": 12.04,
+"who": "chuy",
+"brk": true
+},
+{
+"text": "Primero",
+"start": 12.44,
+"end": 12.76,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "gira",
+"start": 12.8,
+"end": 12.92,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "el",
+"start": 13.0,
+"end": 13.08,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "torso,",
+"start": 13.16,
+"end": 13.88,
+"who": "chuy",
+"brk": true
+},
+{
+"text": "luego",
+"start": 13.92,
+"end": 14.12,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "la",
+"start": 14.2,
+"end": 14.28,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "cadera.",
+"start": 14.32,
+"end": 14.88,
+"who": "chuy",
+"brk": true
+},
+{
+"text": "Sin",
+"start": 15.08,
+"end": 15.24,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "apoyarse",
+"start": 15.32,
+"end": 15.96,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "en",
+"start": 16.12,
+"end": 16.28,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "nada.",
+"start": 16.36,
+"end": 16.88,
+"who": "chuy",
+"brk": true
+},
+{
+"text": "¿Y",
+"start": 17.25,
+"end": 17.33,
+"who": "lalo",
+"brk": false
+},
+{
+"text": "sin",
+"start": 17.41,
+"end": 17.49,
+"who": "lalo",
+"brk": false
+},
+{
+"text": "cola?",
+"start": 17.57,
+"end": 17.89,
+"who": "lalo",
+"brk": true
+},
+{
+"text": "Igual.",
+"start": 18.33,
+"end": 18.89,
+"who": "chuy",
+"brk": true
+},
+{
+"text": "La",
+"start": 19.05,
+"end": 19.13,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "cola",
+"start": 19.21,
+"end": 19.45,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "solo",
+"start": 19.53,
+"end": 19.69,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "acomoda.",
+"start": 19.81,
+"end": 20.45,
+"who": "chuy",
+"brk": true
+},
+{
+"text": "Pero",
+"start": 20.73,
+"end": 20.97,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "caer",
+"start": 21.13,
+"end": 21.45,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "parado",
+"start": 21.53,
+"end": 21.85,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "no",
+"start": 22.01,
+"end": 22.17,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "es",
+"start": 22.25,
+"end": 22.33,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "salir",
+"start": 22.45,
+"end": 22.65,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "ileso.",
+"start": 22.77,
+"end": 23.13,
+"who": "chuy",
+"brk": true
+},
+{
+"text": "En",
+"start": 23.53,
+"end": 23.61,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "Nueva",
+"start": 23.65,
+"end": 23.85,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "York",
+"start": 23.93,
+"end": 24.25,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "revisaron",
+"start": 24.33,
+"end": 24.81,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "ciento",
+"start": 24.89,
+"end": 25.13,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "treinta",
+"start": 25.21,
+"end": 25.53,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "y",
+"start": 25.61,
+"end": 25.65,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "dos",
+"start": 25.69,
+"end": 25.77,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "gatos",
+"start": 25.93,
+"end": 26.17,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "caídos",
+"start": 26.25,
+"end": 26.57,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "de",
+"start": 26.65,
+"end": 26.69,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "edificios:",
+"start": 26.73,
+"end": 27.69,
+"who": "chuy",
+"brk": true
+},
+{
+"text": "casi",
+"start": 27.77,
+"end": 27.93,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "todos",
+"start": 28.01,
+"end": 28.17,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "vivieron...",
+"start": 28.25,
+"end": 29.13,
+"who": "chuy",
+"brk": true
+},
+{
+"text": "pero",
+"start": 29.21,
+"end": 29.33,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "la",
+"start": 29.37,
+"end": 29.45,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "mayoría",
+"start": 29.53,
+"end": 29.93,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "llegó",
+"start": 30.09,
+"end": 30.37,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "golpeada.",
+"start": 30.41,
+"end": 31.13,
+"who": "chuy",
+"brk": true
+},
+{
+"text": "Chale...",
+"start": 31.57,
+"end": 32.53,
+"who": "lalo",
+"brk": true
+},
+{
+"text": "¿y",
+"start": 32.557,
+"end": 32.61,
+"who": "lalo",
+"brk": false
+},
+{
+"text": "el",
+"start": 32.65,
+"end": 32.69,
+"who": "lalo",
+"brk": false
+},
+{
+"text": "puesto?",
+"start": 32.77,
+"end": 33.36,
+"who": "lalo",
+"brk": true
+},
+{
+"text": "Ponle",
+"start": 33.56,
+"end": 33.8,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "malla.",
+"start": 33.84,
+"end": 34.2,
+"who": "chuy",
+"brk": true
+},
+{
+"text": "Los",
+"start": 34.52,
+"end": 34.6,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "tacos",
+"start": 34.68,
+"end": 34.92,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "aguantan,",
+"start": 35.0,
+"end": 35.72,
+"who": "chuy",
+"brk": true
+},
+{
+"text": "el",
+"start": 35.8,
+"end": 35.88,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "Michi",
+"start": 36.0,
+"end": 36.2,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "no.",
+"start": 36.28,
+"end": 36.72,
+"who": "chuy",
+"brk": true
+},
+{
+"text": "¿Siguiente",
+"start": 37.0,
+"end": 37.32,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "animal?",
+"start": 37.52,
+"end": 37.92,
+"who": "chuy",
+"brk": true
+},
+{
+"text": "Comenta",
+"start": 38.12,
+"end": 38.6,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "A",
+"start": 38.84,
+"end": 39.0,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "perro",
+"start": 39.24,
+"end": 39.56,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "o",
+"start": 39.8,
+"end": 39.88,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "B",
+"start": 39.96,
+"end": 40.2,
+"who": "chuy",
+"brk": false
+},
+{
+"text": "tiburón.",
+"start": 40.44,
+"end": 41.12,
+"who": "chuy",
+"brk": true
+}
+]
