@@ -1,176 +1,1607 @@
 {
- "titulo": "El Michi y los tacos · CDMX",
- "duracion_estimada_s": 42.3,
- "musica": false,
- "escenas": [
-  {
-   "id_escena": "g1",
-   "inicio": 0,
-   "fin": 3.7,
-   "inicio_original": 0,
-   "fin_original": 4.5,
-   "dialogo_elevenlabs": [
+  "titulo": "El Michi y los tacos · CDMX",
+  "duracion_estimada_s": 42.3,
+  "musica": false,
+  "escenas": [
     {
-     "personaje": "LALO",
-     "linea": "¡Se cae, se cae!"
+      "id_escena": "g1",
+      "inicio": 0,
+      "fin": 3.7,
+      "inicio_original": 0,
+      "fin_original": 4.5,
+      "dialogo_elevenlabs": [
+        {
+          "personaje": "LALO",
+          "linea": "¡Se cae, se cae!"
+        },
+        {
+          "personaje": "DON CHUY",
+          "linea": "Cae parado."
+        }
+      ],
+      "voz_estimada_s": 2.1,
+      "texto_letrero": "¿CAERÁ DE PIE?",
+      "letrero_excede_1_linea": false,
+      "zona_segura_subtitulo": "y 1180–1330 de 1920 (tercio inferior-alto), centrado, máx. 2 líneas de 3–4 palabras; nunca debajo de y 1450 (botones de TikTok/Reels) ni sobre las caras",
+      "animacion_2d": "El Michi resbala de la lámina; congelado en seco con el gato de cabeza + letrero; corte seco: aterriza parado.",
+      "sfx_principal": "Resbalón en lámina + thud de congelado + whoosh + golpe seco (sobre room tone de calle nocturna, sin música)"
     },
     {
-     "personaje": "DON CHUY",
-     "linea": "Cae parado."
-    }
-   ],
-   "voz_estimada_s": 2.1,
-   "texto_letrero": "¿CAERÁ DE PIE?",
-   "letrero_excede_1_linea": false,
-   "zona_segura_subtitulo": "y 1180–1330 de 1920 (tercio inferior-alto), centrado, máx. 2 líneas de 3–4 palabras; nunca debajo de y 1450 (botones de TikTok/Reels) ni sobre las caras",
-   "animacion_2d": "El Michi resbala de la lámina; congelado en seco con el gato de cabeza + letrero; corte seco: aterriza parado.",
-   "sfx_principal": "Resbalón en lámina + thud de congelado + whoosh + golpe seco (sobre room tone de calle nocturna, sin música)"
-  },
-  {
-   "id_escena": "c2",
-   "inicio": 3.7,
-   "fin": 7.6,
-   "inicio_original": 4.5,
-   "fin_original": 11.5,
-   "dialogo_elevenlabs": [
-    {
-     "personaje": "LALO",
-     "linea": "Pura suerte."
+      "id_escena": "c2",
+      "inicio": 3.7,
+      "fin": 7.6,
+      "inicio_original": 4.5,
+      "fin_original": 11.5,
+      "dialogo_elevenlabs": [
+        {
+          "personaje": "LALO",
+          "linea": "Pura suerte."
+        },
+        {
+          "personaje": "DON CHUY",
+          "linea": "Suerte es creer que no se rompen."
+        }
+      ],
+      "voz_estimada_s": 3.3,
+      "texto_letrero": "CASI SIEMPRE (SUERTE ❌ tachado)",
+      "letrero_excede_1_linea": false,
+      "zona_segura_subtitulo": "y 1180–1330 de 1920 (tercio inferior-alto), centrado, máx. 2 líneas de 3–4 palabras; nunca debajo de y 1450 (botones de TikTok/Reels) ni sobre las caras",
+      "animacion_2d": "Lalo alza los hombros; Don Chuy pica carne sin voltear.",
+      "sfx_principal": "Cuchillo rítmico en tabla + tick de tachado (sobre room tone de calle nocturna, sin música)"
     },
     {
-     "personaje": "DON CHUY",
-     "linea": "Suerte es creer que no se rompen."
-    }
-   ],
-   "voz_estimada_s": 3.3,
-   "texto_letrero": "CASI SIEMPRE (SUERTE ❌ tachado)",
-   "letrero_excede_1_linea": false,
-   "zona_segura_subtitulo": "y 1180–1330 de 1920 (tercio inferior-alto), centrado, máx. 2 líneas de 3–4 palabras; nunca debajo de y 1450 (botones de TikTok/Reels) ni sobre las caras",
-   "animacion_2d": "Lalo alza los hombros; Don Chuy pica carne sin voltear.",
-   "sfx_principal": "Cuchillo rítmico en tabla + tick de tachado (sobre room tone de calle nocturna, sin música)"
-  },
-  {
-   "id_escena": "s3",
-   "inicio": 7.6,
-   "fin": 13.2,
-   "inicio_original": 11.5,
-   "fin_original": 19,
-   "dialogo_elevenlabs": [
-    {
-     "personaje": "DON CHUY",
-     "linea": "Trae como un giroscopio en el oído. Aunque vaya de cabeza, sabe dónde está el piso."
-    }
-   ],
-   "voz_estimada_s": 5.0,
-   "texto_letrero": "OÍDO = SENSOR",
-   "letrero_excede_1_linea": false,
-   "zona_segura_subtitulo": "y 1180–1330 de 1920 (tercio inferior-alto), centrado, máx. 2 líneas de 3–4 palabras; nunca debajo de y 1450 (botones de TikTok/Reels) ni sobre las caras",
-   "animacion_2d": "Zoom a la oreja del Michi: nivel de burbuja animado + flecha PISO ↓.",
-   "sfx_principal": "Pop de zoom + burbuja deslizando (sobre room tone de calle nocturna, sin música)"
-  },
-  {
-   "id_escena": "m4",
-   "inicio": 13.2,
-   "fin": 18.1,
-   "inicio_original": 19,
-   "fin_original": 27.5,
-   "dialogo_elevenlabs": [
-    {
-     "personaje": "DON CHUY",
-     "linea": "Primero gira el torso, luego la cadera. Sin apoyarse en nada."
-    }
-   ],
-   "voz_estimada_s": 4.1,
-   "texto_letrero": "GIRO EN 2 TIEMPOS",
-   "letrero_excede_1_linea": true,
-   "zona_segura_subtitulo": "y 1180–1330 de 1920 (tercio inferior-alto), centrado, máx. 2 líneas de 3–4 palabras; nunca debajo de y 1450 (botones de TikTok/Reels) ni sobre las caras",
-   "animacion_2d": "3 cuadros rápidos (cabeza → torso → patas) con match-cut al aterrizaje.",
-   "sfx_principal": "3 whoosh cortos en escalera (sobre room tone de calle nocturna, sin música)"
-  },
-  {
-   "id_escena": "o5",
-   "inicio": 18.1,
-   "fin": 21.6,
-   "inicio_original": 27.5,
-   "fin_original": 33,
-   "dialogo_elevenlabs": [
-    {
-     "personaje": "LALO",
-     "linea": "¿Y sin cola?"
+      "id_escena": "s3",
+      "inicio": 7.6,
+      "fin": 13.2,
+      "inicio_original": 11.5,
+      "fin_original": 19,
+      "dialogo_elevenlabs": [
+        {
+          "personaje": "DON CHUY",
+          "linea": "Trae como un giroscopio en el oído. Aunque vaya de cabeza, sabe dónde está el piso."
+        }
+      ],
+      "voz_estimada_s": 5.0,
+      "texto_letrero": "OÍDO = SENSOR",
+      "letrero_excede_1_linea": false,
+      "zona_segura_subtitulo": "y 1180–1330 de 1920 (tercio inferior-alto), centrado, máx. 2 líneas de 3–4 palabras; nunca debajo de y 1450 (botones de TikTok/Reels) ni sobre las caras",
+      "animacion_2d": "Zoom a la oreja del Michi: nivel de burbuja animado + flecha PISO ↓.",
+      "sfx_principal": "Pop de zoom + burbuja deslizando (sobre room tone de calle nocturna, sin música)"
     },
     {
-     "personaje": "DON CHUY",
-     "linea": "Igual. La cola solo acomoda."
-    }
-   ],
-   "voz_estimada_s": 2.9,
-   "texto_letrero": "COLA = EXTRA",
-   "letrero_excede_1_linea": false,
-   "zona_segura_subtitulo": "y 1180–1330 de 1920 (tercio inferior-alto), centrado, máx. 2 líneas de 3–4 palabras; nunca debajo de y 1450 (botones de TikTok/Reels) ni sobre las caras",
-   "animacion_2d": "Pantalla dividida: gato con cola vs. gato manx sin cola, aterrizan igual.",
-   "sfx_principal": "Swipe lateral + ding seco (sobre room tone de calle nocturna, sin música)"
-  },
-  {
-   "id_escena": "n6",
-   "inicio": 21.6,
-   "fin": 33.0,
-   "inicio_original": 33,
-   "fin_original": 46.5,
-   "dialogo_elevenlabs": [
-    {
-     "personaje": "DON CHUY",
-     "linea": "Pero caer parado no es salir ileso. En Nueva York revisaron ciento treinta y dos gatos caídos de edificios: casi todos vivieron... pero la mayoría llegó golpeada."
-    }
-   ],
-   "voz_estimada_s": 10.6,
-   "texto_letrero": "PARADO ≠ SANO",
-   "letrero_excede_1_linea": false,
-   "zona_segura_subtitulo": "y 1180–1330 de 1920 (tercio inferior-alto), centrado, máx. 2 líneas de 3–4 palabras; nunca debajo de y 1450 (botones de TikTok/Reels) ni sobre las caras",
-   "animacion_2d": "Edificios de noche → contador sube a 132 → bloques de siluetas con curitas/vendas en rojo.",
-   "sfx_principal": "Boom grave al cortar a edificios + clack de contador (sobre room tone de calle nocturna, sin música)"
-  },
-  {
-   "id_escena": "p7",
-   "inicio": 33.0,
-   "fin": 38.3,
-   "inicio_original": 46.5,
-   "fin_original": 53.5,
-   "dialogo_elevenlabs": [
-    {
-     "personaje": "LALO",
-     "linea": "Chale... ¿y el puesto?"
+      "id_escena": "m4",
+      "inicio": 13.2,
+      "fin": 18.1,
+      "inicio_original": 19,
+      "fin_original": 27.5,
+      "dialogo_elevenlabs": [
+        {
+          "personaje": "DON CHUY",
+          "linea": "Primero gira el torso, luego la cadera. Sin apoyarse en nada."
+        }
+      ],
+      "voz_estimada_s": 4.1,
+      "texto_letrero": "GIRO EN 2 TIEMPOS",
+      "letrero_excede_1_linea": true,
+      "zona_segura_subtitulo": "y 1180–1330 de 1920 (tercio inferior-alto), centrado, máx. 2 líneas de 3–4 palabras; nunca debajo de y 1450 (botones de TikTok/Reels) ni sobre las caras",
+      "animacion_2d": "3 cuadros rápidos (cabeza → torso → patas) con match-cut al aterrizaje.",
+      "sfx_principal": "3 whoosh cortos en escalera (sobre room tone de calle nocturna, sin música)"
     },
     {
-     "personaje": "DON CHUY",
-     "linea": "Ponle malla. Los tacos aguantan, el Michi no."
-    }
-   ],
-   "voz_estimada_s": 4.7,
-   "texto_letrero": "MALLA > SUERTE",
-   "letrero_excede_1_linea": false,
-   "zona_segura_subtitulo": "y 1180–1330 de 1920 (tercio inferior-alto), centrado, máx. 2 líneas de 3–4 palabras; nunca debajo de y 1450 (botones de TikTok/Reels) ni sobre las caras",
-   "animacion_2d": "Plano medio del puesto: malla metálica puesta y el Michi dormido detrás.",
-   "sfx_principal": "Malla cerrando + ronroneo breve (sobre room tone de calle nocturna, sin música)"
-  },
-  {
-   "id_escena": "f8",
-   "inicio": 38.3,
-   "fin": 42.3,
-   "inicio_original": 53.5,
-   "fin_original": 60,
-   "dialogo_elevenlabs": [
+      "id_escena": "o5",
+      "inicio": 18.1,
+      "fin": 21.6,
+      "inicio_original": 27.5,
+      "fin_original": 33,
+      "dialogo_elevenlabs": [
+        {
+          "personaje": "LALO",
+          "linea": "¿Y sin cola?"
+        },
+        {
+          "personaje": "DON CHUY",
+          "linea": "Igual. La cola solo acomoda."
+        }
+      ],
+      "voz_estimada_s": 2.9,
+      "texto_letrero": "COLA = EXTRA",
+      "letrero_excede_1_linea": false,
+      "zona_segura_subtitulo": "y 1180–1330 de 1920 (tercio inferior-alto), centrado, máx. 2 líneas de 3–4 palabras; nunca debajo de y 1450 (botones de TikTok/Reels) ni sobre las caras",
+      "animacion_2d": "Pantalla dividida: gato con cola vs. gato manx sin cola, aterrizan igual.",
+      "sfx_principal": "Swipe lateral + ding seco (sobre room tone de calle nocturna, sin música)"
+    },
     {
-     "personaje": "DON CHUY",
-     "linea": "¿Siguiente animal? Comenta A perro o B tiburón."
+      "id_escena": "n6",
+      "inicio": 21.6,
+      "fin": 33.0,
+      "inicio_original": 33,
+      "fin_original": 46.5,
+      "dialogo_elevenlabs": [
+        {
+          "personaje": "DON CHUY",
+          "linea": "Pero caer parado no es salir ileso. En Nueva York revisaron ciento treinta y dos gatos caídos de edificios: casi todos vivieron... pero la mayoría llegó golpeada."
+        }
+      ],
+      "voz_estimada_s": 10.6,
+      "texto_letrero": "PARADO ≠ SANO",
+      "letrero_excede_1_linea": false,
+      "zona_segura_subtitulo": "y 1180–1330 de 1920 (tercio inferior-alto), centrado, máx. 2 líneas de 3–4 palabras; nunca debajo de y 1450 (botones de TikTok/Reels) ni sobre las caras",
+      "animacion_2d": "Edificios de noche → contador sube a 132 → bloques de siluetas con curitas/vendas en rojo.",
+      "sfx_principal": "Boom grave al cortar a edificios + clack de contador (sobre room tone de calle nocturna, sin música)"
+    },
+    {
+      "id_escena": "p7",
+      "inicio": 33.0,
+      "fin": 38.3,
+      "inicio_original": 46.5,
+      "fin_original": 53.5,
+      "dialogo_elevenlabs": [
+        {
+          "personaje": "LALO",
+          "linea": "Chale... ¿y el puesto?"
+        },
+        {
+          "personaje": "DON CHUY",
+          "linea": "Ponle malla. Los tacos aguantan, el Michi no."
+        }
+      ],
+      "voz_estimada_s": 4.7,
+      "texto_letrero": "MALLA > SUERTE",
+      "letrero_excede_1_linea": false,
+      "zona_segura_subtitulo": "y 1180–1330 de 1920 (tercio inferior-alto), centrado, máx. 2 líneas de 3–4 palabras; nunca debajo de y 1450 (botones de TikTok/Reels) ni sobre las caras",
+      "animacion_2d": "Plano medio del puesto: malla metálica puesta y el Michi dormido detrás.",
+      "sfx_principal": "Malla cerrando + ronroneo breve (sobre room tone de calle nocturna, sin música)"
+    },
+    {
+      "id_escena": "f8",
+      "inicio": 38.3,
+      "fin": 42.3,
+      "inicio_original": 53.5,
+      "fin_original": 60,
+      "dialogo_elevenlabs": [
+        {
+          "personaje": "DON CHUY",
+          "linea": "¿Siguiente animal? Comenta A perro o B tiburón."
+        }
+      ],
+      "voz_estimada_s": 3.0,
+      "texto_letrero": "A: PERRO · B: TIBURÓN (2 tarjetas)",
+      "letrero_excede_1_linea": false,
+      "zona_segura_subtitulo": "y 1180–1330 de 1920 (tercio inferior-alto), centrado, máx. 2 líneas de 3–4 palabras; nunca debajo de y 1450 (botones de TikTok/Reels) ni sobre las caras",
+      "animacion_2d": "Corte seco a dos tarjetas limpias; el Michi asoma en la esquina.",
+      "sfx_principal": "Golpe de comal/espátula + pop doble (sobre room tone de calle nocturna, sin música)"
     }
-   ],
-   "voz_estimada_s": 3.0,
-   "texto_letrero": "A: PERRO · B: TIBURÓN (2 tarjetas)",
-   "letrero_excede_1_linea": false,
-   "zona_segura_subtitulo": "y 1180–1330 de 1920 (tercio inferior-alto), centrado, máx. 2 líneas de 3–4 palabras; nunca debajo de y 1450 (botones de TikTok/Reels) ni sobre las caras",
-   "animacion_2d": "Corte seco a dos tarjetas limpias; el Michi asoma en la esquina.",
-   "sfx_principal": "Golpe de comal/espátula + pop doble (sobre room tone de calle nocturna, sin música)"
+  ],
+  "publicacion": "Caer parado no es salir sano 😿 Guarda este video y ponle malla a tu ventana. ¿El siguiente? Comenta A 🐶 o B 🦈 #gatos #sabiasque #datoscuriosos #mascotas #larazondetodo",
+  "animacion_v2": {
+    "formato": {
+      "ancho": 1080,
+      "alto": 1920,
+      "fps": 60,
+      "duracion_s": 42.0,
+      "audio_voz": "assets/voz.mp3 = dialogo-v2.mp3 (intacto, sin regenerar)",
+      "musica": "ninguna"
+    },
+    "tipografia": "Nunito 900 blanco + palabra clave #FFD43B; letreros de 1 línea arriba-centro (y 415–525), pop 0.8 → 1.05 → 1.0 en 0.17 s",
+    "zonas_seguras": {
+      "subtitulos": "y 1180–1330 (nunca debajo de 1450 ni sobre caras), 1–2 palabras",
+      "letreros": "y 415–525, libres de los foquitos",
+      "ui_redes": "nada importante en x > 940 entre y 1000–1650 ni debajo de y 1520",
+      "michi_peek": "x 0–330, y 1290–1500, fuera de la franja de subtítulos"
+    },
+    "tomas": [
+      {
+        "id": "g1",
+        "inicio": 0,
+        "fin": 3.33,
+        "keyframes": [
+          {
+            "t": 0,
+            "que": "corte seco: el Michi ya resbala en la lámina; flash blanco 2 cuadros (70 %)",
+            "easing": "corte"
+          },
+          {
+            "t": 0,
+            "a": 0.1,
+            "que": "zoom-in brusco 100 → 134 % + shake 9 px que se apaga",
+            "easing": "power3.out (eo)"
+          },
+          {
+            "t": 0.05,
+            "que": "Lalo se cubre la cara (codos al pecho, manos a los cachetes) y tiembla",
+            "easing": "ruido 9 Hz, 9 px"
+          },
+          {
+            "t": 1.35,
+            "a": 1.88,
+            "que": "congelado 32 cuadros @60 (= 16 @30): zoom 118 → 150 %, flash, viñeta, marco blanco",
+            "easing": "power3.out"
+          },
+          {
+            "t": 1.88,
+            "a": 2.95,
+            "que": "descongela: giro en 2 tiempos en cámara lenta; cámara regresa a 104 %",
+            "easing": "power3.inOut + smoothstep"
+          },
+          {
+            "t": 2.35,
+            "que": "letrero ¿CAERÁ DE PIE? (1 s después del susto)",
+            "easing": "pop 0.8 → 1.05 → 1.0 en 0.17 s"
+          },
+          {
+            "t": 2.95,
+            "que": "aterriza: squash & stretch, shake 11 px, punch-in +6 %, polvo, sombra de contacto, flash 35 %",
+            "easing": "resorte amortiguado (e^-t/0.08 · cos 30t)"
+          }
+        ]
+      },
+      {
+        "id": "c2",
+        "inicio": 3.33,
+        "fin": 7.09,
+        "keyframes": [
+          {
+            "t": 3.33,
+            "a": 7.09,
+            "que": "push-in lento 100 → 108 % + deriva lateral 6 px",
+            "easing": "smoothstep"
+          },
+          {
+            "t": 3.33,
+            "que": "Chuy pica cada 0.30 s: golpe rápido, sube lento; vapor del comal y de la carne; parpadeo asimétrico (ojo derecho 0.06 s tarde)",
+            "easing": "cuadrática in / smoothstep"
+          },
+          {
+            "t": 3.48,
+            "que": "Lalo se encoge de hombros exagerado",
+            "easing": "power3.out"
+          },
+          {
+            "t": 3.58,
+            "que": "SUERTE X; tachado en 'Suerte'; luego CASI SIEMPRE",
+            "easing": "pop"
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "inicio": 7.09,
+        "fin": 12.29,
+        "keyframes": [
+          {
+            "t": 7.09,
+            "a": 7.34,
+            "que": "pop zoom a la cabeza 160 → 310 %",
+            "easing": "power3.out"
+          },
+          {
+            "t": 7.86,
+            "que": "nivel de burbuja aparece, siempre horizontal",
+            "easing": "pop"
+          },
+          {
+            "t": 10.06,
+            "que": "la cabeza gira 180° con inercia: se pasa ~27° y regresa; estelas blancas según la velocidad",
+            "easing": "π·(1 − e^(−t/0.2)·cos 8t)"
+          },
+          {
+            "t": 10.06,
+            "que": "la burbuja se va EN CONTRA del giro (−velocidad angular × 24 px, tope 108 px)",
+            "easing": "física"
+          },
+          {
+            "t": 11.22,
+            "que": "flecha PISO ↓",
+            "easing": "pop + rebote 6 Hz"
+          }
+        ]
+      },
+      {
+        "id": "m4",
+        "inicio": 12.29,
+        "fin": 17.15,
+        "keyframes": [
+          {
+            "t": 12.76,
+            "a": 13.36,
+            "que": "flecha 1 se dibuja (trazo + punta)",
+            "easing": "power3.out"
+          },
+          {
+            "t": 13.97,
+            "a": 14.52,
+            "que": "flecha 2 se dibuja; la 1 baja a 45 %",
+            "easing": "power3.out"
+          },
+          {
+            "t": 16.21,
+            "que": "snap al aterrizar: squash, punch-in +7 %, shake 10 px, flash 30 %, polvo, sombra de contacto",
+            "easing": "resorte amortiguado"
+          }
+        ]
+      },
+      {
+        "id": "o5",
+        "inicio": 17.15,
+        "fin": 20.58,
+        "keyframes": [
+          {
+            "t": 17.15,
+            "que": "línea blanca de pantalla dividida",
+            "easing": "power3.out 0.22 s"
+          },
+          {
+            "t": 19.08,
+            "que": "aterrizan juntos + ✓ verdes",
+            "easing": "resorte + pop"
+          }
+        ]
+      },
+      {
+        "id": "n6",
+        "inicio": 20.58,
+        "fin": 31.42,
+        "keyframes": [
+          {
+            "t": 22.67,
+            "que": "el gato cae: shake 13 px, ¡AUCH!, polvo",
+            "easing": "resorte"
+          },
+          {
+            "t": 24.69,
+            "a": 26.03,
+            "que": "contador 0 → 132 GATOS",
+            "easing": "power3.out"
+          },
+          {
+            "t": 27.62,
+            "que": "GOLPE 1: 30 bloques; los que viven se prenden en verde/amarillo; 3 bloques apagados con ojos de X",
+            "easing": "pop escalonado 12 ms"
+          },
+          {
+            "t": 29.48,
+            "que": "GOLPE 2 (corte): flash, zoom 105 %, se apaga el verde, curitas aparecen una por una y sube la barra de curitas (sin número)",
+            "easing": "pop seco por curita"
+          },
+          {
+            "t": 20.58,
+            "a": 31.42,
+            "que": "viñeta suave en todo el tramo",
+            "easing": "—"
+          }
+        ]
+      },
+      {
+        "id": "p7a",
+        "inicio": 31.42,
+        "fin": 33.46,
+        "keyframes": [
+          {
+            "t": 31.42,
+            "que": "plano cerrado nuevo (145 → 156 %) de Lalo cubriéndose y el Michi viéndolo",
+            "easing": "smoothstep"
+          },
+          {
+            "t": 33.24,
+            "a": 33.46,
+            "que": "push-in rápido al Michi (340 %) con líneas de velocidad",
+            "easing": "power3.inOut"
+          }
+        ]
+      },
+      {
+        "id": "p7b",
+        "inicio": 33.46,
+        "fin": 36.9,
+        "keyframes": [
+          {
+            "t": 33.46,
+            "a": 33.86,
+            "que": "match-cut: el Michi dormido en el mismo lugar y tamaño; abre de 240 % a 100 %",
+            "easing": "power3.out"
+          },
+          {
+            "t": 33.64,
+            "que": "baja la malla + shake 8 px; respiración 3.5 % a 0.4 Hz",
+            "easing": "power3.out"
+          }
+        ]
+      },
+      {
+        "id": "f8",
+        "inicio": 36.9,
+        "fin": 41.3,
+        "keyframes": [
+          {
+            "t": 37.87,
+            "a": 38.32,
+            "que": "peek del Michi desde el borde izquierdo (y 1400) con rebote; mira A, luego B, luego a cámara y guiña",
+            "easing": "back.out(1.9)"
+          },
+          {
+            "t": 38.79,
+            "que": "tarjeta A: PERRO + orejas que tiemblan",
+            "easing": "pop"
+          },
+          {
+            "t": 39.91,
+            "que": "tarjeta B: TIBURÓN + orejas que tiemblan",
+            "easing": "pop"
+          }
+        ]
+      },
+      {
+        "id": "loop",
+        "inicio": 41.3,
+        "fin": 42.0,
+        "keyframes": [
+          {
+            "t": 41.3,
+            "a": 42.0,
+            "que": "corte seco al puesto: el Michi camina en la lámina hacia donde resbala en 00:00 (loop)",
+            "easing": "lineal"
+          }
+        ]
+      }
+    ],
+    "sfx_capas": [
+      {
+        "t": 0.0,
+        "momento": "corte seco a la caída",
+        "capas": [
+          {
+            "sfx": "lamina",
+            "vol": 0.65,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_whblade",
+            "vol": 0.4,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_subdrop",
+            "vol": 0.35,
+            "desfase": 0
+          },
+          {
+            "sfx": "miau",
+            "vol": 0.4,
+            "desfase": 0.08
+          },
+          {
+            "sfx": "lamina2",
+            "vol": 0.22,
+            "desfase": 0.3
+          }
+        ]
+      },
+      {
+        "t": 1.35,
+        "momento": "congelado",
+        "capas": [
+          {
+            "sfx": "v_sello",
+            "vol": 0.6,
+            "desfase": 0
+          },
+          {
+            "sfx": "congela",
+            "vol": 0.3,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_boomtail",
+            "vol": 0.3,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 1.9,
+        "momento": "descongela: giro en cámara lenta",
+        "capas": [
+          {
+            "sfx": "v_whcine",
+            "vol": 0.4,
+            "desfase": 0
+          },
+          {
+            "sfx": "whoosh1",
+            "vol": 0.3,
+            "desfase": 0.05
+          }
+        ]
+      },
+      {
+        "t": 2.35,
+        "momento": "letrero ¿CAERÁ DE PIE?",
+        "capas": [
+          {
+            "sfx": "pop1",
+            "vol": 0.6,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_pop",
+            "vol": 0.3,
+            "desfase": 0.01
+          },
+          {
+            "sfx": "tic",
+            "vol": 0.25,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 2.94,
+        "momento": "aterriza parado (snap)",
+        "capas": [
+          {
+            "sfx": "aterriza",
+            "vol": 0.8,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_golpe",
+            "vol": 0.4,
+            "desfase": 0
+          },
+          {
+            "sfx": "lamina",
+            "vol": 0.25,
+            "desfase": 0.01
+          },
+          {
+            "sfx": "boing",
+            "vol": 0.12,
+            "desfase": 0.02
+          }
+        ]
+      },
+      {
+        "t": 3.28,
+        "momento": "corte c2",
+        "capas": [
+          {
+            "sfx": "v_whsoft",
+            "vol": 0.35,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_whsand",
+            "vol": 0.18,
+            "desfase": 0.02
+          },
+          {
+            "sfx": "click",
+            "vol": 0.25,
+            "desfase": 0.05
+          }
+        ]
+      },
+      {
+        "t": 3.48,
+        "momento": "puesto vivo",
+        "capas": [
+          {
+            "sfx": "cuchillo",
+            "vol": 0.35,
+            "desfase": 0
+          },
+          {
+            "sfx": "chisporroteo",
+            "vol": 0.22,
+            "desfase": 0
+          },
+          {
+            "sfx": "cuchillo",
+            "vol": 0.3,
+            "desfase": 2.9
+          }
+        ]
+      },
+      {
+        "t": 3.58,
+        "momento": "letrero SUERTE X",
+        "capas": [
+          {
+            "sfx": "pop1",
+            "vol": 0.6,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_pop",
+            "vol": 0.3,
+            "desfase": 0.01
+          },
+          {
+            "sfx": "tic",
+            "vol": 0.25,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 4.68,
+        "momento": "tachado",
+        "capas": [
+          {
+            "sfx": "v_whblade",
+            "vol": 0.3,
+            "desfase": 0
+          },
+          {
+            "sfx": "click",
+            "vol": 0.4,
+            "desfase": 0.05
+          }
+        ]
+      },
+      {
+        "t": 6.31,
+        "momento": "letrero CASI SIEMPRE",
+        "capas": [
+          {
+            "sfx": "pop1",
+            "vol": 0.6,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_pop",
+            "vol": 0.3,
+            "desfase": 0.01
+          },
+          {
+            "sfx": "tic",
+            "vol": 0.25,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 7.04,
+        "momento": "corte s3",
+        "capas": [
+          {
+            "sfx": "whoosh1",
+            "vol": 0.35,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_whsand",
+            "vol": 0.18,
+            "desfase": 0.02
+          },
+          {
+            "sfx": "click",
+            "vol": 0.25,
+            "desfase": 0.05
+          }
+        ]
+      },
+      {
+        "t": 7.09,
+        "momento": "pop zoom al oído",
+        "capas": [
+          {
+            "sfx": "v_pop",
+            "vol": 0.4,
+            "desfase": 0
+          },
+          {
+            "sfx": "whoosh2",
+            "vol": 0.3,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 7.86,
+        "momento": "nivel de burbuja",
+        "capas": [
+          {
+            "sfx": "pop1",
+            "vol": 0.7,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_brillo",
+            "vol": 0.3,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_burbujas",
+            "vol": 0.22,
+            "desfase": 0.1
+          }
+        ]
+      },
+      {
+        "t": 8.73,
+        "momento": "letrero OÍDO = SENSOR",
+        "capas": [
+          {
+            "sfx": "pop1",
+            "vol": 0.6,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_pop",
+            "vol": 0.3,
+            "desfase": 0.01
+          },
+          {
+            "sfx": "tic",
+            "vol": 0.25,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 10.06,
+        "momento": "giro con inercia",
+        "capas": [
+          {
+            "sfx": "v_whsoft",
+            "vol": 0.4,
+            "desfase": 0
+          },
+          {
+            "sfx": "whoosh1",
+            "vol": 0.3,
+            "desfase": 0.1
+          },
+          {
+            "sfx": "v_burbujas",
+            "vol": 0.2,
+            "desfase": 0.15
+          }
+        ]
+      },
+      {
+        "t": 11.22,
+        "momento": "flecha PISO",
+        "capas": [
+          {
+            "sfx": "tic",
+            "vol": 0.6,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_pin",
+            "vol": 0.3,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 12.24,
+        "momento": "corte m4",
+        "capas": [
+          {
+            "sfx": "v_whsand",
+            "vol": 0.35,
+            "desfase": 0
+          },
+          {
+            "sfx": "whoosh1",
+            "vol": 0.18,
+            "desfase": 0.02
+          },
+          {
+            "sfx": "click",
+            "vol": 0.25,
+            "desfase": 0.05
+          }
+        ]
+      },
+      {
+        "t": 12.44,
+        "momento": "letrero GIRO EN 2 TIEMPOS",
+        "capas": [
+          {
+            "sfx": "pop1",
+            "vol": 0.6,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_pop",
+            "vol": 0.3,
+            "desfase": 0.01
+          },
+          {
+            "sfx": "tic",
+            "vol": 0.25,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 12.81,
+        "momento": "1. torso",
+        "capas": [
+          {
+            "sfx": "tic",
+            "vol": 0.4,
+            "desfase": 0
+          },
+          {
+            "sfx": "whoosh1",
+            "vol": 0.4,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_whsand",
+            "vol": 0.25,
+            "desfase": 0.03
+          }
+        ]
+      },
+      {
+        "t": 14.02,
+        "momento": "2. cadera",
+        "capas": [
+          {
+            "sfx": "tic",
+            "vol": 0.4,
+            "desfase": 0
+          },
+          {
+            "sfx": "whoosh2",
+            "vol": 0.4,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_whsand",
+            "vol": 0.25,
+            "desfase": 0.03
+          }
+        ]
+      },
+      {
+        "t": 16.21,
+        "momento": "3. patas: snap",
+        "capas": [
+          {
+            "sfx": "aterriza",
+            "vol": 0.8,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_golpe",
+            "vol": 0.4,
+            "desfase": 0
+          },
+          {
+            "sfx": "click",
+            "vol": 0.5,
+            "desfase": 0
+          },
+          {
+            "sfx": "pop2",
+            "vol": 0.4,
+            "desfase": 0.02
+          }
+        ]
+      },
+      {
+        "t": 17.1,
+        "momento": "corte o5",
+        "capas": [
+          {
+            "sfx": "whoosh2",
+            "vol": 0.35,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_whsand",
+            "vol": 0.18,
+            "desfase": 0.02
+          },
+          {
+            "sfx": "click",
+            "vol": 0.25,
+            "desfase": 0.05
+          }
+        ]
+      },
+      {
+        "t": 17.15,
+        "momento": "pantalla dividida",
+        "capas": [
+          {
+            "sfx": "swipe",
+            "vol": 0.55,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_whblade",
+            "vol": 0.3,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 18.23,
+        "momento": "giran los dos",
+        "capas": [
+          {
+            "sfx": "whoosh1",
+            "vol": 0.35,
+            "desfase": 0
+          },
+          {
+            "sfx": "whoosh2",
+            "vol": 0.3,
+            "desfase": 0.05
+          }
+        ]
+      },
+      {
+        "t": 19.08,
+        "momento": "aterrizan los dos",
+        "capas": [
+          {
+            "sfx": "aterriza",
+            "vol": 0.7,
+            "desfase": 0
+          },
+          {
+            "sfx": "aterriza",
+            "vol": 0.45,
+            "desfase": 0.03
+          },
+          {
+            "sfx": "v_golpe",
+            "vol": 0.35,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_pin",
+            "vol": 0.3,
+            "desfase": 0.05
+          }
+        ]
+      },
+      {
+        "t": 19.11,
+        "momento": "letrero COLA = EXTRA",
+        "capas": [
+          {
+            "sfx": "pop1",
+            "vol": 0.6,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_pop",
+            "vol": 0.3,
+            "desfase": 0.01
+          },
+          {
+            "sfx": "tic",
+            "vol": 0.25,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 20.53,
+        "momento": "corte n6",
+        "capas": [
+          {
+            "sfx": "v_whsoft",
+            "vol": 0.35,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_whsand",
+            "vol": 0.18,
+            "desfase": 0.02
+          },
+          {
+            "sfx": "click",
+            "vol": 0.25,
+            "desfase": 0.05
+          }
+        ]
+      },
+      {
+        "t": 20.63,
+        "momento": "caída en NY",
+        "capas": [
+          {
+            "sfx": "v_subdrop",
+            "vol": 0.3,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_whsoft",
+            "vol": 0.3,
+            "desfase": 0.15
+          }
+        ]
+      },
+      {
+        "t": 20.93,
+        "momento": "letrero CAER PARADO ≠ ILESO",
+        "capas": [
+          {
+            "sfx": "pop1",
+            "vol": 0.6,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_pop",
+            "vol": 0.3,
+            "desfase": 0.01
+          },
+          {
+            "sfx": "tic",
+            "vol": 0.25,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 22.67,
+        "momento": "golpe + shake",
+        "capas": [
+          {
+            "sfx": "aterriza",
+            "vol": 0.7,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_golpe",
+            "vol": 0.45,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_boomtail",
+            "vol": 0.25,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 23.55,
+        "momento": "boom grave NY",
+        "capas": [
+          {
+            "sfx": "v_boomtail",
+            "vol": 0.4,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_subdrop",
+            "vol": 0.3,
+            "desfase": 0.02
+          }
+        ]
+      },
+      {
+        "t": 24.64,
+        "momento": "contador 132",
+        "capas": [
+          {
+            "sfx": "pop1",
+            "vol": 0.5,
+            "desfase": 0
+          },
+          {
+            "sfx": "contador",
+            "vol": 0.45,
+            "desfase": 0.05
+          }
+        ]
+      },
+      {
+        "t": 26.03,
+        "momento": "clack 132",
+        "capas": [
+          {
+            "sfx": "click",
+            "vol": 0.7,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_sello",
+            "vol": 0.4,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 27.62,
+        "momento": "golpe 1: viven",
+        "capas": [
+          {
+            "sfx": "v_brillo",
+            "vol": 0.35,
+            "desfase": 0
+          },
+          {
+            "sfx": "pop1",
+            "vol": 0.6,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_pop",
+            "vol": 0.3,
+            "desfase": 0.01
+          },
+          {
+            "sfx": "tic",
+            "vol": 0.25,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 29.48,
+        "momento": "golpe 2: corte a curitas",
+        "capas": [
+          {
+            "sfx": "v_sello",
+            "vol": 0.55,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_whblade",
+            "vol": 0.35,
+            "desfase": 0
+          },
+          {
+            "sfx": "click",
+            "vol": 0.4,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 29.55,
+        "momento": "letrero PARADO ≠ SANO",
+        "capas": [
+          {
+            "sfx": "pop1",
+            "vol": 0.6,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_pop",
+            "vol": 0.3,
+            "desfase": 0.01
+          },
+          {
+            "sfx": "tic",
+            "vol": 0.25,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 29.58,
+        "momento": "curita 1",
+        "capas": [
+          {
+            "sfx": "pop2",
+            "vol": 0.5,
+            "desfase": 0
+          },
+          {
+            "sfx": "tic",
+            "vol": 0.25,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 29.73,
+        "momento": "curita 4",
+        "capas": [
+          {
+            "sfx": "pop1",
+            "vol": 0.5,
+            "desfase": 0
+          },
+          {
+            "sfx": "tic",
+            "vol": 0.25,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 29.89,
+        "momento": "curita 7",
+        "capas": [
+          {
+            "sfx": "pop2",
+            "vol": 0.5,
+            "desfase": 0
+          },
+          {
+            "sfx": "tic",
+            "vol": 0.25,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 30.04,
+        "momento": "curita 10",
+        "capas": [
+          {
+            "sfx": "pop1",
+            "vol": 0.5,
+            "desfase": 0
+          },
+          {
+            "sfx": "tic",
+            "vol": 0.25,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 30.2,
+        "momento": "curita 13",
+        "capas": [
+          {
+            "sfx": "pop2",
+            "vol": 0.5,
+            "desfase": 0
+          },
+          {
+            "sfx": "tic",
+            "vol": 0.25,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 30.35,
+        "momento": "curita 16",
+        "capas": [
+          {
+            "sfx": "pop1",
+            "vol": 0.5,
+            "desfase": 0
+          },
+          {
+            "sfx": "tic",
+            "vol": 0.25,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 30.5,
+        "momento": "curita 19",
+        "capas": [
+          {
+            "sfx": "pop2",
+            "vol": 0.5,
+            "desfase": 0
+          },
+          {
+            "sfx": "tic",
+            "vol": 0.25,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 30.66,
+        "momento": "curita 22",
+        "capas": [
+          {
+            "sfx": "pop1",
+            "vol": 0.5,
+            "desfase": 0
+          },
+          {
+            "sfx": "tic",
+            "vol": 0.25,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 31.37,
+        "momento": "corte p7a",
+        "capas": [
+          {
+            "sfx": "whoosh1",
+            "vol": 0.35,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_whsand",
+            "vol": 0.18,
+            "desfase": 0.02
+          },
+          {
+            "sfx": "click",
+            "vol": 0.25,
+            "desfase": 0.05
+          }
+        ]
+      },
+      {
+        "t": 31.57,
+        "momento": "puesto",
+        "capas": [
+          {
+            "sfx": "chisporroteo",
+            "vol": 0.22,
+            "desfase": 0
+          },
+          {
+            "sfx": "cuchillo",
+            "vol": 0.25,
+            "desfase": 0.3
+          }
+        ]
+      },
+      {
+        "t": 32.67,
+        "momento": "gesto",
+        "capas": [
+          {
+            "sfx": "v_pop",
+            "vol": 0.3,
+            "desfase": 0
+          },
+          {
+            "sfx": "tic",
+            "vol": 0.3,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 33.24,
+        "momento": "push-in al Michi",
+        "capas": [
+          {
+            "sfx": "v_whcine",
+            "vol": 0.45,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_riser",
+            "vol": 0.25,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 33.46,
+        "momento": "match-cut a la ventana",
+        "capas": [
+          {
+            "sfx": "swipe",
+            "vol": 0.4,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_whsoft",
+            "vol": 0.3,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 33.64,
+        "momento": "baja la malla",
+        "capas": [
+          {
+            "sfx": "lamina2",
+            "vol": 0.45,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_metal",
+            "vol": 0.35,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 33.96,
+        "momento": "golpe de malla + comal",
+        "capas": [
+          {
+            "sfx": "comal",
+            "vol": 0.45,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_golpe",
+            "vol": 0.3,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 34.09,
+        "momento": "letrero MALLA > SUERTE",
+        "capas": [
+          {
+            "sfx": "pop1",
+            "vol": 0.6,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_pop",
+            "vol": 0.3,
+            "desfase": 0.01
+          },
+          {
+            "sfx": "tic",
+            "vol": 0.25,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 34.68,
+        "momento": "ronroneo",
+        "capas": [
+          {
+            "sfx": "ronroneo",
+            "vol": 0.18,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 36.85,
+        "momento": "corte f8",
+        "capas": [
+          {
+            "sfx": "v_whsand",
+            "vol": 0.35,
+            "desfase": 0
+          },
+          {
+            "sfx": "whoosh1",
+            "vol": 0.18,
+            "desfase": 0.02
+          },
+          {
+            "sfx": "click",
+            "vol": 0.25,
+            "desfase": 0.05
+          }
+        ]
+      },
+      {
+        "t": 36.95,
+        "momento": "letrero ¿SIGUIENTE ANIMAL?",
+        "capas": [
+          {
+            "sfx": "pop1",
+            "vol": 0.6,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_pop",
+            "vol": 0.3,
+            "desfase": 0.01
+          },
+          {
+            "sfx": "tic",
+            "vol": 0.25,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 37.87,
+        "momento": "peek del Michi",
+        "capas": [
+          {
+            "sfx": "miau1",
+            "vol": 0.35,
+            "desfase": 0
+          },
+          {
+            "sfx": "whoosh2",
+            "vol": 0.3,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 38.79,
+        "momento": "pop A",
+        "capas": [
+          {
+            "sfx": "pop1",
+            "vol": 0.8,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_pop",
+            "vol": 0.4,
+            "desfase": 0.01
+          },
+          {
+            "sfx": "click",
+            "vol": 0.3,
+            "desfase": 0
+          }
+        ]
+      },
+      {
+        "t": 39.91,
+        "momento": "pop B",
+        "capas": [
+          {
+            "sfx": "pop2",
+            "vol": 0.8,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_pop",
+            "vol": 0.4,
+            "desfase": 0.01
+          },
+          {
+            "sfx": "click",
+            "vol": 0.3,
+            "desfase": 0
+          },
+          {
+            "sfx": "v_pin",
+            "vol": 0.25,
+            "desfase": 0.02
+          }
+        ]
+      },
+      {
+        "t": 40.94,
+        "momento": "Michi mira a cámara",
+        "capas": [
+          {
+            "sfx": "tic",
+            "vol": 0.3,
+            "desfase": 0
+          },
+          {
+            "sfx": "miau2",
+            "vol": 0.2,
+            "desfase": 0.05
+          }
+        ]
+      },
+      {
+        "t": 41.3,
+        "momento": "corte seco al loop",
+        "capas": [
+          {
+            "sfx": "lamina",
+            "vol": 0.2,
+            "desfase": 0
+          },
+          {
+            "sfx": "whoosh1",
+            "vol": 0.25,
+            "desfase": 0
+          }
+        ]
+      }
+    ],
+    "ambiente": {
+      "sfx": "ambiente.wav (calle nocturna, 2 tomas con crossfade)",
+      "loudnorm_I": -30,
+      "vol": 0.5,
+      "de": 0,
+      "a": 41.5
+    }
   }
- ],
- "publicacion": "Caer parado no es salir sano 😿 Guarda este video y ponle malla a tu ventana. ¿El siguiente? Comenta A 🐶 o B 🦈 #gatos #sabiasque #datoscuriosos #mascotas #larazondetodo"
 }
