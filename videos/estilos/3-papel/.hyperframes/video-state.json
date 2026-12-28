@@ -1,0 +1,273 @@
+{
+  "version": 1,
+  "historyId": "b622a4fc-0d28-49e4-b3e0-3da7cc008893",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/musica.mp3": {
+      "hash": "431aa461b6ddc2ec03fbf26a739082cd9af5ee0ebd21fabdaaa0d304a47500c3",
+      "content": "/root/.cache/hyperframes/history/b622a4fc-0d28-49e4-b3e0-3da7cc008893/blobs/43/431aa461b6ddc2ec03fbf26a739082cd9af5ee0ebd21fabdaaa0d304a47500c3"
+    },
+    "assets/sfx/ding.wav": {
+      "hash": "f86f420c38ae00247f0fd8a66dbcca2b60a454f1c5004342749a6e1b44581b71",
+      "content": "/root/.cache/hyperframes/history/b622a4fc-0d28-49e4-b3e0-3da7cc008893/blobs/f8/f86f420c38ae00247f0fd8a66dbcca2b60a454f1c5004342749a6e1b44581b71"
+    },
+    "assets/sfx/golpe.wav": {
+      "hash": "0e3d164665c0022aaf2c29666e61f7ee09495b1858dc7d9414a0b8df9fbc8743",
+      "content": "/root/.cache/hyperframes/history/b622a4fc-0d28-49e4-b3e0-3da7cc008893/blobs/0e/0e3d164665c0022aaf2c29666e61f7ee09495b1858dc7d9414a0b8df9fbc8743"
+    },
+    "assets/sfx/pop1.wav": {
+      "hash": "37068c8c0205d7544082a60b69822d0d677bad97dbc9beacfc9076aa940173db",
+      "content": "/root/.cache/hyperframes/history/b622a4fc-0d28-49e4-b3e0-3da7cc008893/blobs/37/37068c8c0205d7544082a60b69822d0d677bad97dbc9beacfc9076aa940173db"
+    },
+    "assets/sfx/pop2.wav": {
+      "hash": "18dc5c3f2ce45d6886576aa1f910a95af263dea324f605cf4a4cea67c3eef504",
+      "content": "/root/.cache/hyperframes/history/b622a4fc-0d28-49e4-b3e0-3da7cc008893/blobs/18/18dc5c3f2ce45d6886576aa1f910a95af263dea324f605cf4a4cea67c3eef504"
+    },
+    "assets/sfx/whoosh1.wav": {
+      "hash": "f9bfe38b6505165e5d9a4c617de832b483ea7c5689dcf06e95cb4b15928821a4",
+      "content": "/root/.cache/hyperframes/history/b622a4fc-0d28-49e4-b3e0-3da7cc008893/blobs/f9/f9bfe38b6505165e5d9a4c617de832b483ea7c5689dcf06e95cb4b15928821a4"
+    },
+    "assets/sfx/whoosh2.wav": {
+      "hash": "30d31db3c8d1464e07fb39a99abda43430cd72973b2d074c6e2b6e14dc15e9c6",
+      "content": "/root/.cache/hyperframes/history/b622a4fc-0d28-49e4-b3e0-3da7cc008893/blobs/30/30d31db3c8d1464e07fb39a99abda43430cd72973b2d074c6e2b6e14dc15e9c6"
+    },
+    "assets/vendor/gsap.min.js": {
+      "hash": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+      "content": "/root/.cache/hyperframes/history/b622a4fc-0d28-49e4-b3e0-3da7cc008893/blobs/92/92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
+    },
+    "assets/voz.mp3": {
+      "hash": "f5dbac9df5a658cebf5b6bb6d09920beba727aedd35bea007d7018463c577d3d",
+      "content": "/root/.cache/hyperframes/history/b622a4fc-0d28-49e4-b3e0-3da7cc008893/blobs/f5/f5dbac9df5a658cebf5b6bb6d09920beba727aedd35bea007d7018463c577d3d"
+    },
+    "compositions/s1.html": {
+      "hash": "4ab174f4d885a1b8c2621ab8124a6a7f8dc9969ce0fe5a6a8233e9937c8ce4ca",
+      "content": "/root/.cache/hyperframes/history/b622a4fc-0d28-49e4-b3e0-3da7cc008893/blobs/4a/4ab174f4d885a1b8c2621ab8124a6a7f8dc9969ce0fe5a6a8233e9937c8ce4ca"
+    },
+    "compositions/subs.html": {
+      "hash": "e72e0ea1f6769ae26acae020e32b2b6e53f634595c475158fbf36f592c550b29",
+      "content": "/root/.cache/hyperframes/history/b622a4fc-0d28-49e4-b3e0-3da7cc008893/blobs/e7/e72e0ea1f6769ae26acae020e32b2b6e53f634595c475158fbf36f592c550b29"
+    },
+    "index.html": {
+      "hash": "f7f349922c2240896fedac6479766514ed405065a3ef5faa09751cce667bc940",
+      "content": "/root/.cache/hyperframes/history/b622a4fc-0d28-49e4-b3e0-3da7cc008893/blobs/f7/f7f349922c2240896fedac6479766514ed405065a3ef5faa09751cce667bc940"
+    },
+    "meta.json": {
+      "hash": "e148347aefc5f747086fc6230f8c5826860537e75a900f736995a5991142df23",
+      "content": "/root/.cache/hyperframes/history/b622a4fc-0d28-49e4-b3e0-3da7cc008893/blobs/e1/e148347aefc5f747086fc6230f8c5826860537e75a900f736995a5991142df23"
+    },
+    "package.json": {
+      "hash": "eef0526a4e7bef6e4d6882a5280c300e80c43d2576efed483bdc8fe965629030",
+      "content": "/root/.cache/hyperframes/history/b622a4fc-0d28-49e4-b3e0-3da7cc008893/blobs/ee/eef0526a4e7bef6e4d6882a5280c300e80c43d2576efed483bdc8fe965629030"
+    },
+    "assets/sfx/retumbo.wav": {
+      "hash": "92bd2dbf276b0ca59b091901bb399875738daf2ca7ed2dced608232a6ba84966",
+      "content": "/root/.cache/hyperframes/history/b622a4fc-0d28-49e4-b3e0-3da7cc008893/blobs/92/92bd2dbf276b0ca59b091901bb399875738daf2ca7ed2dced608232a6ba84966"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "51ce0182-4d90-4eb5-bdf7-b862e40147c1"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "51ce0182-4d90-4eb5-bdf7-b862e40147c1",
+        "scope": "project",
+        "report": "/home/user/la-razon-de-todo/videos/estilos/3-papel/.hyperframes/artifacts/checks/51ce0182-4d90-4eb5-bdf7-b862e40147c1.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1798423985081,
+        "contentHash": "bacc3b8acb036f2868b7fcf3239cb9a95619a27849ba89130456271f44ce94de",
+        "revision": null,
+        "inputFingerprint": "e43e049949eaa7b13c6812879472aa7fc915c1a3b08bd6cffeca6cfc44b9cf22",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "40c98356-ffd2-4a33-a692-2d8646afb570-6"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "40c98356-ffd2-4a33-a692-2d8646afb570-0",
+        "image": "/home/user/la-razon-de-todo/videos/estilos/3-papel/snaps/frame-00-at-1s.png",
+        "time": 1,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798423993776,
+        "contentHash": "a70cc1242155fcaed5650be8af03a59682f88f4967d2cc7ffa2571889f470622",
+        "revision": null,
+        "inputFingerprint": "e43e049949eaa7b13c6812879472aa7fc915c1a3b08bd6cffeca6cfc44b9cf22",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "40c98356-ffd2-4a33-a692-2d8646afb570-1",
+        "image": "/home/user/la-razon-de-todo/videos/estilos/3-papel/snaps/frame-01-at-4.3s.png",
+        "time": 4.3,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798423993776,
+        "contentHash": "5310826b6870b6fdcb79d0eb39283565a39c09d0c6bcfb3ecc12aabe94276824",
+        "revision": null,
+        "inputFingerprint": "e43e049949eaa7b13c6812879472aa7fc915c1a3b08bd6cffeca6cfc44b9cf22",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "40c98356-ffd2-4a33-a692-2d8646afb570-2",
+        "image": "/home/user/la-razon-de-todo/videos/estilos/3-papel/snaps/frame-02-at-7s.png",
+        "time": 7,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798423993776,
+        "contentHash": "7bcd18d914db61d91b398663a2b0701ce420fa1c637f1c0038a29e560d489b46",
+        "revision": null,
+        "inputFingerprint": "e43e049949eaa7b13c6812879472aa7fc915c1a3b08bd6cffeca6cfc44b9cf22",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "40c98356-ffd2-4a33-a692-2d8646afb570-3",
+        "image": "/home/user/la-razon-de-todo/videos/estilos/3-papel/snaps/frame-03-at-10.4s.png",
+        "time": 10.4,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798423993776,
+        "contentHash": "d78ba4f8982d5eba3d120af2b6b278f6bf42c9a3e082253bc1f6926a4a6ffece",
+        "revision": null,
+        "inputFingerprint": "e43e049949eaa7b13c6812879472aa7fc915c1a3b08bd6cffeca6cfc44b9cf22",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "40c98356-ffd2-4a33-a692-2d8646afb570-4",
+        "image": "/home/user/la-razon-de-todo/videos/estilos/3-papel/snaps/frame-04-at-13s.png",
+        "time": 13,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798423993776,
+        "contentHash": "3561389548269ba6170e9a301eae11fb50fdf05f208cf44e7e7433775b48c8d9",
+        "revision": null,
+        "inputFingerprint": "e43e049949eaa7b13c6812879472aa7fc915c1a3b08bd6cffeca6cfc44b9cf22",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "40c98356-ffd2-4a33-a692-2d8646afb570-5",
+        "image": "/home/user/la-razon-de-todo/videos/estilos/3-papel/snaps/frame-05-at-14.6s.png",
+        "time": 14.6,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798423993777,
+        "contentHash": "f6b37680a3fe214def9d0e1c6aa1a5505fe771437b2870792f5fca6a6be15a5d",
+        "revision": null,
+        "inputFingerprint": "e43e049949eaa7b13c6812879472aa7fc915c1a3b08bd6cffeca6cfc44b9cf22",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      },
+      {
+        "scope": "full",
+        "id": "40c98356-ffd2-4a33-a692-2d8646afb570-6",
+        "image": "/home/user/la-razon-de-todo/videos/estilos/3-papel/snaps/frame-06-at-14.75s.png",
+        "time": 14.75,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1798423993777,
+        "contentHash": "a9446a0b386690ca5894bee5b0cc20d3eae6ebec9b7b6443b7b1694eeb2c0981",
+        "revision": null,
+        "inputFingerprint": "e43e049949eaa7b13c6812879472aa7fc915c1a3b08bd6cffeca6cfc44b9cf22",
+        "inputScope": "local-project-files",
+        "attribution": "inputs-changed"
+      }
+    ]
+  },
+  "renders": {
+    "latest": {
+      "id": "6e14061c-5a45-44e1-857a-7c33b175f921",
+      "completedAt": 1798424199218,
+      "output": "/home/user/salida/estilos/3-papel-raw.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}
