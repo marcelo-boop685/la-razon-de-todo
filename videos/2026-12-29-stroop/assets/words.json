@@ -1,0 +1,471 @@
+[
+{
+"who": "chuy",
+"text": "Di",
+"start": 0.08,
+"end": 0.2,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "el",
+"start": 0.24,
+"end": 0.3,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "color.",
+"start": 0.32,
+"end": 0.72,
+"brk": true
+},
+{
+"who": "chuy",
+"text": "No",
+"start": 0.96,
+"end": 1.24,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "leas.",
+"start": 1.28,
+"end": 1.76,
+"brk": true
+},
+{
+"who": "chuy",
+"text": "¿Te",
+"start": 8.36,
+"end": 8.44,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "trabaste?",
+"start": 8.52,
+"end": 9.04,
+"brk": true
+},
+{
+"who": "chuy",
+"text": "Es",
+"start": 9.48,
+"end": 9.64,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "normal.",
+"start": 9.72,
+"end": 10.18,
+"brk": true
+},
+{
+"who": "chuy",
+"text": "Tu",
+"start": 10.52,
+"end": 10.6,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "cerebro",
+"start": 10.64,
+"end": 11.0,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "lee",
+"start": 11.12,
+"end": 11.24,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "solo,",
+"start": 11.32,
+"end": 11.64,
+"brk": true
+},
+{
+"who": "chuy",
+"text": "aunque",
+"start": 11.84,
+"end": 12.12,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "no",
+"start": 12.2,
+"end": 12.28,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "se",
+"start": 12.36,
+"end": 12.44,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "lo",
+"start": 12.48,
+"end": 12.52,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "pidas.",
+"start": 12.6,
+"end": 13.0,
+"brk": true
+},
+{
+"who": "chuy",
+"text": "Para",
+"start": 13.48,
+"end": 13.64,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "decir",
+"start": 13.72,
+"end": 13.88,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "el",
+"start": 13.92,
+"end": 13.96,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "color,",
+"start": 14.04,
+"end": 14.4,
+"brk": true
+},
+{
+"who": "chuy",
+"text": "tiene",
+"start": 14.56,
+"end": 14.68,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "que",
+"start": 14.76,
+"end": 14.92,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "frenar",
+"start": 14.96,
+"end": 15.4,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "la",
+"start": 15.44,
+"end": 15.48,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "lectura...",
+"start": 15.56,
+"end": 16.06,
+"brk": true
+},
+{
+"who": "chuy",
+"text": "y",
+"start": 16.48,
+"end": 16.52,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "eso",
+"start": 16.6,
+"end": 16.84,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "le",
+"start": 16.88,
+"end": 16.92,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "cuesta.",
+"start": 17.0,
+"end": 17.35,
+"brk": true
+},
+{
+"who": "chuy",
+"text": "Lo",
+"start": 17.88,
+"end": 17.96,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "descubrió",
+"start": 18.04,
+"end": 18.36,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "un",
+"start": 18.4,
+"end": 18.44,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "psicólogo",
+"start": 18.48,
+"end": 18.92,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "en",
+"start": 19.0,
+"end": 19.08,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "1935,",
+"start": 19.16,
+"end": 20.55,
+"brk": true
+},
+{
+"who": "chuy",
+"text": "y",
+"start": 20.92,
+"end": 21.0,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "hoy",
+"start": 21.04,
+"end": 21.24,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "se",
+"start": 21.32,
+"end": 21.4,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "usa",
+"start": 21.48,
+"end": 21.56,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "para",
+"start": 21.64,
+"end": 21.8,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "medir",
+"start": 21.88,
+"end": 22.04,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "qué",
+"start": 22.2,
+"end": 22.36,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "tan",
+"start": 22.44,
+"end": 22.52,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "concentrado",
+"start": 22.6,
+"end": 23.08,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "estás.",
+"start": 23.16,
+"end": 23.56,
+"brk": true
+},
+{
+"who": "chuy",
+"text": "¿Cuántas",
+"start": 24.12,
+"end": 24.36,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "fallaste?",
+"start": 24.44,
+"end": 24.85,
+"brk": true
+},
+{
+"who": "chuy",
+"text": "Comenta",
+"start": 25.32,
+"end": 25.64,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "tu",
+"start": 25.68,
+"end": 25.72,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "número...",
+"start": 25.8,
+"end": 26.13,
+"brk": true
+},
+{
+"who": "chuy",
+"text": "y",
+"start": 26.64,
+"end": 26.76,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "pásaselo",
+"start": 26.8,
+"end": 27.24,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "a",
+"start": 27.28,
+"end": 27.32,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "alguien",
+"start": 27.4,
+"end": 27.64,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "para",
+"start": 27.72,
+"end": 27.8,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "que",
+"start": 27.88,
+"end": 27.96,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "lo",
+"start": 28.0,
+"end": 28.04,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "diga",
+"start": 28.12,
+"end": 28.28,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "en",
+"start": 28.32,
+"end": 28.36,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "voz",
+"start": 28.4,
+"end": 28.52,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "alta.",
+"start": 28.6,
+"end": 28.86,
+"brk": true
+},
+{
+"who": "chuy",
+"text": "¿Otra",
+"start": 29.32,
+"end": 29.56,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "vez?",
+"start": 29.72,
+"end": 29.91,
+"brk": true
+},
+{
+"who": "chuy",
+"text": "Más",
+"start": 30.36,
+"end": 30.52,
+"brk": false
+},
+{
+"who": "chuy",
+"text": "rápido.",
+"start": 30.6,
+"end": 30.88,
+"brk": true
+}
+]
