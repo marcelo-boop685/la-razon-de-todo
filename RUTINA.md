@@ -21,9 +21,24 @@ La fecha de publicación es **el mismo día en CDMX** en que corre la tarea.
 4. `mkdir -p /home/user/salida` para los mp4 (no van al repositorio).
 5. Si a las 5 am solo hay 1 video listo, entrega ese y explica qué faltó.
 
+## Paso 0c. Créditos y estadísticas de vidIQ (TODOS los días, aunque no hagas videos)
+El creador lo pidió así el 2026-12-29: reclamar créditos y revisar estadísticas cada día. Este gasto ya está aprobado,
+pero **solo con los créditos que reclames ese día** (unos 20). Nunca dejes el saldo en menos de 5.
+1. `vidiq_daily_credits_claim` (gratis; abre a medianoche UTC). Luego `vidiq_balance`.
+2. Estadísticas, en este orden, mientras alcance el presupuesto del día (lee el costo de cada herramienta antes de llamarla):
+   `vidiq_instagram_my_account_analytics`, `vidiq_tiktok_my_account_analytics`, `vidiq_channel_analytics` (YouTube),
+   y después `*_my_post_analytics` de los videos de los últimos 3 días.
+3. Saca la lección: qué video jaló más seguidores, vistas, guardados y compartidos, qué gancho y duración tenía,
+   y qué cambiar en los videos de hoy (gancho, duración, tema). Aplícalo en los Pasos 1 y 2.
+4. Anótalo en `aprendizajes.md` (fecha, seguidores por red, los 3 mejores y los 3 peores videos con vistas y likes,
+   y la lección en 2 o 3 líneas). Solo cifras públicas (vistas, likes, seguidores). La retención y el % de salto
+   NO van al repositorio, que es público: díselos al creador en el mensaje final.
+5. En el mensaje final dile al creador, en 3 o 4 líneas: seguidores de hoy por red (y cuánto subieron), el mejor video
+   y la lección que aplicaste.
+
 ## Paso 1. Elegir y verificar la idea
 0. **Si una idea ya está marcada con la fecha de hoy** (`ideas.md`) o hay un borrador para esa hora, ese horario ya está cubierto: haz solo el otro.
-0b. **Si los DOS horarios de hoy ya están cubiertos**, no hagas ningún video ni gastes créditos: solo avísale al creador en una línea y termina.
+0b. **Si los DOS horarios de hoy ya están cubiertos**, no hagas ningún video ni gastes créditos de voz: haz solo el Paso 0c, avísale al creador (una línea + el resumen de estadísticas) y termina.
 1. Toma la primera idea sin marcar de cada lista en `ideas.md`.
 2. Verifica los datos con una búsqueda web (fechas, nombres, cifras). Simplifica sin mentir.
 3. Crea la carpeta copiando la plantilla:
@@ -49,6 +64,9 @@ La fecha de publicación es **el mismo día en CDMX** en que corre la tarea.
 - **Una sola llamada. Nunca la repitas para reintentar**: cobra de nuevo.
 - Espera con `creative_get_flow_run_status` y descarga el mp3 (`fallback_download_url`) con curl a `build/voz-antonio.mp3`.
 - Volumen: `ffmpeg -y -i build/voz-antonio.mp3 -af loudnorm=I=-16:TP=-1.5:LRA=11 -ar 44100 assets/voz.mp3`
+
+Para descargar la voz: el host `elevenlabsusercontent.com` está bloqueado en este entorno. Usa el enlace de
+`storage.googleapis.com` que trae `creative_get_flow_run_status` (gratis, puedes volver a consultarlo; nunca vuelvas a generar).
 
 ## Paso 4. Tiempos de cada palabra (gratis)
 1. `creative_add_flow_asset_node` con el `generation_id` de la voz (mismo `flow_id`).

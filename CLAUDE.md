@@ -30,6 +30,8 @@ La rutina diaria de madrugada está en `RUTINA.md`.
 - ElevenLabs (plan Starter, 40,000 al mes): la voz cuesta unos 500 por video. **Nunca repitas una
   llamada de generación para reintentar**: cobra otra vez. Si falla, avisa al creador.
 - vidIQ: subir, borradores, publicar y estado son gratis. Cualquier llamada de pago: di el total y espera su "sí".
+  Excepción ya aprobada: cada día reclamar los créditos diarios y gastar esos mismos créditos en estadísticas
+  de las cuentas (`RUTINA.md`, Paso 0c). Nada más.
 - No generes video, imágenes ni música con IA si el creador no lo pide.
 
 **Contenido**
