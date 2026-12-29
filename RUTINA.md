@@ -30,6 +30,7 @@ La fecha de publicación es **el mismo día en CDMX** en que corre la tarea.
    `cp -r plantilla-rick videos/AAAA-MM-DD-<nombre-corto>` y cambia `name`/`id` en `package.json` y `meta.json`.
 
 ## Paso 2. Guion (fórmula Rick's Clips)
+- **Si la idea en `ideas.md` trae instrucciones propias** (duración, primer frame, gancho, letrero A/B, cierre con "comenta"), esas mandan sobre las reglas generales de abajo.
 - 40 a 60 segundos, unas 140 a 170 palabras, en presente y en español de México, fácil de entender.
 - **Primera frase:** rara o en acción, sin saludo. Ej.: "En 1952, este era el avión más moderno del mundo…"
 - Contexto en una línea y algo grande en juego.
