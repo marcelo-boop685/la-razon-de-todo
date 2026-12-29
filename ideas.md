@@ -10,7 +10,7 @@ Si un dato no se puede confirmar, no lo digas o dilo como "se cree que".
 - [x] Por qué las ventanas de los aviones son redondas (Comet, 1954) (2026-12-27)
 - [x] El doctor al que corrieron por pedir que se lavaran las manos (Semmelweis, Viena, 1847) (2026-12-28)
 - [x] La Torre parte 3: el sótano debajo del piso 1 (Nico en el piso 400) (2026-12-28, 5 pm). La parte 4 es el FINAL de la temporada.
-- [ ] ¿La llegada a la Luna fue falsa? (formato "¿Verdad o mentira?": cuenta la teoría, pide "Comenta A: falsa o B: real" a mitad, y luego la ciencia explica la bandera que "se mueve" (varilla horizontal y sin aire que la frene), por qué no salen estrellas (exposición corta por la luz del Sol) y los retrorreflectores que dejó el Apolo 11 y que todavía se usan con láser. Título en pregunta, nunca afirmes la teoría. 45–60 s.)
+- [ ] ¿La llegada a la Luna fue falsa? Formato "¿Verdad o mentira?", 40–45 s. PRIMER FRAME: la bandera ondeando en la Luna, sin título ni intro; primera frase: "Esta bandera se mueve… pero en la Luna no hay aire." A los 6–8 s (no al final): letrero "A: FALSA / B: REAL" y la voz pide comentar A o B. Luego 3 pruebas contadas como revelaciones de misterio (no como clase): 1) la bandera tenía una varilla arriba y sin aire nada la frena; 2) no salen estrellas porque la cámara estaba ajustada para la luz fuerte del Sol; 3) remate: el Apolo 11 dejó espejos que hoy todavía reflejan láseres disparados desde la Tierra. Final que conecte con la bandera del inicio para que se repita. Título en pregunta; nunca afirmes la teoría. Verifica los datos antes.
 - [ ] El doctor que se tomó un vaso de bacterias para demostrar que tenía razón (Barry Marshall, 1984; Nobel 2005)
 - [ ] El hombre que detuvo una epidemia quitando una manija (John Snow, Londres, 1854)
 - [ ] La ola de melaza que inundó una ciudad (Boston, 1919)
@@ -21,7 +21,7 @@ Si un dato no se puede confirmar, no lo digas o dilo como "se cree que".
 
 ## 5 pm — Curiosidad o ciencia (mismo estilo de monitos)
 - [x] Por qué los gatos siempre caen de pie (2026-12-28, 6 pm). Estilo nuevo "Sabías que" con Don Chuy, Lalo y el Michi (videos/sabias-gatos-chuy).
-- [ ] Di el COLOR, no la palabra (efecto Stroop, J. Ridley Stroop, 1935): empieza con la prueba en pantalla ("ROJO" escrito en azul, "VERDE" en amarillo…, 6 a 8 palabras, cada vez más rápido) y pide decir el color en voz alta; luego explica que leer es automático y tu cerebro tiene que frenar la lectura para decir el color. Colores fuertes y fáciles de distinguir; letras grandes. Cierre: "¿Cuántas fallaste? Comenta tu número". Verifica los datos antes.
+- [ ] Di el COLOR, no la palabra (efecto Stroop, J. Ridley Stroop, 1935). 25–30 s, más corto que la regla general. PRIMER FRAME: ya la prueba en pantalla ("ROJO" en azul) con la voz: "Di el color. No leas." Sin intro. 6 a 8 palabras, cada una más rápido; la última casi imposible. Luego en 8–10 s: leer es automático y tu cerebro tiene que frenarlo para decir el color. Colores fuertes y fáciles de distinguir, letras enormes al centro. Cierre: "¿Cuántas fallaste? Comenta tu número… y pásaselo a alguien para que lo diga en voz alta" y que el último frame lleve de vuelta al primero ("¿Otra vez? Más rápido") para que se repita. Texto de la publicación: reto + número. Verifica los datos antes.
 - [ ] Por qué la cebolla te hace llorar
 - [ ] Por qué el hielo flota (y por qué eso salva a los peces)
 - [ ] Por qué el mar es salado y los ríos no
