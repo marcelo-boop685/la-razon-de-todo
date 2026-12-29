@@ -37,7 +37,7 @@ La rutina diaria de madrugada está en `RUTINA.md`.
   Nunca copies personajes, marcas de agua ni nombres de otros canales.
 - Nunca digas "si llega a X comentarios subo la parte 2". Solo "comenten A o B".
 - Datos reales verificados. Si no se puede confirmar, no lo afirmes.
-- **Palabras prohibidas** (pedido del creador) en guion, voz, subtítulos, letreros, título, texto y hashtags: muerte, morir, murió, muerto, matar, asesinar, suicidio, sangre, cadáver, tumba, funeral, víctimas, y cosas así de fuertes. Dilo suave: "ya no volvió", "perdió la vida" tampoco; mejor "no sobrevivió", "desapareció", "todo salió mal", "se lo llevaron al hospital", o cuenta la cifra sin la palabra ("1,500 personas no regresaron"). Si el dato no se entiende sin esa palabra, cambia de idea.
+- **Palabras prohibidas** (pedido del creador) en guion, voz, subtítulos, letreros, título, texto y hashtags: muerte, morir, murió, muerto, matar, asesinar, suicidio, sangre, cadáver, tumba, funeral, víctimas, y cosas así de fuertes. Tampoco "perdió la vida". Dilo suave: "ya no volvió", "no sobrevivió", "desapareció", "todo salió mal", "se lo llevaron al hospital", o cuenta la cifra sin la palabra ("1,500 personas no regresaron"). Si el dato no se entiende sin esa palabra, cambia de idea.
 
 ## Herramientas
 

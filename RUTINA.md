@@ -36,7 +36,7 @@ La fecha de publicación es **el mismo día en CDMX** en que corre la tarea.
 - Alguien de quien se burlan o algo que falla dos o tres veces. Luego la tragedia o el giro.
 - **La explicación científica solo en los últimos 10 a 15 s**, con una comparación sencilla.
 - Final seco que conecte con el inicio (para que se repita). Sin "sígueme" ni "comenta si…".
-- **Palabras prohibidas** (pedido del creador) en guion, voz, subtítulos, letreros, título, texto y hashtags: muerte, morir, murió, muerto, matar, asesinar, suicidio, sangre, cadáver, tumba, funeral, víctimas, y cosas así de fuertes. Dilo suave: "ya no volvió", "perdió la vida" tampoco; mejor "no sobrevivió", "desapareció", "todo salió mal", "se lo llevaron al hospital", o cuenta la cifra sin la palabra ("1,500 personas no regresaron"). Si el dato no se entiende sin esa palabra, cambia de idea.
+- **Palabras prohibidas** (pedido del creador) en guion, voz, subtítulos, letreros, título, texto y hashtags: muerte, morir, murió, muerto, matar, asesinar, suicidio, sangre, cadáver, tumba, funeral, víctimas, y cosas así de fuertes. Tampoco "perdió la vida". Dilo suave: "ya no volvió", "no sobrevivió", "desapareció", "todo salió mal", "se lo llevaron al hospital", o cuenta la cifra sin la palabra ("1,500 personas no regresaron"). Si el dato no se entiende sin esa palabra, cambia de idea.
 - Guárdalo en `build/guion.txt`. No hace falta que el creador lo apruebe antes (lo verá en el video).
 
 ## Paso 3. Voz de Antonio (ElevenLabs, ~500 créditos)
