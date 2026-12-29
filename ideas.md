@@ -21,11 +21,12 @@ Si un dato no se puede confirmar, no lo digas o dilo como "se cree que".
 
 ## 5 pm — Curiosidad o ciencia (mismo estilo de monitos)
 - [x] Por qué los gatos siempre caen de pie (2026-12-28, 6 pm). Estilo nuevo "Sabías que" con Don Chuy, Lalo y el Michi (videos/sabias-gatos-chuy).
-- [ ] La prueba del pie y la mano: gira el pie derecho en círculos y dibuja un "6" en el aire con la mano derecha… el pie cambia de dirección solo (empieza con la prueba; explica que tu cerebro coordina los dos movimientos del mismo lado y se confunde; verifica la explicación antes)
+- [ ] Di el COLOR, no la palabra (efecto Stroop, J. Ridley Stroop, 1935): empieza con la prueba en pantalla ("ROJO" escrito en azul, "VERDE" en amarillo…, 6 a 8 palabras, cada vez más rápido) y pide decir el color en voz alta; luego explica que leer es automático y tu cerebro tiene que frenar la lectura para decir el color. Colores fuertes y fáciles de distinguir; letras grandes. Cierre: "¿Cuántas fallaste? Comenta tu número". Verifica los datos antes.
 - [ ] Por qué la cebolla te hace llorar
 - [ ] Por qué el hielo flota (y por qué eso salva a los peces)
 - [ ] Por qué el mar es salado y los ríos no
 - [ ] Por qué los flamencos son rosas
+- [ ] La prueba del pie y la mano: gira el pie derecho en círculos y dibuja un "6" en el aire con la mano derecha… el pie cambia de dirección solo (empieza con la prueba; explica que tu cerebro coordina los dos movimientos del mismo lado y se confunde; verifica la explicación antes)
 - [ ] Por qué no puedes hacerte cosquillas a ti mismo
 - [ ] Por qué el cielo es azul y el atardecer naranja
 - [ ] Por qué en las fotos con flash salen los ojos rojos
