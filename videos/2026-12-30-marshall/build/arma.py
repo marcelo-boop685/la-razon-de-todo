@@ -54,7 +54,7 @@ for i, w in enumerate(WORDS):
 </template>
 """)
 # ---------- audio ----------
-subprocess.run(["python3", str(ROOT / "build" / "musica.py"), str(TOTAL), str(ROOT / "assets" / "musica.mp3")], check=True)
+subprocess.run(["python3", str(ROOT / "build" / "oscura.py"), str(round(TOTAL - (at("australia") - 0.1), 2)), str(ROOT / "assets" / "musica.mp3")], check=True)
 LEN = {p.stem: round(float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(p)], capture_output=True, text=True).stdout), 2) for p in (ROOT / "assets" / "sfx").glob("*.wav")}
 CUTS = [at("caldo"), at("y", 3.7), at("por", 5.5), at("australia"), at("se", 9), at("millones"), at("heridas"), at("y", 13.8), at("es", 16.2), at("es", 17.1), at("es", 18.1), at("barry", 19), at("que", 20.2), at("y", 21.9), at("intenta"), at("y", 24.5), at("no", 25.2), at("solo"), at("el", 28.6), at("asi", 29.4), at("y", 30.7), at("tercer"), at("luego"), at("y", 34.7), at("dia", 36.2), at("le", 37), at("y", 38.8), at("bacterias", 39.5), at("esta", 41.7), at("se", 43.2), at("en", 44.7), at("y", 46.4), at("tu", 47.5), at("por", 49), at("se", 51.5), at("en", 53.1), at("y", 55.6)]
 FX = [(c - 0.1, "whoosh1" if i % 2 else "whoosh2", 0.2) for i, c in enumerate(CUTS)]
@@ -71,7 +71,7 @@ FX += [(at("caldo") - 0.04, "burbujas", 0.45),
        (at("no", 19.8) - 0.04, "golpe", 0.5),
        (at("alguien") - 0.04, "heartbeat", 0.55),
        (at("creen") - 0.04, "risa", 0.45),
-       (at("cerditos") - 0.04, "boing", 0.4),
+       (at("cerditos") - 0.04, "v_golpe", 0.45),
        (at("falla") - 0.04, "golpe", 0.5),
        (at("paciente", 26) - 0.04, "alarma", 0.2),
        (at("mismo", 28.8) - 0.04, "boom", 0.5),
@@ -80,7 +80,7 @@ FX += [(at("caldo") - 0.04, "burbujas", 0.45),
        (at("nauseas") - 0.04, "gemido", 0.4),
        (at("vomito") - 0.04, "agua", 0.4),
        (at("aliento") - 0.04, "siseo", 0.45),
-       (at("horrible") - 0.04, "boing", 0.3),
+       (at("horrible") - 0.04, "v_golpe", 0.35),
        (at("diez") - 0.04, "ding", 0.5),
        (at("camara") - 0.04, "tic", 0.4),
        (at("estan", 39) - 0.04, "boom", 0.55),
@@ -123,7 +123,7 @@ VOZ = round(float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "fo
     <div id="root" data-composition-id="main" data-start="0" data-duration="{TOTAL}" data-width="1080" data-height="1920">
       <div id="s1" data-composition-id="s1" data-composition-src="compositions/s1.html" data-start="0" data-duration="{TOTAL}" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
       <div id="subs" data-composition-id="subs" data-composition-src="compositions/subs.html" data-start="0" data-duration="{TOTAL}" data-track-index="3" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index:10"></div>
-      <audio id="musica" src="assets/musica.mp3" data-start="{AUS0:.2f}" data-duration="{TOTAL - AUS0:.2f}" data-track-index="30" data-volume="0.13"></audio>
+      <audio id="musica" src="assets/musica.mp3" data-start="{AUS0:.2f}" data-duration="{TOTAL - AUS0:.2f}" data-track-index="30" data-volume="0.5"></audio>
       <audio id="voz" src="assets/voz.mp3" data-start="0" data-duration="{min(VOZ, TOTAL):.2f}" data-track-index="4" data-volume="1"></audio>
 {chr(10).join(lines)}
     </div>
