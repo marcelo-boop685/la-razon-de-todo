@@ -96,12 +96,16 @@ FX += [(at("caldo") - 0.04, "burbujas", 0.45),
        (at("gano") - 0.04, "aplauso", 0.5),
        (at("nobel") - 0.04, "ding", 0.5),
        (at("si", 56.6) - 0.04, "pop2", 0.5)]
+# suspenso del gancho (sin música hasta "Australia"): zumbido, latidos, golpe y subida
+AUS0 = at("australia") - 0.1
+FX += [(0.0, "v_subdrop", 0.4), (0.0, "dron2", 0.32), (0.05, "latido", 0.6), (3.6, "latido2", 0.65), (at("por", 5.5) - 0.04, "v_subdrop", 0.35), (AUS0 - 2.75, "riser2", 0.28)]
+CAP = {"dron2": AUS0 + 0.25, "latido": AUS0, "latido2": AUS0}
 FX = sorted(f for f in FX if 0 <= f[0] < TOTAL - 0.1)
 lanes, lines = {}, []
 for n, (t, s, v) in enumerate(FX):
     ln = 5
     while lanes.get(ln, -1) > t: ln += 1
-    d = min(LEN[s], TOTAL - t); lanes[ln] = t + d
+    d = min(LEN[s], TOTAL - t, CAP.get(s, 1e9) - t); lanes[ln] = t + d
     lines.append(f'      <audio id="fx{n:02d}" src="assets/sfx/{s}.wav" data-start="{t:.2f}" data-duration="{d:.2f}" data-track-index="{ln}" data-volume="{v}"></audio>')
 VOZ = round(float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(ROOT / "assets" / "voz.mp3")], capture_output=True, text=True).stdout), 2)
 (ROOT / "index.html").write_text(f"""<!doctype html>
@@ -119,7 +123,7 @@ VOZ = round(float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "fo
     <div id="root" data-composition-id="main" data-start="0" data-duration="{TOTAL}" data-width="1080" data-height="1920">
       <div id="s1" data-composition-id="s1" data-composition-src="compositions/s1.html" data-start="0" data-duration="{TOTAL}" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
       <div id="subs" data-composition-id="subs" data-composition-src="compositions/subs.html" data-start="0" data-duration="{TOTAL}" data-track-index="3" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index:10"></div>
-      <audio id="musica" src="assets/musica.mp3" data-start="0" data-duration="{TOTAL}" data-track-index="30" data-volume="0.13"></audio>
+      <audio id="musica" src="assets/musica.mp3" data-start="{AUS0:.2f}" data-duration="{TOTAL - AUS0:.2f}" data-track-index="30" data-volume="0.13"></audio>
       <audio id="voz" src="assets/voz.mp3" data-start="0" data-duration="{min(VOZ, TOTAL):.2f}" data-track-index="4" data-volume="1"></audio>
 {chr(10).join(lines)}
     </div>

@@ -4,6 +4,9 @@
   const doc = (i, o) => guy(Object.assign({ body: ["#cfe0ee", "#d8e6dc", "#e6dccb"][i % 3], suit: true, tie: ["#2b3a66", "#7a3a2a", "#3a6a4a"][i % 3], hair: ["curly", "bun", "side"][i % 3], hc: ["#9a9aa4", "#5a3020", "#d8d8de"][i % 3], glasses: i % 3 !== 1, mustache: i % 3 === 2 ? "#d8d8de" : null, pants: "#2a2f40" }, o));
   const wife = (o) => guy(Object.assign({ body: "#e98fb0", hair: "bun", hc: "#b5562e", pants: "#5a3a6a" }, o));
   const WIFE = { hair: "bun", hc: "#b5562e", body: "#e98fb0" };
+  // ---------- suspenso del gancho: luz que parpadea + orillas oscuras ----------
+  function susp(t, a) { screen(); const fl = (Math.sin(t * 31) + Math.sin(t * 17.3)) > 1.55 ? 0.3 : 0; if (fl) { c.fillStyle = "rgba(0,0,0," + fl * a + ")"; c.fillRect(0, 0, 1080, 1920); }
+    c.fillStyle = RG(540, 900, 380, 1250, ["rgba(0,0,0,0)", "rgba(0,0,0," + 0.72 * a + ")"]); c.fillRect(0, 0, 1080, 1920); }
   // ---------- la bacteria (sacacorchos) ----------
   function pylori(x, y, s, rot, t, o) {
     o = o || {}; const col = o.col || GRN; c.save(); c.translate(x, y); c.rotate(rot || 0); c.scale(s, s);
@@ -76,15 +79,15 @@
     // gancho: a punto de tomárselo
     [0, (t, u) => { cam(540, 960, mix(1.0, 1.1, eo(0, 2, t)), t < 0.4 ? 8 : 2); lab(t, { dark: true }); c.fillStyle = RG(740, 950, 30, 700, ["rgba(190,230,80,0.45)", "rgba(190,230,80,0)"]); c.fillRect(-200, 0, 1500, 1920);
       bust(380, 780, 250, Object.assign({ eyes: "wide", mouth: "o", look: [1.4, 0.7], noBlink: true }, BARRY)); const k = sm(0, 1.9, t);
-      glass(mix(845, 790, k), mix(1090, 940, k), 1.25, 0.8, t, { germs: 6, rot: -0.1 * k }); fist(mix(945, 890, k), mix(1130, 985, k), 75, -0.1);
-      tag("HISTORIA REAL", 0.0, t + 0.3, RED, "#fff", 72); }],
+      const tr = Math.sin(t * 41) * 5 + Math.sin(t * 23) * 3; glass(mix(845, 790, k) + tr, mix(1090, 940, k), 1.25, 0.8, t, { germs: 6, rot: -0.1 * k }); fist(mix(945, 890, k) + tr, mix(1130, 985, k), 75, -0.1);
+      susp(t, 1); if (t < 1.05) tag("HISTORIA REAL", 0.0, t + 0.3, RED, "#fff", 72); else tag("¿SE LO VA A TOMAR?", 1.05, t, RED, "#fff", 74, 0.03); }],
     // el caldo, lleno de bacterias
-    [CALDO - 0.1, (t, u) => { cam(540, 900, mix(1.0, 1.25, u / 1.8)); bg(["#1b2a18", "#35521f"]); glass(540, 900, 3.0, 0.86, t, { germs: 9 }); if (t > at("bacterias") - 0.1) tag("BACTERIAS VIVAS", at("bacterias") - 0.1, t, GRN, INK, 78); }],
+    [CALDO - 0.1, (t, u) => { cam(540, 900, mix(1.0, 1.25, u / 1.8)); bg(["#1b2a18", "#35521f"]); glass(540, 900, 3.0, 0.86, t, { germs: 9 }); susp(t, 0.8); if (t > at("bacterias") - 0.1) tag("BACTERIAS VIVAS", at("bacterias") - 0.1, t, GRN, INK, 78); }],
     // la esposa no sabe nada
     [YNI - 0.1, (t, u) => { cam(540, 960, mix(1.0, 1.07, u / 1.8)); room(t, { pic: true }); wife({ x: 520, y: 1600, s: 2.0, eyes: "happy", mouth: "smile", arms: [[0.4, 0.2], [2.0, 1.0]], hold: (h) => phone(h[1][0] - 26, h[1][1] - 10, 0.85, 0.15) });
       for (let i = 0; i < 3; i++) { const k = (t * 0.9 + i / 3) % 1; c.save(); c.globalAlpha = Math.sin(k * PI); TX("♪", 240 + i * 60, 900 - k * 200, 90, "#fff", { st: 12 }); c.restore(); } tag("ELLA NO LO SABE", at("esposa") - 0.1, t, "#fff", INK, 76, 0.03); }],
     // ¿por qué haría algo así?
-    [POR - 0.1, (t, u) => { cam(540, 900, mix(1.05, 1.2, u)); lab(t, { dark: true, counter: false }); barry({ x: 540, y: 1560, s: 1.8, eyes: "big", mouth: "wavy", look: [0, 0.4], sweat: 0.5 + 0.5 * Math.sin(t * 5), arms: [[0.5, 0.2], [1.2, 1.4]], hold: (h) => glass(h[1][0], h[1][1] - 20, 0.5, 0.8, t, { germs: 2 }) }); spot(0.8, 540, 950); qmarks(540, 560, t); }],
+    [POR - 0.1, (t, u) => { cam(540, 900, mix(1.05, 1.2, u)); lab(t, { dark: true, counter: false }); barry({ x: 540, y: 1560, s: 1.8, eyes: "big", mouth: "wavy", look: [0, 0.4], sweat: 0.5 + 0.5 * Math.sin(t * 5), arms: [[0.5, 0.2], [1.2, 1.4]], hold: (h) => glass(h[1][0], h[1][1] - 20, 0.5, 0.8, t, { germs: 2 }) }); spot(0.8, 540, 950); qmarks(540, 560, t); susp(t, 0.6); }],
     // Australia, 1984
     [AUS - 0.1, (t, u) => { cam(mix(500, 580, u / 2.5), 960, 1.0); bg(["#ff9d5a", "#ffd79a"]); C(800, 560, 150, "#fff0c0", 0); for (let i = 0; i < 4; i++) cloud(((i * 420 + t * 40) % 1700) - 300, 420 + (i % 2) * 130, 70, ["#fff", "#ffe6cc"], 0);
       E(200, 1230, 620, 170, "#d9793a", 0); E(1000, 1260, 560, 150, "#c9652c", 0); RT(-900, 1230, 2900, 1500, LG(0, 1230, 0, 1900, ["#d9713a", "#a8471f"]), 0);
