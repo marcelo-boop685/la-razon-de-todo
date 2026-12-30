@@ -8,7 +8,7 @@
 (function () {
   // ===== "La Torre" parte 2 — dibujo 2D (caricatura plana con contorno). Todo es función de t =====
   const WD = 1080, HT = 1920;
-  const cv = document.getElementById("cv"); let c = cv.getContext("2d");
+  const cv = document.getElementById("cv"); const c = cv.getContext("2d");
   const PI = Math.PI, TAU = PI * 2;
   const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
   const lin = (a, b, x) => clamp((x - a) / (b - a), 0, 1);
@@ -243,7 +243,7 @@
     for (let i = -1; i <= 1; i++) { c.beginPath(); for (let k = 0; k <= 10; k++) { const u = k / 10; c.lineTo(-120 - u * 95, W(0) * (1 - u) + i * 26 * u + Math.sin(u * 7 + t * 14 + i) * 13 * u); } stroke(6, "#2f6b2a"); }
     const path = () => { c.beginPath(); for (let k = 0; k <= 26; k++) { const u = k / 26; c.lineTo(-120 + u * 240, W(u)); } };
     path(); stroke(74, INK); path(); stroke(58, col); c.save(); c.translate(0, -13); path(); stroke(10, "rgba(255,255,255,0.45)"); c.restore();
-    if (o.face === true) { const hy = W(0.93); for (const sd of [-1, 1]) { E(100 + sd * 13, hy - 9, 12, 15, "#fff", 4); C(103 + sd * 13, hy - 6, 5.5, INK, 0); LN(100 + sd * 5, hy - 30, 100 + sd * 24, hy - 25 - 6, 5); } c.beginPath(); c.arc(101, hy + 8, 10, 0.1 * PI, 0.9 * PI); stroke(5); }
+    if (o.face !== false) { const hy = W(0.93); for (const sd of [-1, 1]) { E(100 + sd * 13, hy - 9, 12, 15, "#fff", 4); C(103 + sd * 13, hy - 6, 5.5, INK, 0); LN(100 + sd * 5, hy - 30, 100 + sd * 24, hy - 25 - 6, 5); } c.beginPath(); c.arc(101, hy + 8, 10, 0.1 * PI, 0.9 * PI); stroke(5); }
     c.restore();
   }
   function glass(x, y, s, lv, t, o) { // vaso con caldo
@@ -266,7 +266,7 @@
     c.restore(); stPath(); stroke(11);
     c.beginPath(); c.arc(80, -90, 95, -1.5, -0.4); stroke(13, "rgba(255,255,255,0.5)");
     if (o.ulcer) { const p = 1 + 0.08 * Math.sin(t * 9); for (const [ux, uy, r] of [[120, 60, 46], [10, 130, 30]]) { C(ux, uy, r * 1.7 * p, RG(ux, uy, r * 0.6, r * 1.7 * p, ["rgba(180,10,30,0.8)", "rgba(180,10,30,0)"]), 0); E(ux, uy, r, r * 0.8, "#8c1226", 7); E(ux, uy, r * 0.55, r * 0.4, "#f3d9a0", 4); } }
-    
+    if (o.face) face(Object.assign({}, o.face), 70, -10, 120, 9);
     c.restore();
   }
   // ---------- fondos ----------
@@ -304,30 +304,6 @@
     TER = at("tercer"), NAU = at("nauseas"), LUE = at("luego"), VOM = at("vomito"), ALI = at("y", 34.7), DIEZ = at("dia", 36.2), LEM = at("le", 37), YAHI = at("y", 38.8), EST = at("estan", 39), BAC = at("bacterias", 39.5), ERA = at("esta", 41.7), RESP = at("respuesta"), SEN = at("se", 43.2), CAPA = at("en", 44.7),
     SIN = at("y", 46.4), ESC = at("escudo"), TUP = at("tu", 47.5), QUEMA = at("quema"), PORE = at("por", 49), CALMA = at("calma"), SEC = at("se", 51.5), ANTI = at("antibioticos"), EN05 = at("en", 53.1), GANO = at("gano"), NOB = at("nobel"), VEZ = at("y", 55.6), SI = at("si", 56.6);
 
-  // ================== estilo oscuro: siluetas negras con borde de luz, letreros encima ==================
-  const SILC = document.createElement("canvas"); SILC.width = WD; SILC.height = HT; const sc = SILC.getContext("2d"); let SILD = 0, RCLIP = null; const RIM = document.createElement("canvas"); RIM.width = WD; RIM.height = HT; const rc = RIM.getContext("2d");
-  function sil(fn, isGuy) { return function (o, ...rest) {
-    if (SILD) return fn.call(this, o, ...rest);
-    let held = null; if (isGuy && o && o.hold) { const real = o.hold; o = Object.assign({}, o, { hold: (...a) => { held = [real, a, c.getTransform()]; } }); }
-    const m = c; SILD = 1; sc.setTransform(1, 0, 0, 1, 0, 0); sc.globalCompositeOperation = "source-over"; sc.globalAlpha = 1; sc.filter = "none"; sc.clearRect(0, 0, WD, HT); sc.setTransform(m.getTransform());
-    c = sc; let r; try { r = fn.call(this, o, ...rest); } finally { c = m; SILD = 0; }
-    sc.setTransform(1, 0, 0, 1, 0, 0); sc.globalCompositeOperation = "source-in"; sc.fillStyle = LG(0, 0, 0, HT, ["#121018", "#07060a"]); sc.fillRect(0, 0, WD, HT); sc.globalCompositeOperation = "source-over";
-    m.save(); m.setTransform(1, 0, 0, 1, 0, 0); m.filter = "none"; m.drawImage(SILC, 0, 0); m.restore(); rc.save(); if (RCLIP) { rc.beginPath(); rc.rect(...RCLIP); rc.clip(); } rc.shadowColor = "rgba(255,206,90,0.95)"; rc.shadowBlur = 34; rc.drawImage(SILC, 0, 0); rc.shadowBlur = 10; rc.shadowColor = "rgba(255,236,180,0.9)"; rc.drawImage(SILC, 0, 0); rc.restore();
-    if (held) { m.save(); m.setTransform(held[2]); held[0](...held[1]); m.restore(); }
-    return r; }; }
-  guy = sil(guy, true); head = sil(head); bust = sil(bust); fist = sil(fist); pig = sil(pig); roo = sil(roo);
-  const TQ = []; let TFL = 0; const tagBox0 = tagBox;
-  tagBox = function (...a) { if (TFL) return tagBox0(...a); TQ.push([a, c.getTransform(), c.globalAlpha]); };
-  function grade(t) {
-    screen(); c.globalAlpha = 1; c.filter = "none";
-    c.save(); c.globalCompositeOperation = "saturation"; c.fillStyle = "rgba(60,60,60,0.5)"; c.fillRect(0, 0, WD, HT); c.restore();
-    c.save(); c.globalCompositeOperation = "multiply"; c.fillStyle = "#5a5c6c"; c.fillRect(0, 0, WD, HT); c.restore();
-    const br = 0.06 * Math.sin(t * 0.9) + ((Math.sin(t * 29) + Math.sin(t * 13.7)) > 1.75 ? 0.18 : 0);
-    c.fillStyle = "rgba(0,0,0," + Math.max(0, br) + ")"; c.fillRect(0, 0, WD, HT);
-    for (const d of DUST) { const x = (d[0] * WD + t * 14 * (d[3] - 0.5)) % WD, y = (d[1] * HT - t * 22 * d[3] + HT * 4) % HT; c.globalAlpha = 0.18 + 0.2 * Math.sin(t * 2 + d[3] * 9); C((x + WD) % WD, y, d[2], "#ffe8b0", 0); } c.globalAlpha = 1;
-    c.fillStyle = RG(540, 860, 260, 1250, ["rgba(0,0,0,0)", "rgba(0,0,0,0.88)"]); c.fillRect(0, 0, WD, HT);
-  }
-  function flushTags() { TFL = 1; for (const [a, m, al] of TQ) { c.save(); c.setTransform(m); c.globalAlpha = al; tagBox0(...a); c.restore(); } TQ.length = 0; TFL = 0; }
   const SH = [
     // gancho: a punto de tomárselo
     [0, (t, u) => { cam(540, 960, mix(1.0, 1.1, eo(0, 2, t)), t < 0.4 ? 8 : 2); lab(t, { dark: true }); c.fillStyle = RG(740, 950, 30, 700, ["rgba(190,230,80,0.45)", "rgba(190,230,80,0)"]); c.fillRect(-200, 0, 1500, 1920);
@@ -427,8 +403,8 @@
     [EN05 - 0.1, (t, u) => { cam(540, 960, mix(1.12, 1.0, eo(0, 1.2, u))); bg(["#5a1230", "#2a0818"]); rays(540, 860, "rgba(255,215,110,0.13)", t); PL([-60, 0, 210, 0, 120, 1500, -60, 1500], "#a01a38", 9); PL([1140, 0, 870, 0, 960, 1500, 1140, 1500], "#a01a38", 9); RT(-900, 1480, 2900, 1200, "#7a4a2a", 9);
       barry({ x: 540, y: 1600, s: 1.9, body: "#1c1c28", tie: "#f4f4f4", hc: "#9a8a7c", eyes: "happy", mouth: "grin", arms: [[2.5, 0.2], [2.5, 0.2]], hy: -Math.abs(Math.sin(t * 6)) * 0.05, hold: (h) => { const g = pop(GANO, t); if (g > 0) { C(h[1][0], h[1][1] - 60, 92 * g, "#f2c230", 10); C(h[1][0], h[1][1] - 60, 70 * g, "#ffdf6a", 5); TX("★", h[1][0], h[1][1] - 56, 88 * g, "#c9921c"); } } }); screen(); confetti(t); tag("2005", at("2005") - 0.1, t, "#fff", INK, 100); if (t > NOB - 0.1) { screen(); tagBox("PREMIO NOBEL", 540, 490, 88, GOLD, INK, { k: pop(NOB - 0.1, t), rot: 0.03 }); } }],
     // esa vez sí le avisó a su esposa
-    [VEZ - 0.1, (t, u) => { cam(540, 960, 1.0); c.save(); c.beginPath(); c.rect(-100, -100, 1280, 1000); c.clip(); RCLIP = [0, 0, 1080, 900]; c.translate(0, -60); bg(["#2b3a66", "#4a5a8a"]); bust(400, 620, 200, Object.assign({}, BARRY, { hc: "#9a8a7c", body: "#1c1c28", eyes: t > SI ? "happy" : "big", mouth: Math.sin(t * 15) > 0 ? "open" : "smile", mo: 0.7 })); phone(610, 660, 1.1, -0.15); c.restore();
-      c.save(); c.beginPath(); c.rect(-100, 900, 1280, 1200); c.clip(); RCLIP = [0, 900, 1080, 1020]; c.translate(0, 900); bg(["#ffd7b0", "#f0a878"]); const y = t > SI - 0.1; bust(680, 270, 185, Object.assign({}, WIFE, { hc: "#c98a6a", eyes: y ? "lid" : "big", lid: -0.08, mouth: y ? "smirk" : "line", brow: y ? 0.5 : -0.1, look: [-0.4, y ? 0 : -0.4] })); phone(480, 300, 1.05, 0.1); c.restore(); RCLIP = null; RT(-100, 890, 1280, 22, "#fff", 8); tag("SÍ LE AVISÓ ✓", SI - 0.05, t, OK, INK, 84, -0.03, 250); }],
+    [VEZ - 0.1, (t, u) => { cam(540, 960, 1.0); c.save(); c.beginPath(); c.rect(-100, -100, 1280, 1000); c.clip(); c.translate(0, -60); bg(["#2b3a66", "#4a5a8a"]); bust(400, 620, 200, Object.assign({}, BARRY, { hc: "#9a8a7c", body: "#1c1c28", eyes: t > SI ? "happy" : "big", mouth: Math.sin(t * 15) > 0 ? "open" : "smile", mo: 0.7 })); phone(610, 660, 1.1, -0.15); c.restore();
+      c.save(); c.beginPath(); c.rect(-100, 900, 1280, 1200); c.clip(); c.translate(0, 900); bg(["#ffd7b0", "#f0a878"]); const y = t > SI - 0.1; bust(680, 270, 185, Object.assign({}, WIFE, { hc: "#c98a6a", eyes: y ? "lid" : "big", lid: -0.08, mouth: y ? "smirk" : "line", brow: y ? 0.5 : -0.1, look: [-0.4, y ? 0 : -0.4] })); phone(480, 300, 1.05, 0.1); c.restore(); RT(-100, 890, 1280, 22, "#fff", 8); tag("SÍ LE AVISÓ ✓", SI - 0.05, t, OK, INK, 84, -0.03, 250); }],
   ];
   SH.sort((a, b) => a[0] - b[0]);
 
@@ -436,9 +412,10 @@
     TT = t; window.__lastT = t;
     let k = 0; for (let i = 0; i < SH.length; i++) if (t >= SH[i][0]) k = i;
     c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.globalCompositeOperation = "source-over"; c.filter = "none"; c.fillStyle = "#000"; c.fillRect(0, 0, WD, HT);
-    seed = 99; TQ.length = 0; rc.clearRect(0, 0, WD, HT); c.save(); SH[k][1](t, t - SH[k][0]); c.restore(); c.filter = "none";
+    seed = 99; c.save(); SH[k][1](t, t - SH[k][0]); c.restore(); c.filter = "none";
     c.setTransform(1, 0, 0, 1, 0, 0); c.save(); c.globalCompositeOperation = "overlay"; c.globalAlpha = 0.07; c.drawImage(grain, 0, 0, WD, HT); c.restore();
-    grade(t); c.save(); c.globalCompositeOperation = "screen"; c.drawImage(RIM, 0, 0); c.restore(); c.save(); c.globalCompositeOperation = "overlay"; c.globalAlpha = 0.05; c.drawImage(grain, 0, 0, WD, HT); c.restore(); flushTags();
+    c.save(); c.globalCompositeOperation = "soft-light"; c.fillStyle = LG(0, 0, 0, HT, ["rgba(255,210,140,0.35)", "rgba(255,180,110,0.15)", "rgba(110,70,160,0.25)"]); c.fillRect(0, 0, WD, HT); c.restore();
+    c.globalAlpha = 1; c.fillStyle = RG(540, 900, 600, 1300, ["rgba(20,10,30,0)", "rgba(20,10,30,0.38)"]); c.fillRect(0, 0, WD, HT);
   }
   window.addEventListener("hf-seek", (e) => renderAt(e.detail.time));
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => renderAt(window.__lastT || 0));

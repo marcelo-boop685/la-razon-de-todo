@@ -1,7 +1,7 @@
 (function () {
   // ===== "La Torre" parte 2 — dibujo 2D (caricatura plana con contorno). Todo es función de t =====
   const WD = 1080, HT = 1920;
-  const cv = document.getElementById("cv"); let c = cv.getContext("2d");
+  const cv = document.getElementById("cv"); const c = cv.getContext("2d");
   const PI = Math.PI, TAU = PI * 2;
   const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
   const lin = (a, b, x) => clamp((x - a) / (b - a), 0, 1);
