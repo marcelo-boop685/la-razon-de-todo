@@ -10,3 +10,7 @@ assets/musica.mp3
 *.log
 .DS_Store
 videos/*/assets/sfx/*.wav
+# se vuelven a generar solos (o vienen en plantilla-rick)
+videos/*/assets/musica.mp3
+videos/*/assets/vendor/three.iife.js
+videos/*/.hyperframes/
