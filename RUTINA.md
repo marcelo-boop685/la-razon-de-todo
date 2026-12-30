@@ -76,6 +76,10 @@ Para descargar la voz: el host `elevenlabsusercontent.com` está bloqueado en es
    - Junta a mano los números dichos con letra en una sola línea (`1952,` con el inicio de la primera y el fin de la última).
 4. `python3 ../../herramientas/palabras.py` (desde la carpeta del video) → `assets/words.json`.
 
+Atajo (2026-12-30): `creative_get_flow_run_status` a veces ya trae los tiempos por palabra (`words`); si vienen, no hace falta transcribir.
+En vez del `ffmpeg` del Paso 3 y de `palabras.py`, corre `python3 ../../herramientas/apretar.py`: recorta los silencios largos
+y mueve los tiempos (gratis). Hace `assets/voz.mp3` y `assets/words.json`.
+
 ## Paso 5. Animación (estilo monitos, cortes cada 1 a 2 s)
 - `build/dibujo-base.js`: no lo cambies salvo para agregar algo general. Trae `cam()`, `guy()` (monito de cabeza
   blanca con contorno negro), `face()`, peinados, `tagBox()` (carteles), `cloud()`, `speedLines()`, polvo y grano.

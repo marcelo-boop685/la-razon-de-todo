@@ -3,6 +3,18 @@
 Solo cifras públicas (vistas, likes, seguidores). La retención y el % de salto NO van aquí: este repositorio es público.
 Lo más nuevo va arriba. El análisis del 26 de diciembre está en `docs/PROMPT-SESION-NUEVA.md`.
 
+## 2026-12-30
+- **Seguidores:** Instagram 342 (el 29: 343), TikTok 67 (igual; sin videos nuevos), YouTube 65 (el 29: 64).
+- **YouTube total:** 36,096 vistas, 31 videos.
+- **Los 3 mejores de Instagram** (de los últimos 15): La Torre 1 (4,289 vistas, 325 likes), La Torre 2 (2,321 y 126), ventanas del avión (1,848 y 63).
+- **Los 3 peores de Instagram** (de los últimos 15): puntos negros (175 y 2), el final del sismo (237 y 1), sismo del 21-dic (242 y 7). La Torre 3 también bajó (258 y 4).
+- **YouTube:** el mejor es ventanas del avión (3,122 vistas).
+- **Lección:** jalan las historias con un personaje en problemas que se entienden solas. Las partes finales de una serie casi no se ven
+  si no viste las anteriores: mejor videos completos. Los retos puros (Stroop, puntos) juntan menos likes que las historias.
+- **Aplicado hoy:** el video de las 5 pm también se cuenta con un "villano" (la cebolla) y no como clase, los dos abren con el personaje
+  en problemas y la respuesta va al final. Se recortaron los silencios de la voz (`herramientas/apretar.py`).
+- **TikTok por vidIQ sigue fallando** por el límite del plan gratis: ya son 6 videos seguidos.
+
 ## 2026-12-29
 - **YouTube:** 64 suscriptores, 33,768 vistas totales, 29 videos (dato gratis de `vidiq_user_channels`).
 - **Instagram y TikTok:** la rutina de las 3 am no pudo leerlos. Otra sesión ya había gastado los créditos de hoy
