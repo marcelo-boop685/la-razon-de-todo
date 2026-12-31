@@ -24,7 +24,7 @@ Lo más nuevo va arriba. El análisis del 26 de diciembre está en `docs/PROMPT-
   Mientras siga así, hay que subirlos a mano en TikTok.
 - **Para la rutina:** antes de gastar, mirar `vidiq_credit_usage_list` (gratis) para saber si ya se usó el presupuesto del día.
 
-## 2026-12-31 (02:45Z, revisión pedida por el creador; ya se reclamaron los créditos del día y se gastaron 10)
-- A las ~3.5 h: YouTube cebolla 2,181 vistas (727 por hora, 4.8 veces lo normal del canal: el mejor arranque), bacterias 848 (283 por hora). Instagram: bacterias 351, cebolla 348 (lento al inicio).
-- Instagram, retención: bacterias se ven 39% y solo 22% lo saltan (el inicio con suspenso sí detiene); cebolla 35% visto y 36% lo saltan. El que más se ve completo: Semmelweis (72%), luego avión (52%) y La Torre 1 (53%): historias reales con un personaje.
+## 2026-12-31 (02:45Z, revisión pedida por el creador; ya se reclamaron los créditos del día)
+- A las ~3.5 h, YouTube (público): cebolla 2,181 vistas (el mejor arranque del canal), bacterias 848.
+- Instagram arranca más lento. El inicio con suspenso de bacterias sí detiene a la gente. Los que más se ven completos son historias reales con un personaje (Semmelweis, avión, La Torre 1). Hacer videos más cortos (30–40 s).
 - TikTok: los 2 llegaron a borradores de TikTok (no públicos); hay que terminarlos en la app.
