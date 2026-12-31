@@ -1,0 +1,17 @@
+{
+  "name": "2026-12-31-mineros",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes hyperframes@0.10.25 preview",
+    "check": "npx --yes hyperframes@0.10.25 check",
+    "render": "npx --yes hyperframes@0.10.25 render",
+    "share": "npx --yes hyperframes@0.10.25 share"
+  },
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

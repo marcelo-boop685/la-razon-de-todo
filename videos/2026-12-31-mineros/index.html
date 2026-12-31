@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="47.3" data-width="1080" data-height="1920">
+      <div id="s1" data-composition-id="s1" data-composition-src="compositions/s1.html" data-start="0" data-duration="47.3" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="subs" data-composition-id="subs" data-composition-src="compositions/subs.html" data-start="0" data-duration="47.3" data-track-index="3" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index:10"></div>
+      <audio id="musica" src="assets/musica.mp3" data-start="7.06" data-duration="40.24" data-track-index="30" data-volume="0.13"></audio>
+      <audio id="voz" src="assets/voz.mp3" data-start="0" data-duration="46.37" data-track-index="4" data-volume="1"></audio>
+      <audio id="fx00" src="assets/sfx/dron2.wav" data-start="0.00" data-duration="7.36" data-track-index="5" data-volume="0.32"></audio>
+      <audio id="fx01" src="assets/sfx/v_subdrop.wav" data-start="0.00" data-duration="0.99" data-track-index="6" data-volume="0.4"></audio>
+      <audio id="fx02" src="assets/sfx/latido.wav" data-start="0.05" data-duration="3.71" data-track-index="7" data-volume="0.55"></audio>
+      <audio id="fx03" src="assets/sfx/contador.wav" data-start="0.10" data-duration="1.22" data-track-index="8" data-volume="0.3"></audio>
+      <audio id="fx04" src="assets/sfx/v_gota.wav" data-start="0.50" data-duration="1.99" data-track-index="9" data-volume="0.4"></audio>
+      <audio id="fx05" src="assets/sfx/whoosh2.wav" data-start="1.98" data-duration="0.35" data-track-index="6" data-volume="0.2"></audio>
+      <audio id="fx06" src="assets/sfx/viento.wav" data-start="2.03" data-duration="2.40" data-track-index="8" data-volume="0.3"></audio>
+      <audio id="fx07" src="assets/sfx/v_gota.wav" data-start="2.30" data-duration="1.99" data-track-index="10" data-volume="0.35"></audio>
+      <audio id="fx08" src="assets/sfx/whoosh1.wav" data-start="3.98" data-duration="0.30" data-track-index="6" data-volume="0.2"></audio>
+      <audio id="fx09" src="assets/sfx/v_maquina.wav" data-start="4.06" data-duration="2.36" data-track-index="7" data-volume="0.35"></audio>
+      <audio id="fx10" src="assets/sfx/riser2.wav" data-start="4.76" data-duration="2.78" data-track-index="6" data-volume="0.3"></audio>
+      <audio id="fx11" src="assets/sfx/revela.wav" data-start="6.11" data-duration="1.39" data-track-index="8" data-volume="0.45"></audio>
+      <audio id="fx12" src="assets/sfx/whoosh2.wav" data-start="7.06" data-duration="0.35" data-track-index="7" data-volume="0.2"></audio>
+      <audio id="fx13" src="assets/sfx/pop1.wav" data-start="7.11" data-duration="0.04" data-track-index="9" data-volume="0.4"></audio>
+      <audio id="fx14" src="assets/sfx/ding.wav" data-start="7.73" data-duration="1.60" data-track-index="5" data-volume="0.45"></audio>
+      <audio id="fx15" src="assets/sfx/whoosh1.wav" data-start="8.62" data-duration="0.30" data-track-index="6" data-volume="0.2"></audio>
+      <audio id="fx16" src="assets/sfx/retumbo.wav" data-start="9.18" data-duration="34.00" data-track-index="6" data-volume="0.6"></audio>
+      <audio id="fx17" src="assets/sfx/boom.wav" data-start="9.22" data-duration="1.60" data-track-index="7" data-volume="0.45"></audio>
+      <audio id="fx18" src="assets/sfx/crac.wav" data-start="9.38" data-duration="0.16" data-track-index="5" data-volume="0.4"></audio>
+      <audio id="fx19" src="assets/sfx/whoosh2.wav" data-start="9.89" data-duration="0.35" data-track-index="5" data-volume="0.2"></audio>
+      <audio id="fx20" src="assets/sfx/contador.wav" data-start="10.06" data-duration="1.22" data-track-index="8" data-volume="0.3"></audio>
+      <audio id="fx21" src="assets/sfx/whoosh1.wav" data-start="11.94" data-duration="0.30" data-track-index="5" data-volume="0.2"></audio>
+      <audio id="fx22" src="assets/sfx/v_subdrop.wav" data-start="11.98" data-duration="0.99" data-track-index="7" data-volume="0.4"></audio>
+      <audio id="fx23" src="assets/sfx/v_whsand.wav" data-start="12.04" data-duration="0.55" data-track-index="8" data-volume="0.35"></audio>
+      <audio id="fx24" src="assets/sfx/whoosh2.wav" data-start="13.95" data-duration="0.35" data-track-index="5" data-volume="0.2"></audio>
+      <audio id="fx25" src="assets/sfx/viento.wav" data-start="14.00" data-duration="2.40" data-track-index="7" data-volume="0.3"></audio>
+      <audio id="fx26" src="assets/sfx/v_murmullo.wav" data-start="14.80" data-duration="3.20" data-track-index="5" data-volume="0.25"></audio>
+      <audio id="fx27" src="assets/sfx/whoosh1.wav" data-start="16.41" data-duration="0.30" data-track-index="7" data-volume="0.2"></audio>
+      <audio id="fx28" src="assets/sfx/v_maquina.wav" data-start="16.97" data-duration="2.36" data-track-index="7" data-volume="0.35"></audio>
+      <audio id="fx29" src="assets/sfx/whoosh2.wav" data-start="19.10" data-duration="0.35" data-track-index="5" data-volume="0.2"></audio>
+      <audio id="fx30" src="assets/sfx/error.wav" data-start="19.31" data-duration="0.49" data-track-index="8" data-volume="0.4"></audio>
+      <audio id="fx31" src="assets/sfx/error2.wav" data-start="19.61" data-duration="0.28" data-track-index="5" data-volume="0.35"></audio>
+      <audio id="fx32" src="assets/sfx/whoosh1.wav" data-start="19.77" data-duration="0.30" data-track-index="7" data-volume="0.2"></audio>
+      <audio id="fx33" src="assets/sfx/v_gota.wav" data-start="19.82" data-duration="1.99" data-track-index="8" data-volume="0.4"></audio>
+      <audio id="fx34" src="assets/sfx/whoosh2.wav" data-start="22.13" data-duration="0.35" data-track-index="5" data-volume="0.2"></audio>
+      <audio id="fx35" src="assets/sfx/v_metal.wav" data-start="23.01" data-duration="1.30" data-track-index="5" data-volume="0.3"></audio>
+      <audio id="fx36" src="assets/sfx/v_metal.wav" data-start="23.15" data-duration="1.30" data-track-index="7" data-volume="0.3"></audio>
+      <audio id="fx37" src="assets/sfx/whoosh1.wav" data-start="23.93" data-duration="0.30" data-track-index="8" data-volume="0.2"></audio>
+      <audio id="fx38" src="assets/sfx/ding.wav" data-start="23.98" data-duration="1.60" data-track-index="9" data-volume="0.4"></audio>
+      <audio id="fx39" src="assets/sfx/whoosh2.wav" data-start="25.20" data-duration="0.35" data-track-index="5" data-volume="0.2"></audio>
+      <audio id="fx40" src="assets/sfx/vibra.wav" data-start="25.25" data-duration="1.00" data-track-index="7" data-volume="0.45"></audio>
+      <audio id="fx41" src="assets/sfx/vibra.wav" data-start="26.13" data-duration="1.00" data-track-index="5" data-volume="0.55"></audio>
+      <audio id="fx42" src="assets/sfx/v_subdrop.wav" data-start="27.32" data-duration="0.99" data-track-index="5" data-volume="0.3"></audio>
+      <audio id="fx43" src="assets/sfx/whoosh1.wav" data-start="27.91" data-duration="0.30" data-track-index="7" data-volume="0.2"></audio>
+      <audio id="fx44" src="assets/sfx/riser2.wav" data-start="27.96" data-duration="2.78" data-track-index="8" data-volume="0.3"></audio>
+      <audio id="fx45" src="assets/sfx/impacto.wav" data-start="28.77" data-duration="1.80" data-track-index="5" data-volume="0.6"></audio>
+      <audio id="fx46" src="assets/sfx/crac.wav" data-start="28.81" data-duration="0.16" data-track-index="7" data-volume="0.5"></audio>
+      <audio id="fx47" src="assets/sfx/boom.wav" data-start="28.86" data-duration="1.60" data-track-index="9" data-volume="0.4"></audio>
+      <audio id="fx48" src="assets/sfx/whoosh2.wav" data-start="29.91" data-duration="0.35" data-track-index="7" data-volume="0.2"></audio>
+      <audio id="fx49" src="assets/sfx/aplauso.wav" data-start="29.96" data-duration="3.80" data-track-index="10" data-volume="0.35"></audio>
+      <audio id="fx50" src="assets/sfx/whoosh1.wav" data-start="30.95" data-duration="0.30" data-track-index="5" data-volume="0.2"></audio>
+      <audio id="fx51" src="assets/sfx/papel.wav" data-start="31.08" data-duration="0.70" data-track-index="7" data-volume="0.5"></audio>
+      <audio id="fx52" src="assets/sfx/whoosh2.wav" data-start="32.03" data-duration="0.35" data-track-index="5" data-volume="0.2"></audio>
+      <audio id="fx53" src="assets/sfx/v_maquina.wav" data-start="32.40" data-duration="2.36" data-track-index="5" data-volume="0.3"></audio>
+      <audio id="fx54" src="assets/sfx/whoosh1.wav" data-start="33.34" data-duration="0.30" data-track-index="7" data-volume="0.2"></audio>
+      <audio id="fx55" src="assets/sfx/v_pagina.wav" data-start="33.59" data-duration="2.54" data-track-index="8" data-volume="0.5"></audio>
+      <audio id="fx56" src="assets/sfx/v_pluma.wav" data-start="34.83" data-duration="1.91" data-track-index="5" data-volume="0.4"></audio>
+      <audio id="fx57" src="assets/sfx/whoosh2.wav" data-start="35.42" data-duration="0.35" data-track-index="7" data-volume="0.2"></audio>
+      <audio id="fx58" src="assets/sfx/v_subdrop.wav" data-start="35.47" data-duration="0.99" data-track-index="9" data-volume="0.35"></audio>
+      <audio id="fx59" src="assets/sfx/revela.wav" data-start="36.05" data-duration="1.39" data-track-index="7" data-volume="0.55"></audio>
+      <audio id="fx60" src="assets/sfx/aplauso.wav" data-start="37.57" data-duration="3.80" data-track-index="5" data-volume="0.45"></audio>
+      <audio id="fx61" src="assets/sfx/ding.wav" data-start="37.59" data-duration="1.60" data-track-index="7" data-volume="0.4"></audio>
+      <audio id="fx62" src="assets/sfx/whoosh1.wav" data-start="38.60" data-duration="0.30" data-track-index="8" data-volume="0.2"></audio>
+      <audio id="fx63" src="assets/sfx/v_maquina.wav" data-start="38.65" data-duration="2.36" data-track-index="9" data-volume="0.25"></audio>
+      <audio id="fx64" src="assets/sfx/contador.wav" data-start="39.31" data-duration="1.22" data-track-index="7" data-volume="0.3"></audio>
+      <audio id="fx65" src="assets/sfx/whoosh2.wav" data-start="41.07" data-duration="0.35" data-track-index="7" data-volume="0.2"></audio>
+      <audio id="fx66" src="assets/sfx/pop1.wav" data-start="41.17" data-duration="0.04" data-track-index="8" data-volume="0.25"></audio>
+      <audio id="fx67" src="assets/sfx/pop2.wav" data-start="41.52" data-duration="0.04" data-track-index="5" data-volume="0.25"></audio>
+      <audio id="fx68" src="assets/sfx/pop1.wav" data-start="41.87" data-duration="0.04" data-track-index="5" data-volume="0.25"></audio>
+      <audio id="fx69" src="assets/sfx/pop2.wav" data-start="42.22" data-duration="0.04" data-track-index="5" data-volume="0.25"></audio>
+      <audio id="fx70" src="assets/sfx/whoosh1.wav" data-start="42.31" data-duration="0.30" data-track-index="5" data-volume="0.2"></audio>
+      <audio id="fx71" src="assets/sfx/v_metal.wav" data-start="42.36" data-duration="1.30" data-track-index="7" data-volume="0.35"></audio>
+      <audio id="fx72" src="assets/sfx/whoosh2.wav" data-start="44.66" data-duration="0.35" data-track-index="5" data-volume="0.2"></audio>
+      <audio id="fx73" src="assets/sfx/aplauso.wav" data-start="44.83" data-duration="2.47" data-track-index="6" data-volume="0.55"></audio>
+      <audio id="fx74" src="assets/sfx/brillo2.wav" data-start="44.88" data-duration="0.92" data-track-index="7" data-volume="0.4"></audio>
+      <audio id="fx75" src="assets/sfx/boom.wav" data-start="45.43" data-duration="1.60" data-track-index="5" data-volume="0.3"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.set({}, {}, 47.3);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
