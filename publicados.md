@@ -9,3 +9,4 @@
 | 2026-12-30 5 pm | ¿Por qué la cebolla te hace llorar? | 5GHkCi-pTd8 (privado hasta 23:00Z) | reel/DhlyEUeKN7E | en borradores de TikTok (terminar a mano) | 78680f6f-b43d-4523-89cf-2667f5cdb282 |
 | 2026-12-31 1 pm | 33 hombres atrapados a 700 metros bajo tierra (Chile, 2010) | W_IzfKgj-Bw | reel/Dhn7kdHO7TC | video/7725545488782527765 | 327fc4e4-ada8-4ac3-b8d1-dc259185d200 |
 | 2026-12-31 5 pm | ¿Por qué comemos 12 uvas en Año Nuevo? | UjztcMMnpkk | reel/DhoXCjHq08Z | video/7725607157328006420 | 38fb2f98-9aca-4165-9b93-bbdc4bd1aecd |
+| 2027-01-01 1 pm | Juliane: el avión y la selva (Perú, 1971) | KidFS_uL16M | reel/DhqgipOBz0n | video/7725916267441425670 | f3263321-4653-4dae-b8d0-4aab399dceee |
