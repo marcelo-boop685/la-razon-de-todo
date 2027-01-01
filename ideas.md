@@ -16,7 +16,7 @@ Si un dato no se puede confirmar, no lo digas o dilo como "se cree que".
 - [ ] La ola de melaza que inundó una ciudad (Boston, 1919)
 - [ ] El puente que bailaba con el viento hasta que se cayó (Tacoma Narrows, 1940)
 - [ ] El barco más poderoso del mundo que se hundió en su primer viaje (Vasa, Estocolmo, 1628)
-- [ ] Por qué los mineros bajaban un pajarito a la mina (canarios y monóxido de carbono)
+- [x] Por qué los mineros bajaban un pajarito a la mina (canarios y monóxido de carbono)
 - [ ] Por qué el semáforo es rojo, amarillo y verde (el primero explotó, Londres, 1868)
 
 ## 5 pm — Curiosidad o ciencia (mismo estilo de monitos)
