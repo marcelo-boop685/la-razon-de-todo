@@ -1,5 +1,5 @@
 import os,json
-R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'); D=47
+R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'); D=53.4
 js='const GUION='+json.dumps(json.load(open(R+'/assets/words.json')),ensure_ascii=False)+';\n'+''.join(open(R+'/build/'+f).read() for f in ('1-base.js','2-hielo.js','3-sierra.js','4-final.js'))
 open(R+'/compositions/s1.html','w').write(f"""<template>
   <style>#root{{position:absolute;inset:0;background:#000}}#cv{{position:absolute;left:0;top:0;width:1080px;height:1920px}}</style>

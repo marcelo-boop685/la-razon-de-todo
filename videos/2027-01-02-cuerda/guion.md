@@ -5,17 +5,20 @@ Estado: animación sin voz. Falta el visto bueno del creador y la voz.
 
 ¡Se suelta la cuerda! Caes de la montaña… y te traga una grieta de hielo.
 Abres los ojos. Traes la pierna rota. Gritas… y nadie contesta.
+Jalas la cuerda… y mira la punta: está cortada.
 Bueno… eso le pasó a Joe, en Perú.
-Subir es imposible. Entonces hace algo de locos: baja más, hacia lo oscuro.
+Subir es imposible. ¿Quién cortó la cuerda? Joe baja más, hacia lo oscuro.
 Y allá abajo… ve luz. ¡Una salida!
 Pero falta lo peor: unos 8 kilómetros hasta el campamento. Sin comida. Arrastrándose.
-Un día. Dos días. Tres días…
-¡Y llega! A sus amigos les faltaban pocas horas para irse.
-¿Y la cuerda? No se rompió. La cortó su compañero… porque ya no podía sostenerlo.
+Un día. Dos días. Tres días… ¡Y llega!
+Se prende una luz… Alguien sale. Es el que cortó la cuerda: ¡su compañero!
+¿Por qué lo hizo? Ya no podía sostenerlo. Si no cortaba, caía él también.
 ¿Tú lo perdonarías? A: sí. B: nunca.
 
 ## Datos revisados
 - 1985, Siula Grande (Perú). La pierna se la rompió antes de que cortaran la cuerda.
+- En la grieta jaló la cuerda, la punta le cayó encima y vio que estaba cortada (lo cuenta él en Red Bull).
+- Su compañero la cortó para no caer también; seguía en el campamento cuando Joe llegó (Wikipedia).
 - Unos 3 días a rastras y a saltos, cerca de 8 km, sin comida. Llegó horas antes de que se fueran.
 - https://en.wikipedia.org/wiki/Touching_the_Void_(book)
 - https://www.redbull.com/int-en/theredbulletin/joe-simpson-touching-the-void-interview

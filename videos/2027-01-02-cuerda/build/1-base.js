@@ -12,7 +12,7 @@
   const LG = (x0, y0, x1, y1, st, g) => paradas((g || c).createLinearGradient(x0, y0, x1, y1), st), RG = (x, y, r0, r1, st, g) => paradas((g || c).createRadialGradient(x, y, r0, x, y, r1), st);
   const path = (p, g) => { g = g || c; g.beginPath(); p.forEach((q, i) => i ? g.lineTo(q[0], q[1]) : g.moveTo(q[0], q[1])); };
   // momentos (segundos)
-  const E = { GRI: 2.6, NEG: 4.72, OJO: 5.15, FUERA: 10.4, SUBIR: 12.85, VER: 14.3, BAJA: 16.05, TUN: 18.3, VISTA: 21.45, ARR: 25.2, D1: 27.65, D2: 28.88, D3: 30.08, CAMP: 31.5, REW: 35.6, ATRAS: 36.6, NAVAJA: 38.15, CORTE: 39.45, CAE2: 40.15, SOLO: 41.25, AB: 42.5, FIN: 47 };
+  const E = { GRI: 2.6, NEG: 4.72, OJO: 5.15, FUERA: 10.4, SUBIR: 12.85, VER: 14.3, BAJA: 16.05, TUN: 18.3, VISTA: 21.45, ARR: 25.2, D1: 27.65, D2: 28.88, D3: 30.08, CAMP: 31.5, REW: 35.6, ATRAS: 36.6, NAVAJA: 38.15, CORTE: 39.45, CAE2: 40.15, SOLO: 41.25, AB: 42.5 }, DFIN = 6.65; // E es el reloj propio de cada escena; el orden real está en 4-final.js (PL2)
   const nz = (t, k) => Math.sin(t * 31.7 + k * 9.1) * 0.5 + Math.sin(t * 47.3 + k * 4.7) * 0.3 + Math.sin(t * 71.9 + k * 2.3) * 0.2;
   const hs = (x, y) => { let h = Math.imul(x | 0, 374761393) + Math.imul(y | 0, 668265263); h = Math.imul(h ^ (h >>> 13), 1274126177); return ((h ^ (h >>> 16)) >>> 0) / 4294967296; };
   const vn = (x, y) => { const xi = Math.floor(x), yi = Math.floor(y), a = x - xi, b = y - yi, u = a * a * (3 - 2 * a), v = b * b * (3 - 2 * b); return mix(mix(hs(xi, yi), hs(xi + 1, yi), u), mix(hs(xi, yi + 1), hs(xi + 1, yi + 1), u), v); };
