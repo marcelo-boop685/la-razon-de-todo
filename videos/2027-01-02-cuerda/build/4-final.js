@@ -6,9 +6,11 @@
   const PL2 = [[0, caes, 0, 0.16], [2.6, grieta, 2.6, 0.12], [4.72, negro, 4.72, 0], [5.15, ojos, 5.15, 0.34], [10.4, punta, 0, 0], [15, fuera, 10.4, 0.3], [17.45, subir, 12.85, 0.4], [18.9, ver, 14.3, 0.36], [20.65, baja, 16.05, 0.25], [22.9, tunel, 18.3, 0.22], [26.05, vista, 21.45, 0.24], [29.4, arrastra, 25.65, 0.24], [35.25, llegada, 0, 0], [42.25, rebobina, 35.6, 0.1], [43.25, atras, 36.6, 0.22], [44.8, navaja, 38.15, 0.26], [46.8, cae2, 40.15, 0.25], [47.9, solo, 41.25, 0.25], [49.15, ab, 42.5, 0]];
   const ESC = [[0, caes], [E.GRI, grieta], [E.NEG, negro], [E.OJO, ojos], [E.FUERA, fuera], [E.SUBIR, subir], [E.VER, ver], [E.BAJA, baja], [E.TUN, tunel], [E.VISTA, vista], [E.ARR, arrastra]];
   function escV(t) { let f = caes; for (const [a, g] of ESC) if (t >= a) f = g; c.save(); f(t); c.restore(); }
+  // la voz manda: pasa del segundo real al segundo del montaje (assets/tiempos.json, lo hace voz.py)
+  function aMontaje(t) { const V = TIEMPO.V; for (let i = 1; i < V.length; i++) if (t <= V[i][0]) return mix(V[i - 1][1], V[i][1], lin(V[i - 1][0], V[i][0], t)); return V[V.length - 1][1]; }
   function escena(t) { let q = PL2[0]; for (const x of PL2) if (t >= x[0]) q = x; c.save(); q[1](t - q[0] + q[2]); c.restore(); if (q[3]) { c.save(); c.globalCompositeOperation = "multiply"; const d = q[3]; c.fillStyle = RG(540, 860, 200, 1250, [rgb(m3([255, 255, 255], [120, 140, 200], d)), rgb(m3([255, 255, 255], [0, 4, 24], Math.min(1, d * 2.3)))]); c.fillRect(0, 0, W, H); c.restore(); } }
-  function renderAt(t) { window.__lastT = t; c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.globalCompositeOperation = "source-over"; c.shadowBlur = 0; c.filter = "none"; c.fillStyle = "#000"; c.fillRect(0, 0, W, H); escena(t);
-    if (t < E.NEG || t > E.OJO) { const fr = Math.round(t * 30); c.save(); c.globalCompositeOperation = "overlay"; c.globalAlpha = 0.1; c.drawImage(grain, -((fr * 97) % 200), -((fr * 53) % 300), W * 1.3, H * 1.3); c.restore(); }
+  function renderAt(t) { window.__lastT = t; c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.globalCompositeOperation = "source-over"; c.shadowBlur = 0; c.filter = "none"; c.fillStyle = "#000"; c.fillRect(0, 0, W, H); const m = aMontaje(t); escena(m);
+    if (m < E.NEG || m > E.OJO) { const fr = Math.round(t * 30); c.save(); c.globalCompositeOperation = "overlay"; c.globalAlpha = 0.1; c.drawImage(grain, -((fr * 97) % 200), -((fr * 53) % 300), W * 1.3, H * 1.3); c.restore(); }
     subs(t); }
   window.__renderAt = renderAt; window.addEventListener("hf-seek", (e) => renderAt(e.detail.time));
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => renderAt(window.__lastT || 0)); renderAt(0);

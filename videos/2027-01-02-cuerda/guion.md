@@ -1,7 +1,7 @@
 # La cuerda (Joe Simpson, Siula Grande, Perú, 1985)
 
 Formato: acción directa → "Bueno… eso le pasó a Joe" → historia real → A o B. En primera persona.
-Estado: animación sin voz. Falta el visto bueno del creador y la voz.
+Estado: con la voz de Antonio (ElevenLabs, eleven_v4, una toma). Falta el visto bueno del creador para publicar.
 
 ¡Se suelta la cuerda! Caes de la montaña… y te traga una grieta de hielo.
 Abres los ojos. Traes la pierna rota. Gritas… y nadie contesta.
@@ -24,4 +24,4 @@ Se prende una luz… Alguien sale. Es el que cortó la cuerda: ¡su compañero!
 - https://www.redbull.com/int-en/theredbulletin/joe-simpson-touching-the-void-interview
 
 ## Cómo se arma
-`python3 build/frases.py` (tiempos provisionales) → `python3 build/sonido.py` → `python3 build/arma.py` → render con HyperFrames.
+`python3 build/voz.py` → `python3 build/sonido.py` → `python3 build/arma.py` → render con HyperFrames.

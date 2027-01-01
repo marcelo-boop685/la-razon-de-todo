@@ -1,7 +1,8 @@
 # Mezcla completa: voz (si ya existe assets/voz.mp3) + ambiente + efectos. Ruido, viento y notas hechos con numpy; golpes y pasos de la carpeta sfx.
-import numpy as np, subprocess, wave, os
+import numpy as np, subprocess, wave, os, json
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'); S=R+'/../2026-12-31-mineros/assets/sfx/'
-sr=48000; D=53.4; N=int(sr*D); t=np.arange(N)/sr; rng=np.random.default_rng(4)
+TW=json.load(open(R+'/assets/tiempos.json')); VX,VY=zip(*TW['V']); real=lambda a: float(np.interp(a,VY,VX)) # del montaje al segundo real
+sr=48000; D=TW['D']; N=int(sr*D); t=np.arange(N)/sr; rng=np.random.default_rng(4)
 def band(x,lo,hi):
     X=np.fft.rfft(x); f=np.fft.rfftfreq(len(x),1/sr); g=1/(1+(f/hi)**4)*(1-1/(1+(f/max(lo,1))**4)); return np.fft.irfft(X*g,len(x))
 def ns(lo,hi): y=band(rng.standard_normal(N),lo,hi); return y/(np.abs(y).max())
@@ -25,7 +26,10 @@ def nota(f,a,b,v,at=1.2,re=1.5,br=3,pan=0,vib=.003):
 SEG=[(0,0,10.4),(10.4,15,17.45),(12.85,17.45,18.9),(14.3,18.9,20.65),(16.05,20.65,22.9),(18.3,22.9,26.05),(21.45,26.05,29.4),(25.65,29.4,35.25),(31.5,35.25,42.25),(35.6,42.25,43.25),(36.6,43.25,44.8),(38.15,44.8,46.8),(40.15,46.8,47.9),(41.25,47.9,49.15),(42.5,49.15,60)]
 def M(a):
     o,n,f=[q for q in SEG if q[0]<=a+1e-9][-1]; return min(n+a-o,f)
-P=put; env0=env
+put0=put; env00=env; nota0=nota
+def P(n,at,*a,**k): put0(n,real(at),*a,**k)
+def env0(*p): return env00(*[(real(a),b) for a,b in p])
+def nota(f,a,b,v,**k): nota0(f,real(a),real(b),v,**k)
 def put(n,at,*a,**k): P(n,M(at),*a,**k)
 def env(*p): return env0(*[(M(a),b) for a,b in p])
 CUE=dict(GRI=2.6,NEG=4.72,OJO=5.15,FUERA=10.4,SUBIR=12.85,VER=14.3,BAJA=16.05,TUN=18.3,VISTA=21.45,ARR=25.2,D1=27.65,D2=28.88,D3=30.08,CAMP=31.5,REW=35.6,ATRAS=36.6,NAV=38.15,CORTE=39.45,CAE2=40.15,SOLO=41.25,AB=42.5) # igual que E en 1-base.js
@@ -45,7 +49,7 @@ k=int(.004*sr); out+=np.sin(2*np.pi*3150*t)*env((NEG+.05,0),(5.2,.03),(6.6,.018)
 # ---------- dentro del hielo: cuarto hueco, gotas, respiracion, corazon
 hueco=env((5.1,0),(5.8,.4),(FUERA,.36),(SUBIR,.36),(TUN,.3),(VISTA-.4,.15),(VISTA,0)); callado=env0((0,1),(12.1,1),(12.3,.25),(14.7,.2),(14.75,0),(15,0),(15.15,1),(60,1)); out+=(ns(45,190)*.5+ns(300,800)*.06)*hueco*callado
 def resp(a,v,d=.95):
-    u=(t-M(a))/d; i=(u>0)&(u<1); y=band(rng.standard_normal(N),700,2600); out[:,i]+=y[i]/2.2*np.sin(np.pi*u[i])**1.5*v
+    u=(t-real(M(a)))/d; i=(u>0)&(u<1); y=band(rng.standard_normal(N),700,2600); out[:,i]+=y[i]/2.2*np.sin(np.pi*u[i])**1.5*v
 for a,v in [(5.9,.3),(7.3,.34),(9.35,.3),(13.0,.26),(22.3,.24),(24.0,.24),(25.5,.3),(26.6,.3),(30.3,.3)]: resp(a,v)
 for a,v in [(5.5,.7),(6.3,.6),(7.0,.75),(7.7,.7),(14.5,.6),(15.2,.65),(15.8,.7)]: put('v_corazon',a,v,dur=.45,rate=.92)
 for a,p in [(6.5,.5),(8.0,-.5),(10.9,.3),(12.2,-.4),(14.7,.5),(16.9,-.3),(17.9,.4),(19.1,-.5)]: put('v_gota',a,.35,pan=p); put('v_gota',a+.22,.12,pan=-p); put('v_gota',a+.43,.05,pan=p)
@@ -55,7 +59,7 @@ put('hielo',8.4,.25,pan=.4); put('v_whcine',FUERA-.1,.35)
 put('v_golpe',13.05,.3); put('v_whsand',13.55,.5); put('papel',13.6,.3,dur=.5,rate=.7); put('hielo',13.75,.3)
 put('hielo',14.55,.3); put('v_boomtail',15.7,.18,rate=.7)
 for i in range(9): put('v_whsand',14.5+i*.42,.13,dur=.3,rate=.8+.05*(i%3))
-put('v_whcine',18.2,.3); put('magia',19.5,.25,dur=2.0); put('v_riser',20.0,.3,dur=1.45); put('v_brillo',VISTA-.05,.35)
+put('v_whcine',18.2,.3); put('magia',19.5,.25,dur=2.0); put0('v_riser',real(M(21.45))-1.45,.3,dur=1.45); put('v_brillo',VISTA-.05,.35)
 # ---------- a rastras: la nieve cruje
 for i,a in enumerate(list(np.arange(25.35,27.6,.6))+[27.8,28.4]+[29.0,29.65]+[30.3]): put('v_whsand',a,.34,dur=.5,rate=.75+.06*(i%3),pan=.3*(-1)**i); put('paso',a+.02,.22,rate=.7)
 put('v_sello' if False else 'v_golpe',D1,.4); put('v_golpe',D2,.45,rate=.9); put('v_golpe',D3,.5,rate=.8); put('thunder',D2+.1,.3)
@@ -72,7 +76,7 @@ for i in range(8): P('tic' if i%2 else 'v_tictac',31.45+i*.5,.3,dur=.2,rate=.8)
 for a,v in [(35.45,.45),(36.15,.5),(36.95,.55),(37.6,.6),(38.1,.65),(38.5,.7),(38.8,.75),(39.35,.8),(40.35,.8),(40.72,.9)]: P('v_corazon',a,v,dur=.33,rate=.9)
 P('fijar',36.78,.4); P('estatica',36.8,.1,dur=.25); P('v_whsand',37.35,.3,dur=.6,rate=1.2)
 for i in range(4): P('paso',38.2+i*.23,.25+.13*i,rate=.85 if i%2 else .95,pan=.2*(-1)**i); P('v_whsand',38.2+i*.23,.16+.06*i,dur=.25,rate=.8)
-y=sf('v_riser'); P('v_riser',max(0,39.05-min(1.7,y.shape[1]/sr)),.42,dur=min(1.7,y.shape[1]/sr))
+y=sf('v_riser'); put0('v_riser',real(39.05)-min(1.7,y.shape[1]/sr),.42,dur=min(1.7,y.shape[1]/sr))
 P('v_boomtail',39.06,.45,rate=.75); P('v_whblade',39.78,.6); P('cuchillo',39.82,.5,dur=.4)
 P('v_braam',40.95,.6,dur=1.4); P('impacto',40.95,.6); P('v_subdrop',40.97,.7)
 for c in range(2): out[c]+=ns(200,900)*env0((35.3,0),(35.8,.16),(38.9,.2),(39.05,.05),(40.9,.05),(41,.22),(42.2,.2),(42.3,0))
@@ -107,7 +111,7 @@ if os.path.exists(R+'/assets/voz.mp3'):
     v=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',R+'/assets/voz.mp3','-f','f32le','-ac','1','-ar',str(sr),'-'],capture_output=True,check=True).stdout,np.float32); V[:min(N,len(v))]=v[:N]
 w=int(.03*sr); e=np.sqrt(np.convolve(V**2,np.ones(w)/w,'same')); hb=np.convolve(np.clip(e/.05,0,1),np.ones(int(.22*sr))/int(.22*sr),'same'); duck=1-.62*np.clip(hb*1.3,0,1)
 fon=(np.tanh(out*.8)*.7+np.tanh(mus*.9)*.7)*duck; mz=V*1.25+fon
-print('dB por tramo')
-for a in range(0,53,2): x=fon[:,int(a*sr):int((a+2)*sr)]; print(a,round(20*np.log10(np.sqrt((x**2).mean())+1e-9),1),end=' | ')
+q=lambda x: round(20*np.log10(np.sqrt((x**2).mean())+1e-9),1); print('voz | fondo por frase'); G=json.load(open(R+'/assets/words.json')); i=0
+for n in G['NF']: a,b=G['W'][i]['s'],G['W'][i+n-1]['e']; print(' '.join(w['t'] for w in G['W'][i:i+n]),q(1.25*V[int(a*sr):int(b*sr)]),q(fon[:,int(a*sr):int(b*sr)]),end=' · '); i+=n
 mz[:,-int(.3*sr):]*=np.linspace(1,0,int(.3*sr)); mz=np.tanh(mz*1.05)*.92
 w=wave.open(R+'/assets/mezcla.wav','wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(sr); w.writeframes((np.clip(mz,-1,1).T*32767).astype('<i2').tobytes()); w.close()

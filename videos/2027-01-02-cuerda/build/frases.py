@@ -1,4 +1,4 @@
-# Tiempos provisionales de cada palabra, hasta que exista la voz. (inicio, fin, frase); cada frase es un subtítulo.
+# Las frases de los subtítulos. Los tiempos son los del montaje sin voz; con voz los pone voz.py (no correr este archivo después).
 import json,os
 F=[(.05,1.25,'¡Se suelta la cuerda!'),(1.45,2.4,'Caes de la montaña…'),(2.75,3.35,'y te traga'),(3.4,4.5,'una grieta de hielo.'),
 (5.6,6.5,'Abres los ojos.'),(6.85,8.0,'Traes la pierna rota.'),(8.2,8.75,'Gritas…'),(9.3,10.15,'y nadie contesta.'),
