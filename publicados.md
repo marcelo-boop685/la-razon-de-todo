@@ -7,5 +7,5 @@
 | 2026-12-29 3 pm | ¿Por qué olvidas a qué ibas al cruzar una puerta? (efecto puerta) | 08Eckbv4HUE (privado hasta 21:00Z) | programado 21:00Z | programado 21:00Z | eaf321c6-7551-40bf-83e0-fb20d5dba473 |
 | 2026-12-30 1:20 pm | ¿Por qué este doctor se tomó un caldo de bacterias? (Barry Marshall) | RSTFoUdadkE | reel/Dhl0bDTv-ym | en borradores de TikTok (terminar a mano) | f72ea545-3bff-477e-b088-41e65fa9083b |
 | 2026-12-30 5 pm | ¿Por qué la cebolla te hace llorar? | 5GHkCi-pTd8 (privado hasta 23:00Z) | reel/DhlyEUeKN7E | en borradores de TikTok (terminar a mano) | 78680f6f-b43d-4523-89cf-2667f5cdb282 |
-| 2026-12-31 1 pm | ¿Por qué los mineros bajaban un pajarito a la mina? | W_IzfKgj-Bw | reel/Dhn7kdHO7TC | video/7725545488782527765 | 327fc4e4-ada8-4ac3-b8d1-dc259185d200 |
-| 2026-12-31 5 pm | ¿Por qué se comen 12 uvas en Año Nuevo? | UjztcMMnpkk | reel/DhoXCjHq08Z | video/7725607157328006420 | 38fb2f98-9aca-4165-9b93-bbdc4bd1aecd |
+| 2026-12-31 1 pm | 33 hombres atrapados a 700 metros bajo tierra (Chile, 2010) | W_IzfKgj-Bw | reel/Dhn7kdHO7TC | video/7725545488782527765 | 327fc4e4-ada8-4ac3-b8d1-dc259185d200 |
+| 2026-12-31 5 pm | ¿Por qué comemos 12 uvas en Año Nuevo? | UjztcMMnpkk | reel/DhoXCjHq08Z | video/7725607157328006420 | 38fb2f98-9aca-4165-9b93-bbdc4bd1aecd |
